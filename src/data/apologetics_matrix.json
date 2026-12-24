@@ -1,0 +1,262 @@
+{
+  "version": "1.0.0",
+  "structural_models": [
+    "Nicholas Bowling — steelman internal critique & presuppositional consistency",
+    "T. Russell Hunter (Abolitionists) — moral consistency press & closing bureaucratic sidesteps",
+    "GodLogic — live primary-text recall & real-time equivocation pinning"
+  ],
+  "fronts": [
+    {
+      "front_id": "ISLAM",
+      "name": "Islamic Apologetics (Sunni & Shia)",
+      "priority": 1,
+      "phase1_canon_hits": 0,
+      "phase1_clean_hits": 8,
+      "core_battlegrounds": [
+        "Tawhid vs. Relational Incarnation (Father/Son language & John 1 Logos)",
+        "Tahreef (claim of textual corruption) vs. SBLGNT/OSHB manuscript continuity",
+        "Crucifixion historicity & substitution mechanics vs. Quran 4:157",
+        "Law/Sharia compliance vs. Gospel transformation of the working substrate"
+      ],
+      "authoritative_primary_sources": [
+        "Quran (Surah 4:157, 5:46-48, 5:116, 112:1-4)",
+        "Classical Sunni Tafsir (Ibn Kathir, al-Tabari) & Sahih al-Bukhari / Sahih Muslim",
+        "SBLGNT / MorphGNT (John 1:1-14, Phil 2:5-11, 1 Cor 15:3-8)"
+      ],
+      "common_sidesteps_to_preempt": [
+        "Reducing Christian Incarnation to biological reproduction (Surah 6:101 equivocation)",
+        "Pointing to minor Greek spelling/scribal variants as proof of lost theology without naming a single erased doctrine",
+        "Claiming Jesus never claimed divine authority while ignoring Synoptic 'Son of Man' / Daniel 7 references"
+      ],
+      "mc_anchor_nodes": ["AX-06", "TH-02", "TH-03", "SC-10"],
+      "target_article_ids": ["AP-01", "AP-02"]
+    },
+    {
+      "front_id": "REFORMED",
+      "name": "Reformed / Calvinist Theology",
+      "priority": 1,
+      "phase1_canon_hits": 1,
+      "phase1_clean_hits": 46,
+      "core_battlegrounds": [
+        "Exhaustive theological determinism (TULIP) vs. 4D Time Snake finite Pedalion steering",
+        "Forensic-only legal imputation vs. real physical obedience & structural transformation",
+        "Sola Scriptura vs. historical survival & institutional accountability"
+      ],
+      "authoritative_primary_sources": [
+        "Westminster Confession of Faith (1646, Ch. 3, 11, 16)",
+        "Canons of Dort (1618-1619) & Calvin's Institutes (Book III)",
+        "OSHB / MorphGNT (Rom 6-8, Phil 3:13-14, Jas 2:14-26, Isa 46:10)"
+      ],
+      "common_sidesteps_to_preempt": [
+        "Calling every finite steering capacity 'Pelagianism' or 'works-righteousness'",
+        "Equivocating between 'God decrees the destination schematic (atzati)' and 'humans are zero-agency puppets'",
+        "Using courtroom metaphors to sever forgiveness from actual behavioral repair"
+      ],
+      "mc_anchor_nodes": ["AX-03", "AX-04", "TH-06", "TH-07", "TH-12", "SC-06", "SC-11"],
+      "target_article_ids": ["AP-03", "AP-04"]
+    },
+    {
+      "front_id": "CATHOLIC",
+      "name": "Roman Catholic Apologetics",
+      "priority": 1,
+      "phase1_canon_hits": 0,
+      "phase1_clean_hits": 361,
+      "core_battlegrounds": [
+        "The Sapling vs. The Oak (Negation of the Negation) & The Mirror Problem",
+        "Papal Magisterium & Apostolic Succession vs. Scripture-anchored continuity",
+        "Mary's Perpetual Virginity (Aeiparthenos) vs. Greek Kinship & Embodied Motherhood",
+        "Institutional sacramental mediation vs. embodied community & Chemistry without Alchemy",
+        "Scholastic Natural Law vs. observable physical/labor survival constraints"
+      ],
+      "authoritative_primary_sources": [
+        "Catechism of the Catholic Church (CCC §§74-100, 499-501, 880-896, 1322-1419)",
+        "Second Council of Constantinople (553, Canon 2) & Lateran Synod (649, Canon 3)",
+        "Council of Trent (Session IV & VI) & Vatican I (Pastor Aeternus)",
+        "Eusebius Church History V.24.9-18 (Irenaeus rebuking Victor of Rome)",
+        "Jerome (Against Helvidius, 383), Origen (Comm. Matt. 10.17), Basil (Homily on the Birth of Christ 5), Tertullian (On the Flesh of Christ 7 & 23, Against Marcion IV.19, On Monogamy 8)",
+        "Aquinas Summa Theologiae (Prima Pars / Ia-IIae Natural Law)"
+      ],
+      "common_sidesteps_to_preempt": [
+        "False dichotomy: 'Either an infallible Roman office decides canon/meaning, or every individual invents chaos'",
+        "Appealing to 'mystery' to shield institutional corruption or extractive hierarchy from physical accountability",
+        "Conflating early church historical continuity with modern post-Trent papal jurisdiction",
+        "Reading Greek adelphos through Hebrew ach while ignoring New Testament anepsios (Col 4:10) and Jerome vs. Origen/Tertullian"
+      ],
+      "mc_anchor_nodes": ["AX-07", "AX-09", "AX-10", "TH-15", "SC-07"],
+      "target_article_ids": ["AP-05", "AP-06", "AP-23"]
+    },
+    {
+      "front_id": "EVANGELICAL",
+      "name": "Evangelical & Dispensationalist Theology",
+      "priority": 1,
+      "phase1_canon_hits": 0,
+      "phase1_clean_hits": 277,
+      "core_battlegrounds": [
+        "Pre-tribulation Rapture escapism vs. earthly Resurrection & 4D continuity",
+        "Sinner's prayer / mental-assent quietism vs. material obedience & shop-floor solidarity",
+        "Gnostic 'beam-up' spirituality vs. creation survival"
+      ],
+      "authoritative_primary_sources": [
+        "Scofield Reference Bible / Darby dispensational framework",
+        "1 Thessalonians 4:13-18; Matthew 24; Romans 8:18-25; James 2:14-26"
+      ],
+      "common_sidesteps_to_preempt": [
+        "Quoting 'faith alone' out of context to excuse economic passivity or political apathy",
+        "Reading 1 Thess 4 'caught up' as permanent evacuation rather than imperial royal-welcome meeting",
+        "Dismissing structural labor critiques as 'social gospel' dilution"
+      ],
+      "mc_anchor_nodes": ["AX-03", "AX-07", "TH-03", "TH-11", "SC-09"],
+      "target_article_ids": ["AP-07", "AP-08"]
+    },
+    {
+      "front_id": "ORTHODOX",
+      "name": "Eastern Orthodox Theology",
+      "priority": 2,
+      "phase1_canon_hits": 3,
+      "phase1_clean_hits": 496,
+      "core_battlegrounds": [
+        "Theosis & Essence-Energies distinction vs. non-animist L-H-C participation",
+        "Liturgical/monastic tradition vs. working-class household & shop-floor continuity",
+        "Conciliar authority & Empire entanglement (Byzantine symphonia)"
+      ],
+      "authoritative_primary_sources": [
+        "Athanasius (On the Incarnation), Gregory Palamas (Triads)",
+        "Seven Ecumenical Councils (Nicaea I through Nicaea II)",
+        "2 Peter 1:4; John 17:21-23; Acts 2:42-47"
+      ],
+      "common_sidesteps_to_preempt": [
+        "Dismissing plain-English material analysis as 'Western rationalist scholasticism'",
+        "Treating monastic retreat as the normative Christian ceiling while leaving empire hierarchy intact"
+      ],
+      "mc_anchor_nodes": ["AX-06", "AX-09", "AX-10", "TH-15"],
+      "target_article_ids": ["AP-09", "AP-10"]
+    },
+    {
+      "front_id": "HARD_ATHEIST",
+      "name": "Hard Materialist & New Atheist Critiques",
+      "priority": 2,
+      "phase1_canon_hits": 172,
+      "phase1_clean_hits": 6146,
+      "core_battlegrounds": [
+        "Problem of Evil & Suffering as Structuring Force vs. painless utopia expectations",
+        "Divine Hiddenness vs. non-magical epistemic accountability",
+        "Historical reality of Jesus & why religion persists as survival infrastructure"
+      ],
+      "authoritative_primary_sources": [
+        "Dawkins (The God Delusion), Mackie (Evil and Omnipotence), Schellenberg (Divine Hiddenness)",
+        "Ehrman / Bart Ehrman & Tacitus / Josephus / 1 Cor 15 historical baseline"
+      ],
+      "common_sidesteps_to_preempt": [
+        "Assuming Christianity must mean 'sky-magic wishing' so refuting magic refutes Christianity",
+        "Treating human consciousness/meaning as an illusion while relying on moral continuity in daily life"
+      ],
+      "mc_anchor_nodes": ["AX-01", "AX-02", "AX-11", "TH-09", "TH-14"],
+      "target_article_ids": ["AP-11", "AP-12"]
+    },
+    {
+      "front_id": "SECULAR_ACADEMIC",
+      "name": "Secular Academic Biblical Criticism",
+      "priority": 2,
+      "phase1_canon_hits": 129,
+      "phase1_clean_hits": 4409,
+      "core_battlegrounds": [
+        "Manuscript fragmentation & oral-tradition skepticism vs. structural coherence",
+        "Reduction of Scripture to Bronze-Age myth vs. forensic survival engineering"
+      ],
+      "authoritative_primary_sources": [
+        "OSHB / SBLGNT / MorphGNT textual apparatus",
+        "Standard historical-critical commentaries vs. Genesis/Exodus/Gospel structural unity"
+      ],
+      "common_sidesteps_to_preempt": [
+        "Equating textual variant volume with unrecoverable original meaning",
+        "Ignoring agricultural, debt, and labor economics inside Hebrew/Greek roots"
+      ],
+      "mc_anchor_nodes": ["AX-09", "AX-14", "SC-01", "SC-03"],
+      "target_article_ids": ["AP-13", "AP-14"]
+    },
+    {
+      "front_id": "MAINLINE",
+      "name": "Mainline & Progressive Protestantism",
+      "priority": 3,
+      "phase1_canon_hits": 30,
+      "phase1_clean_hits": 1578,
+      "core_battlegrounds": [
+        "Moralistic therapeutic deism vs. concrete cross-bearing and judgment",
+        "Symbolic-only reinterpretation vs. historical resurrection and physical stakes"
+      ],
+      "authoritative_primary_sources": [
+        "Modern mainline denominational statements & liberal Protestant traditions (Schleiermacher / Tillich)",
+        "Matthew 5-7; 1 Corinthians 15:12-19"
+      ],
+      "common_sidesteps_to_preempt": [
+        "Turning 'love' into boundaryless affirmation divorced from truth and structural consequences",
+        "Gutting resurrection into a private feeling while keeping Christian vocabulary"
+      ],
+      "mc_anchor_nodes": ["AX-07", "AX-10", "TH-03", "TH-04", "SC-07"],
+      "target_article_ids": ["AP-15", "AP-16"]
+    },
+    {
+      "front_id": "LIBERAL_LIBERTARIAN",
+      "name": "Liberalism & Libertarianism",
+      "priority": 3,
+      "phase1_canon_hits": 39,
+      "phase1_clean_hits": 2498,
+      "core_battlegrounds": [
+        "Atomized market individualism vs. Triadic Sub-Object & relational trust infrastructure",
+        "Procedural Desk abstraction vs. physical Ditch reality & Mammon warning"
+      ],
+      "authoritative_primary_sources": [
+        "Locke (Second Treatise), Nozick (Anarchy, State, and Utopia), Rawls",
+        "Matthew 6:24; Amos 5:11-24; Vol III Ch. 03-04"
+      ],
+      "common_sidesteps_to_preempt": [
+        "Calling voluntary wage-desperation 'free consent' while hiding structural monopoly",
+        "Confusing state paperwork with community self-governance"
+      ],
+      "mc_anchor_nodes": ["AX-11", "SC-04", "SC-08", "RD-03", "RD-04"],
+      "target_article_ids": ["AP-17", "AP-18"]
+    },
+    {
+      "front_id": "ORTHODOX_MARXIST",
+      "name": "Orthodox Marxism-Leninism",
+      "priority": 3,
+      "phase1_canon_hits": 71,
+      "phase1_clean_hits": 5065,
+      "core_battlegrounds": [
+        "'Opium of the people' dismissal vs. Christian Substrate Thesis & continuity",
+        "Desk-bound vanguard jargon vs. Common Sense as Method & shop-floor speech"
+      ],
+      "authoritative_primary_sources": [
+        "Marx (Contribution to the Critique of Hegel's Philosophy of Right), Engels, Lenin",
+        "Vol II Ch. 14; Vol III Ch. 08-09 & Ch. 16"
+      ],
+      "common_sidesteps_to_preempt": [
+        "Assumed atheist orthodoxy that ignores how real working-class trust actually survives multi-generationally",
+        "Replacing priestcraft with academic theory-craft"
+      ],
+      "mc_anchor_nodes": ["AX-09", "AX-15", "RD-08", "RD-09", "RD-16"],
+      "target_article_ids": ["AP-19", "AP-20"]
+    },
+    {
+      "front_id": "NATIONALIST_DUGIN",
+      "name": "Religious Nationalism & Duginism",
+      "priority": 3,
+      "phase1_canon_hits": 65,
+      "phase1_clean_hits": 2603,
+      "core_battlegrounds": [
+        "Two Flags, One Class vs. Empire-flag capture of Christian symbols",
+        "Dugin's Fourth Political Theory & mystical autocracy vs. Dirt Road Producer Republic"
+      ],
+      "authoritative_primary_sources": [
+        "Aleksandr Dugin (The Fourth Political Theory), Christian Nationalist statecraft tracts",
+        "Exodus 5; Vol II Ch. 15; Vol III Ch. 03, 07, 14"
+      ],
+      "common_sidesteps_to_preempt": [
+        "Wrapping extractive cartels or state conquest in crosses and patriotic hymns",
+        "Setting working-class neighbors under different flags against each other to shield oligarchs"
+      ],
+      "mc_anchor_nodes": ["SC-03", "RD-03", "RD-07", "RD-14"],
+      "target_article_ids": ["AP-21", "AP-22"]
+    }
+  ]
+}

@@ -65,3 +65,30 @@
 
 ### Status: OPTIMIZED (FUNNEL v1.0)
 The site is now correctly partitioned. The "broken" layout has been stabilized. The project is ready for SEO-researched essay ingestion using the established `WIKI_MAP` protocol.
+
+
+## [2026-12-23] - Cathedral Revamp (Sanctuary, Protected Reader, Study Desk & Wave 1)
+### Added
+- **Front Door Sanctuary (`/start-here/`)**: Plain-spoken five-minute orientation (Chemistry Without Alchemy, Feathers vs. Jet Engine, Assuming Atheism as a Load Test, Live Boiler Gauge) and Six Straight Answers grounded in KJV Scripture and Athenagoras (177 AD).
+- **Operator's Study Desk (`/desk/`)**: Live filterable reference workbench covering all 91 graph entries, 11 apologetics fronts, 33 book chapters, one-click citation copy, and direct link to GoatCounter traffic telemetry.
+- **Protected Online Book Reader (`ProtectedBookReader.tsx` + `readerCodec.ts`)**: Volume I & II chapter payloads are masked and chunked at build time, decoded only in memory after hydration, excluded from Pagefind and search crawlers (`noindex, nofollow, noarchive, nosnippet`, `robots.txt` rules), with copy/select/right-click/save/print deterrence, print shield, paper themes (Light/Sepia/Night), font/width controls, progress bar, and local continue-reading bookmarks.
+- **GoatCounter Analytics (`Analytics.tsx` + `siteConfig.ts`)**: Privacy-first, zero-cookie pageview and chapter completion tracking (`/events/book-read-50/...`, `/events/book-read-90/...`). Activate free at `goatcounter.com` using code `materialistchristianity`.
+- **14 Wave 1 Foundational Articles**: Published `AX-09`, `AX-13`, `AX-14`, `TH-01`–`TH-07`, `TH-09`, `SC-06`, `SC-07`, and `AP-12` (graph published total raised from 28/91 to 42/91), all passing `ridge_auditor.py` cleanly.
+
+### Changed
+- Rebuilt Homepage (`/`) as a Cathedral Nave with Start Here / Library / Study Desk entry paths and Four Foundational Pillars; moved *The Redneck Dictatorship* to its proper applied lower band.
+- Replaced all exposed stub/dev-phase labels (`STUB`, `"queued in Phase 4/5"`) with dignified `Reference Dossier` views and added a 4-Wall Study Aid across Scripture entries.
+- Modernized `WILLIAM_BOOT.md` and `README.md` to match the Cathedral standard.
+- Resolved all 20 legacy underscore-slug wikilink aliases in `src/lib/markdown.ts`.
+
+### Cleaned & Repaired
+- Quarantined 22 stray root/legacy items (old `_next/`, `.docx` originals, `.txt` dumps, `_william/`, `scratch/`, `content/wiki_legacy_archive/`) safely outside the repository to `C:\Users\ezrab\OneDrive\Desktop\MCS\_quarantine_backup_20261223\`.
+- Restored damaged `.git/HEAD`, `.git/config`, and index (remote `origin` preserved at `https://github.com/DryZebra/materialistchristianity-site.git`).
+- Scrubbed Volume I `00-preface-and-notes.md` (removed raw export header, blank `#` headings, draft dedication note, and Pandoc ToC anchors), stripped Pandoc `{#...}` IDs from Ch. 1–3, and fixed backslash escapes in Ch. 9.
+- Repaired the 2 `SECULAR_REDUCTIONISM`-flagged archive files (`materialist-christianity-and-entropic-dance-pdf.md` and `materialist-critique-entropic-dance.md`) — both now score `100/100 PASS_RIDGE`.
+- Cleanly reinstalled OneDrive-truncated `node_modules` via `npm ci`.
+
+### Verified
+- `ridge_auditor.py`: 226/226 active non-book markdown files clean (0 flagged); `/start-here/` scored 100/100 `PASS_RIDGE`.
+- `tsc --noEmit`: exit 0 (0 errors).
+- `npm run build` (`next build && pagefind --site out`): 315/315 static pages built; Pagefind indexed 260 non-book pages.

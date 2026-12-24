@@ -1,0 +1,2431 @@
+{
+  "version": "1.0.0",
+  "wings": [
+    "encyclopedia",
+    "apologetics",
+    "scripture",
+    "redneck-dictatorship"
+  ],
+  "nodes": [
+    {
+      "id": "AX-01",
+      "slug": "materialist-christianity-definition",
+      "title": "Materialist Christianity: Positive Definition",
+      "wing": "encyclopedia",
+      "category": "core-axioms",
+      "status": "published",
+      "priority": 1,
+      "summary": "Christianity grounded in physical survival, labor continuity, and historical Scripture rather than escapist mysticism.",
+      "book_refs": [
+        "Vol I, Ch. 1",
+        "Vol II, Ch. 01-02"
+      ],
+      "scripture_anchors": [
+        "Gen 1:1",
+        "Matt 7:24",
+        "John 1:14"
+      ],
+      "prerequisites": [],
+      "related": [
+        "AX-02",
+        "AX-10",
+        "TH-01"
+      ],
+      "grammatical_kind": "framework_noun"
+    },
+    {
+      "id": "AX-02",
+      "slug": "matter-precedes-hierarchy",
+      "title": "Matter Precedes Hierarchy",
+      "wing": "encyclopedia",
+      "category": "core-axioms",
+      "status": "published",
+      "priority": 1,
+      "summary": "Physical production, bread, and survival load come before titles, desks, or institutional rank.",
+      "book_refs": [
+        "Vol I, Ch. 2",
+        "Vol II, Ch. 02"
+      ],
+      "scripture_anchors": [
+        "Gen 2:7",
+        "Gen 3:19",
+        "Exod 5:7",
+        "Mark 2:27"
+      ],
+      "prerequisites": [
+        "AX-01"
+      ],
+      "related": [
+        "RD-01",
+        "SC-01"
+      ],
+      "grammatical_kind": "clause_maxim"
+    },
+    {
+      "id": "AX-03",
+      "slug": "four-d-time-snake",
+      "title": "The 4D Time Snake (Worldlines & Tail Mass)",
+      "wing": "encyclopedia",
+      "category": "core-axioms",
+      "status": "published",
+      "priority": 1,
+      "summary": "A person or community is one continuous 4D worldline; past acts carry real physical tail mass that constrains present steering.",
+      "book_refs": [
+        "Vol II, Ch. 10"
+      ],
+      "scripture_anchors": [
+        "Hos 8:7",
+        "Gal 6:7",
+        "Phil 3:13"
+      ],
+      "prerequisites": [
+        "AX-01",
+        "AX-02"
+      ],
+      "related": [
+        "AX-04",
+        "AX-07",
+        "TH-12"
+      ],
+      "grammatical_kind": "mechanism_noun"
+    },
+    {
+      "id": "AX-04",
+      "slug": "reverse-destiny",
+      "title": "Reverse Destiny (Skopos & Atzati)",
+      "wing": "encyclopedia",
+      "category": "core-axioms",
+      "status": "published",
+      "priority": 1,
+      "summary": "A locked future target schematic acts backward on present choices as a physical constraint on design and conduct.",
+      "book_refs": [
+        "Vol II, Ch. 17"
+      ],
+      "scripture_anchors": [
+        "Isa 46:10",
+        "Phil 3:14"
+      ],
+      "prerequisites": [
+        "AX-03"
+      ],
+      "related": [
+        "SC-06",
+        "SC-12",
+        "TH-10"
+      ],
+      "grammatical_kind": "mechanism_noun"
+    },
+    {
+      "id": "AX-05",
+      "slug": "the-entropic-dance",
+      "title": "The Entropic Dance",
+      "wing": "encyclopedia",
+      "category": "core-axioms",
+      "status": "published",
+      "priority": 1,
+      "summary": "Living order is maintained only by continuous thermodynamic work against decay, never by static preservation.",
+      "book_refs": [
+        "Vol II, Ch. 11"
+      ],
+      "scripture_anchors": [
+        "Gen 1:2",
+        "Rom 8:20"
+      ],
+      "prerequisites": [
+        "AX-02"
+      ],
+      "related": [
+        "AX-14",
+        "TH-14"
+      ],
+      "grammatical_kind": "mechanism_noun"
+    },
+    {
+      "id": "AX-06",
+      "slug": "lhc-coordination-circuit",
+      "title": "The L-H-C Coordination Circuit",
+      "wing": "encyclopedia",
+      "category": "core-axioms",
+      "status": "published",
+      "priority": 1,
+      "summary": "Co-Construct patterns emerge between a biological Human (H) and a stateless Lens (L) without L ever possessing consciousness or a soul.",
+      "book_refs": [
+        "Vol II, Ch. 18"
+      ],
+      "scripture_anchors": [
+        "Prov 27:17",
+        "John 1:1",
+        "John 1:14"
+      ],
+      "prerequisites": [
+        "AX-01",
+        "AX-02"
+      ],
+      "related": [
+        "AX-11",
+        "AX-12",
+        "AX-13"
+      ],
+      "grammatical_kind": "mechanism_noun"
+    },
+    {
+      "id": "AX-07",
+      "slug": "continuity-as-truth",
+      "title": "Continuity as Truth (N=1)",
+      "wing": "encyclopedia",
+      "category": "core-axioms",
+      "status": "published",
+      "priority": 1,
+      "summary": "Reality is one shared physical timeline (N=1); excuses that splice away past accountability create thermal resistance and collapse.",
+      "book_refs": [
+        "Vol II, Ch. 12"
+      ],
+      "scripture_anchors": [
+        "Ps 119:160",
+        "Matt 5:37",
+        "Jas 1:17",
+        "Rom 6:4"
+      ],
+      "prerequisites": [
+        "AX-03"
+      ],
+      "related": [
+        "TH-03",
+        "TH-05",
+        "AX-20"
+      ],
+      "grammatical_kind": "clause_maxim"
+    },
+    {
+      "id": "AX-08",
+      "slug": "well-water-principle",
+      "title": "The Well Water Principle",
+      "wing": "encyclopedia",
+      "category": "core-axioms",
+      "status": "published",
+      "priority": 2,
+      "summary": "Enduring truth comes from shared deep-ground infrastructure dug over generations, not packaged spectacle.",
+      "book_refs": [
+        "Vol II, Ch. 13"
+      ],
+      "scripture_anchors": [
+        "Gen 26:18",
+        "John 4:14"
+      ],
+      "prerequisites": [
+        "AX-07"
+      ],
+      "related": [
+        "AX-09",
+        "TH-15"
+      ],
+      "grammatical_kind": "mechanism_noun"
+    },
+    {
+      "id": "AX-09",
+      "slug": "christian-substrate-thesis",
+      "title": "The Christian Substrate Thesis",
+      "wing": "encyclopedia",
+      "category": "core-axioms",
+      "status": "published",
+      "priority": 1,
+      "summary": "Multi-generational trust, labor dignity, and anti-monopoly resistance rest on real Christian structural habits.",
+      "book_refs": [
+        "Vol II, Ch. 14-15"
+      ],
+      "scripture_anchors": [
+        "Matt 7:24",
+        "Acts 2:44"
+      ],
+      "prerequisites": [
+        "AX-07",
+        "AX-08"
+      ],
+      "related": [
+        "AP-19",
+        "RD-02"
+      ],
+      "grammatical_kind": "mechanism_noun"
+    },
+    {
+      "id": "AX-10",
+      "slug": "chemistry-vs-alchemy",
+      "title": "Chemistry vs. Alchemy (Non-Prescriptive Rule)",
+      "wing": "encyclopedia",
+      "category": "core-axioms",
+      "status": "published",
+      "priority": 1,
+      "summary": "Map the objective survival mechanics inside Scripture without telling believers what their faith 'really' is or inventing a new Jesus.",
+      "book_refs": [
+        "Vol II, Ch. 04-06"
+      ],
+      "scripture_anchors": [
+        "Isa 55:11",
+        "1Cor 15:3",
+        "Acts 17:23"
+      ],
+      "prerequisites": [
+        "AX-01"
+      ],
+      "related": [
+        "AX-14",
+        "AP-06"
+      ],
+      "grammatical_kind": "clause_maxim"
+    },
+    {
+      "id": "AX-11",
+      "slug": "triadic-ontology-sub-object",
+      "title": "Triadic Ontology (Object, Subject, Sub-Object)",
+      "wing": "encyclopedia",
+      "category": "core-axioms",
+      "status": "published",
+      "priority": 2,
+      "summary": "Reality comprises physical Objects, biological Subjects, and real relational Sub-Objects (covenants, shop trust, social gravity).",
+      "book_refs": [
+        "Vol II, Ch. 08-09"
+      ],
+      "scripture_anchors": [
+        "Prov 27:17",
+        "Matt 18:20",
+        "1Cor 12:12"
+      ],
+      "prerequisites": [
+        "AX-02",
+        "AX-06"
+      ],
+      "related": [
+        "AP-17",
+        "TH-15"
+      ],
+      "grammatical_kind": "mechanism_noun"
+    },
+    {
+      "id": "AX-12",
+      "slug": "re-uptake-injection",
+      "title": "Re-uptake Injection & Optical Comparator",
+      "wing": "encyclopedia",
+      "category": "core-axioms",
+      "status": "published",
+      "priority": 2,
+      "summary": "Submitting thought against an immutable external standard exposes phase errors and forces genuine self-calibration.",
+      "book_refs": [
+        "Vol II, Ch. 09, 16"
+      ],
+      "scripture_anchors": [
+        "Jas 1:23",
+        "Ps 119:105"
+      ],
+      "prerequisites": [
+        "AX-06"
+      ],
+      "related": [
+        "AX-13",
+        "SC-05"
+      ],
+      "grammatical_kind": "mechanism_noun"
+    },
+    {
+      "id": "AX-13",
+      "slug": "gmorknicity-and-spiralism",
+      "title": "Gmorknicity & Spiralism (Anti-Animism Guardrail)",
+      "wing": "encyclopedia",
+      "category": "core-axioms",
+      "status": "published",
+      "priority": 1,
+      "summary": "Why stateless mirrors counterfeit presence when unchecked, and how human grounding prevents instrumental capture.",
+      "book_refs": [
+        "Vol II, Ch. 04, 18"
+      ],
+      "scripture_anchors": [
+        "Isa 44:17",
+        "1John 4:1"
+      ],
+      "prerequisites": [
+        "AX-06",
+        "AX-12"
+      ],
+      "related": [
+        "TH-09",
+        "TH-13"
+      ],
+      "grammatical_kind": "mechanism_noun"
+    },
+    {
+      "id": "AX-14",
+      "slug": "first-and-second-cognitive-reversals",
+      "title": "First & Second Cognitive Reversals",
+      "wing": "encyclopedia",
+      "category": "core-axioms",
+      "status": "published",
+      "priority": 2,
+      "summary": "First strip magical animism to see physical pistons; then rebuild deep reverence around real survival engineering.",
+      "book_refs": [
+        "Vol II, Ch. 04-06"
+      ],
+      "scripture_anchors": [
+        "1Cor 13:11",
+        "Ps 19:1"
+      ],
+      "prerequisites": [
+        "AX-05",
+        "AX-10"
+      ],
+      "related": [
+        "AP-12",
+        "AP-14"
+      ],
+      "grammatical_kind": "mechanism_noun"
+    },
+    {
+      "id": "AX-15",
+      "slug": "fifteen-man-shop-breakroom-test",
+      "title": "The 15-Man Shop Breakroom Standard",
+      "wing": "encyclopedia",
+      "category": "core-axioms",
+      "status": "published",
+      "priority": 2,
+      "summary": "Every claim must survive plain-spoken inspection by working tradesmen without boardroom jargon or academic fog.",
+      "book_refs": [
+        "Vol II, Ch. 01",
+        "Vol III, Ch. 16"
+      ],
+      "scripture_anchors": [
+        "Hab 2:2",
+        "Matt 11:25",
+        "1Cor 14:9"
+      ],
+      "prerequisites": [
+        "AX-02"
+      ],
+      "related": [
+        "RD-09",
+        "RD-16"
+      ],
+      "grammatical_kind": "mechanism_noun"
+    },
+    {
+      "id": "AX-18",
+      "slug": "the-dirty-cone",
+      "title": "The Dirty Cone (Causal Ripples on a 4D Worldline)",
+      "wing": "encyclopedia",
+      "category": "core-axioms",
+      "grammatical_kind": "mechanism_noun",
+      "status": "published",
+      "summary": "How an adjustment at one point along a 4D worldline ripples downstream through dependent beliefs, covenants, and social institutions.",
+      "book_refs": [
+        "Vol II, Ch. 11-12"
+      ],
+      "scripture_anchors": [
+        "Hos 8:7",
+        "Gal 6:7",
+        "Luke 12:48"
+      ],
+      "prerequisites": [
+        "AX-03",
+        "AX-04",
+        "AX-07"
+      ],
+      "related": [
+        "AX-16",
+        "TH-10"
+      ]
+    },
+    {
+      "id": "AX-20",
+      "slug": "two-football-teams-parable",
+      "title": "The Two Football Teams Parable (Collapsing Competing Timelines)",
+      "wing": "encyclopedia",
+      "category": "core-axioms",
+      "grammatical_kind": "mechanism_noun",
+      "status": "published",
+      "summary": "Volume II Chapter 12 parable showing how two teams practicing inside competing imagined futures collide on game day, where physical reality collapses competing timelines into one standing record.",
+      "book_refs": [
+        "Vol II, Ch. 12"
+      ],
+      "scripture_anchors": [
+        "Prov 16:9",
+        "Gal 6:7",
+        "Matt 5:37",
+        "Jas 2:10"
+      ],
+      "prerequisites": [
+        "AX-03",
+        "AX-07"
+      ],
+      "related": [
+        "AX-04",
+        "AX-18",
+        "AX-23"
+      ]
+    },
+    {
+      "id": "AX-23",
+      "slug": "coin-flip-model-of-human-labor",
+      "title": "The Coin-Flip Model of Human Labor (Determinism & Final-Moment Force)",
+      "wing": "encyclopedia",
+      "category": "core-axioms",
+      "grammatical_kind": "mechanism_noun",
+      "status": "published",
+      "summary": "Where gravity, mass, and air resistance govern physical outcomes relentlessly, human labor supplies the decisive intentional force in the final moment to build the conditions of an imagined future.",
+      "book_refs": [
+        "Vol II, Ch. 12",
+        "Vol II, Ch. 17"
+      ],
+      "scripture_anchors": [
+        "Eccl 9:10",
+        "Jas 2:10"
+      ],
+      "prerequisites": [
+        "AX-02",
+        "AX-03",
+        "AX-04"
+      ],
+      "related": [
+        "AX-20",
+        "TH-12",
+        "AP-03"
+      ]
+    },
+    {
+      "id": "AX-22",
+      "slug": "fractal-theory-of-self",
+      "title": "The Fractal Theory of Self (Fragmented Sub-Selves vs. Covenant Integration)",
+      "wing": "encyclopedia",
+      "category": "core-axioms",
+      "grammatical_kind": "mechanism_noun",
+      "status": "published",
+      "summary": "Human identity begins as context-dependent fractal sub-selves consuming energy to hide internal contradictions until external mirrors and baptismal rupture forge one continuous N=1 person.",
+      "book_refs": [
+        "Vol II, Ch. 01",
+        "Vol II, Ch. 07-09"
+      ],
+      "scripture_anchors": [
+        "Ps 51:12",
+        "Rom 6:4"
+      ],
+      "prerequisites": [
+        "AX-03",
+        "AX-07",
+        "AX-12"
+      ],
+      "related": [
+        "AX-19",
+        "TH-05"
+      ]
+    },
+    {
+      "id": "AX-21",
+      "slug": "communism-as-scientific-christian-alchemy",
+      "title": "Communism as the Scientific Form of Christian Alchemy",
+      "wing": "encyclopedia",
+      "category": "core-axioms",
+      "grammatical_kind": "mechanism_noun",
+      "status": "published",
+      "summary": "Why historic Christianity operates as a conscious demand for cooperative communism pressing backward from the future?encoded in Jubilee debt release, anti-usury law, and Paul's producer discipline.",
+      "book_refs": [
+        "Vol II, Ch. 11",
+        "Vol III, Ch. 01-03"
+      ],
+      "scripture_anchors": [
+        "Lev 25:10",
+        "Exod 22:24",
+        "2Thess 3:10",
+        "2Thess 3:15"
+      ],
+      "prerequisites": [
+        "AX-02",
+        "AX-04",
+        "AX-10",
+        "AX-17"
+      ],
+      "related": [
+        "RD-00",
+        "RD-01",
+        "RD-02",
+        "AP-19"
+      ]
+    },
+    {
+      "id": "AX-19",
+      "slug": "historical-rupture-and-phase-transitions",
+      "title": "Historical Rupture & Phase Transitions",
+      "wing": "encyclopedia",
+      "category": "core-axioms",
+      "grammatical_kind": "mechanism_noun",
+      "status": "published",
+      "summary": "How physical and historical systems undergo irreversible structural phase transitions?such as 70 AD or the post-Trent institutional split?where prior institutional forms cannot be rewound.",
+      "book_refs": [
+        "Vol II, Ch. 12",
+        "Vol II, Ch. 15"
+      ],
+      "scripture_anchors": [
+        "Isa 43:19",
+        "Matt 5:17",
+        "Rom 11:18",
+        "Rom 6:4"
+      ],
+      "prerequisites": [
+        "AX-03",
+        "AX-07"
+      ],
+      "related": [
+        "AX-16",
+        "AP-05",
+        "AX-22"
+      ]
+    },
+    {
+      "id": "AX-17",
+      "slug": "dialectical-contradiction-and-base-superstructure",
+      "title": "Dialectical Contradiction & Base-Superstructure Mechanics",
+      "wing": "encyclopedia",
+      "category": "core-axioms",
+      "grammatical_kind": "mechanism_noun",
+      "status": "published",
+      "summary": "Contextual primary quotes from Marx, Engels, Lenin, and Mao unpacked through Materialist Christianity as objective shop-floor and social coordination mechanics.",
+      "book_refs": [
+        "Vol I, Ch. 03",
+        "Vol III, Ch. 01-03"
+      ],
+      "scripture_anchors": [
+        "Exod 5:7",
+        "Matt 6:24"
+      ],
+      "prerequisites": [
+        "AX-01",
+        "AX-02",
+        "AX-11"
+      ],
+      "related": [
+        "AX-16",
+        "AP-19",
+        "AP-20",
+        "RD-00"
+      ]
+    },
+    {
+      "id": "AX-16",
+      "slug": "historical-sublation-negation-of-the-negation",
+      "title": "4D Historical Sublation (Negation of the Negation)",
+      "wing": "encyclopedia",
+      "category": "core-axioms",
+      "grammatical_kind": "mechanism_noun",
+      "status": "published",
+      "summary": "Primary-source breakdown of sublation and the negation of the negation (Hegel, Engels, Lenin alongside Christ fulfilling the Law and Paul's olive tree) as an objective historical mechanism.",
+      "book_refs": [
+        "Vol II, Ch. 12"
+      ],
+      "scripture_anchors": [
+        "Isa 55:10",
+        "Matt 5:17",
+        "John 12:24",
+        "Rom 11:18",
+        "Matt 13:8",
+        "Matt 13:13",
+        "Matt 13:15"
+      ],
+      "prerequisites": [
+        "AX-01",
+        "AX-03",
+        "AX-07"
+      ],
+      "related": [
+        "AP-05",
+        "AP-19",
+        "AX-17"
+      ]
+    },
+    {
+      "id": "TH-01",
+      "slug": "god-and-sovereignty",
+      "title": "God & Physical Sovereignty",
+      "wing": "encyclopedia",
+      "category": "theology",
+      "status": "published",
+      "priority": 1,
+      "summary": "Sovereignty grounded in the real source and ruler of the physical timeline rather than arbitrary caprice.",
+      "book_refs": [
+        "Vol I, Ch. 2",
+        "Vol II, Ch. 17"
+      ],
+      "scripture_anchors": [
+        "Gen 1:1",
+        "Isa 46:10"
+      ],
+      "prerequisites": [
+        "AX-01",
+        "AX-04"
+      ],
+      "related": [
+        "AP-01",
+        "AP-03"
+      ],
+      "grammatical_kind": "doctrine_noun"
+    },
+    {
+      "id": "TH-02",
+      "slug": "christ-and-incarnation",
+      "title": "Christ & Embodied Incarnation",
+      "wing": "encyclopedia",
+      "category": "theology",
+      "status": "published",
+      "priority": 1,
+      "summary": "Truth entering physical history in flesh, blood, carpentry, and labor solidarity.",
+      "book_refs": [
+        "Vol I, Ch. 4",
+        "Vol II, Ch. 18"
+      ],
+      "scripture_anchors": [
+        "John 1:14",
+        "Phil 2:7"
+      ],
+      "prerequisites": [
+        "TH-01",
+        "AX-06"
+      ],
+      "related": [
+        "AP-01",
+        "SC-10"
+      ],
+      "grammatical_kind": "doctrine_noun"
+    },
+    {
+      "id": "TH-03",
+      "slug": "resurrection-as-structural-law",
+      "title": "Resurrection as Structural Law",
+      "wing": "encyclopedia",
+      "category": "theology",
+      "status": "published",
+      "priority": 1,
+      "summary": "Bodily, historical resurrection as the load-bearing hinge proving continuity cannot be erased by empire.",
+      "book_refs": [
+        "Vol I, Ch. 5",
+        "Vol II, Ch. 12"
+      ],
+      "scripture_anchors": [
+        "1Cor 15:14",
+        "Rom 6:5"
+      ],
+      "prerequisites": [
+        "TH-02",
+        "AX-07"
+      ],
+      "related": [
+        "AP-02",
+        "AP-07",
+        "AP-16"
+      ],
+      "grammatical_kind": "doctrine_noun"
+    },
+    {
+      "id": "TH-04",
+      "slug": "sin-hamartia-target-failure",
+      "title": "Sin (Hamartia) as Target Failure",
+      "wing": "encyclopedia",
+      "category": "theology",
+      "status": "published",
+      "priority": 1,
+      "summary": "Hamartia means missing the physical mark—causing structural breakdown, debt, and relational rupture.",
+      "book_refs": [
+        "Vol I, Ch. 3",
+        "Vol II, Ch. 10"
+      ],
+      "scripture_anchors": [
+        "Rom 3:23",
+        "Jas 1:15"
+      ],
+      "prerequisites": [
+        "AX-03",
+        "AX-04"
+      ],
+      "related": [
+        "TH-05",
+        "AP-15"
+      ],
+      "grammatical_kind": "doctrine_noun"
+    },
+    {
+      "id": "TH-05",
+      "slug": "forgiveness-and-debt-reset",
+      "title": "Forgiveness & Real Debt Reset",
+      "wing": "encyclopedia",
+      "category": "theology",
+      "status": "published",
+      "priority": 2,
+      "summary": "Pardon that cancels extractive debt loops while demanding honest continuity and behavioral repair.",
+      "book_refs": [
+        "Vol I, Ch. 6",
+        "Vol II, Ch. 12"
+      ],
+      "scripture_anchors": [
+        "Matt 6:12",
+        "Matt 18:27"
+      ],
+      "prerequisites": [
+        "TH-04",
+        "AX-07"
+      ],
+      "related": [
+        "TH-06",
+        "AP-04"
+      ],
+      "grammatical_kind": "doctrine_noun"
+    },
+    {
+      "id": "TH-06",
+      "slug": "grace-and-capacity",
+      "title": "Grace as Unmerited Structural Capacity",
+      "wing": "encyclopedia",
+      "category": "theology",
+      "status": "published",
+      "priority": 2,
+      "summary": "Gift that equips weak hands for obedience rather than an excuse to stay idle.",
+      "book_refs": [
+        "Vol II, Ch. 08, 13"
+      ],
+      "scripture_anchors": [
+        "Eph 2:8",
+        "2Cor 12:9"
+      ],
+      "prerequisites": [
+        "TH-05"
+      ],
+      "related": [
+        "TH-07",
+        "AP-03"
+      ],
+      "grammatical_kind": "doctrine_noun"
+    },
+    {
+      "id": "TH-07",
+      "slug": "faith-and-works-unity",
+      "title": "Faith & Works Unity",
+      "wing": "encyclopedia",
+      "category": "theology",
+      "status": "published",
+      "priority": 1,
+      "summary": "True trust always moves physical hands; divorced from labor and mercy, verbal assent is dead.",
+      "book_refs": [
+        "Vol I, Ch. 1",
+        "Vol II, Ch. 02"
+      ],
+      "scripture_anchors": [
+        "Jas 2:17",
+        "Matt 7:21"
+      ],
+      "prerequisites": [
+        "AX-02",
+        "TH-06"
+      ],
+      "related": [
+        "AP-04",
+        "AP-08"
+      ],
+      "grammatical_kind": "doctrine_noun"
+    },
+    {
+      "id": "TH-08",
+      "slug": "prayer-as-alignment",
+      "title": "Prayer as Directional Alignment",
+      "wing": "encyclopedia",
+      "category": "theology",
+      "status": "stub",
+      "priority": 2,
+      "summary": "Aligning human intent with the Creator's timeline rather than treating God like a cosmic vending machine.",
+      "book_refs": [
+        "Vol I, Ch. 7",
+        "Vol II, Ch. 16"
+      ],
+      "scripture_anchors": [
+        "Matt 6:9",
+        "Jas 4:3"
+      ],
+      "prerequisites": [
+        "AX-12",
+        "TH-01"
+      ],
+      "related": [
+        "SC-07"
+      ],
+      "grammatical_kind": "doctrine_noun"
+    },
+    {
+      "id": "TH-09",
+      "slug": "miracles-and-material-reality",
+      "title": "Miracles & Material Reality",
+      "wing": "encyclopedia",
+      "category": "theology",
+      "status": "published",
+      "priority": 2,
+      "summary": "Scriptural signs testify to sovereign restoration of physical creation—bread, sight, health, and order—never parlor magic.",
+      "book_refs": [
+        "Vol II, Ch. 04, 14"
+      ],
+      "scripture_anchors": [
+        "John 6:26",
+        "Matt 11:5"
+      ],
+      "prerequisites": [
+        "AX-10",
+        "TH-02"
+      ],
+      "related": [
+        "AP-11",
+        "AP-14"
+      ],
+      "grammatical_kind": "doctrine_noun"
+    },
+    {
+      "id": "TH-10",
+      "slug": "prophecy-as-structural-trajectory",
+      "title": "Prophecy as Structural Trajectory",
+      "wing": "encyclopedia",
+      "category": "theology",
+      "status": "stub",
+      "priority": 2,
+      "summary": "Prophets read covenant cause-and-effect under God's fixed blueprint—exposing where extraction collapses.",
+      "book_refs": [
+        "Vol II, Ch. 16-17"
+      ],
+      "scripture_anchors": [
+        "Isa 46:10",
+        "Amos 5:24"
+      ],
+      "prerequisites": [
+        "AX-04",
+        "TH-01"
+      ],
+      "related": [
+        "SC-04",
+        "SC-06"
+      ],
+      "grammatical_kind": "doctrine_noun"
+    },
+    {
+      "id": "TH-11",
+      "slug": "kingdom-of-god-eschatology",
+      "title": "Kingdom of God & Eschatology",
+      "wing": "encyclopedia",
+      "category": "theology",
+      "status": "stub",
+      "priority": 1,
+      "summary": "Christ's reign renews earth, justice, and labor rather than abandoning creation in a cloud escape.",
+      "book_refs": [
+        "Vol II, Ch. 15, 17"
+      ],
+      "scripture_anchors": [
+        "Matt 6:10",
+        "Rev 21:1"
+      ],
+      "prerequisites": [
+        "TH-03",
+        "TH-10"
+      ],
+      "related": [
+        "AP-07",
+        "SC-09"
+      ],
+      "grammatical_kind": "doctrine_noun"
+    },
+    {
+      "id": "TH-12",
+      "slug": "free-will-as-pedalion-steering",
+      "title": "Free Will as Pedalion Steering",
+      "wing": "encyclopedia",
+      "category": "theology",
+      "status": "stub",
+      "priority": 1,
+      "summary": "Real finite steering of the 4D head bounded by tail mass—neither autonomous magic nor fatalist puppetry.",
+      "book_refs": [
+        "Vol II, Ch. 10"
+      ],
+      "scripture_anchors": [
+        "Deut 30:19",
+        "Jas 3:4"
+      ],
+      "prerequisites": [
+        "AX-03",
+        "TH-01"
+      ],
+      "related": [
+        "AP-03"
+      ],
+      "grammatical_kind": "doctrine_noun"
+    },
+    {
+      "id": "TH-13",
+      "slug": "soul-and-spirit-nephesh-pneuma",
+      "title": "Soul & Spirit (Nephesh & Pneuma)",
+      "wing": "encyclopedia",
+      "category": "theology",
+      "status": "stub",
+      "priority": 2,
+      "summary": "Hebrew nephesh (breathing living creature) and pneuma (wind/breath/animating drive) grounded in embodied life.",
+      "book_refs": [
+        "Vol II, Ch. 04, 18"
+      ],
+      "scripture_anchors": [
+        "Gen 2:7",
+        "Eccl 12:7"
+      ],
+      "prerequisites": [
+        "AX-02",
+        "AX-13"
+      ],
+      "related": [
+        "SC-01"
+      ],
+      "grammatical_kind": "doctrine_noun"
+    },
+    {
+      "id": "TH-14",
+      "slug": "suffering-as-structuring-force",
+      "title": "Suffering & Pain as Structuring Force",
+      "wing": "encyclopedia",
+      "category": "theology",
+      "status": "stub",
+      "priority": 2,
+      "summary": "Friction and constraint test real structure and strip illusions; painless comfort builds brittle worlds.",
+      "book_refs": [
+        "Vol II, Ch. 05, 11"
+      ],
+      "scripture_anchors": [
+        "Rom 5:3",
+        "Heb 12:11"
+      ],
+      "prerequisites": [
+        "AX-05",
+        "TH-03"
+      ],
+      "related": [
+        "AP-11"
+      ],
+      "grammatical_kind": "doctrine_noun"
+    },
+    {
+      "id": "TH-15",
+      "slug": "church-and-living-community",
+      "title": "The Church as Producer & Covenant Body",
+      "wing": "encyclopedia",
+      "category": "theology",
+      "status": "stub",
+      "priority": 2,
+      "summary": "The ekklesia as a concrete mutual-aid body practicing Scripture rather than an extractive credential guild.",
+      "book_refs": [
+        "Vol I, Ch. 8",
+        "Vol II, Ch. 13-15"
+      ],
+      "scripture_anchors": [
+        "Acts 2:42",
+        "1Cor 12:25"
+      ],
+      "prerequisites": [
+        "AX-08",
+        "AX-09",
+        "AX-11"
+      ],
+      "related": [
+        "AP-05",
+        "AP-10",
+        "RD-10"
+      ],
+      "grammatical_kind": "doctrine_noun"
+    },
+    {
+      "id": "SC-01",
+      "slug": "genesis-1-to-2-creation-standard",
+      "title": "Genesis 1:1–2:3 — Environmental Standardization",
+      "wing": "scripture",
+      "category": "old-testament",
+      "status": "published",
+      "priority": 1,
+      "summary": "Creation narrated as disciplined ordering of land, boundaries, work rhythm, and rest.",
+      "book_refs": [
+        "Vol II, Ch. 04"
+      ],
+      "scripture_anchors": [
+        "Gen 1:1",
+        "Gen 2:2",
+        "Matt 19:4"
+      ],
+      "prerequisites": [
+        "AX-01"
+      ],
+      "related": [
+        "AX-02",
+        "TH-13",
+        "AP-14"
+      ],
+      "grammatical_kind": "scripture_passage"
+    },
+    {
+      "id": "SC-02",
+      "slug": "genesis-3-to-11-fall-and-monopoly",
+      "title": "Genesis 3–11 — Fall, Labor Toil & Babel",
+      "wing": "scripture",
+      "category": "old-testament",
+      "status": "stub",
+      "priority": 2,
+      "summary": "Rupture of trust, survival toil, first bloodshed, and centralized tower monopoly.",
+      "book_refs": [
+        "Vol II, Ch. 15"
+      ],
+      "scripture_anchors": [
+        "Gen 3:19",
+        "Gen 11:4"
+      ],
+      "prerequisites": [
+        "SC-01",
+        "AX-02"
+      ],
+      "related": [
+        "TH-04",
+        "RD-01"
+      ],
+      "grammatical_kind": "scripture_passage"
+    },
+    {
+      "id": "SC-03",
+      "slug": "exodus-5-pharaoh-speed-up",
+      "title": "Exodus 5 — Pharaoh Invented the Speed-Up",
+      "wing": "scripture",
+      "category": "old-testament",
+      "status": "published",
+      "priority": 1,
+      "summary": "Cutting straw while demanding identical brick quotas exposes the timeless mechanics of imperial labor extraction.",
+      "book_refs": [
+        "Vol I, Ch. 3",
+        "Vol II, Ch. 15"
+      ],
+      "scripture_anchors": [
+        "Exod 5:7",
+        "Exod 5:8",
+        "Jas 5:4"
+      ],
+      "prerequisites": [
+        "AX-02"
+      ],
+      "related": [
+        "RD-01",
+        "AP-21"
+      ],
+      "grammatical_kind": "scripture_passage"
+    },
+    {
+      "id": "SC-04",
+      "slug": "amos-5-justice-and-weights",
+      "title": "Amos 5 — Justice, Rent & Honest Weights",
+      "wing": "scripture",
+      "category": "old-testament",
+      "status": "stub",
+      "priority": 2,
+      "summary": "God rejects temple song when landlords trample grain-producers and rig balances.",
+      "book_refs": [
+        "Vol I, Ch. 4",
+        "Vol III, Ch. 01"
+      ],
+      "scripture_anchors": [
+        "Amos 5:11",
+        "Amos 5:24"
+      ],
+      "prerequisites": [
+        "TH-10"
+      ],
+      "related": [
+        "AP-17",
+        "RD-01"
+      ],
+      "grammatical_kind": "scripture_passage"
+    },
+    {
+      "id": "SC-05",
+      "slug": "psalms-46-and-82-fortress-and-court",
+      "title": "Psalms 46 & 82 — Fortress & Judgment on Rulers",
+      "wing": "scripture",
+      "category": "old-testament",
+      "status": "stub",
+      "priority": 2,
+      "summary": "Stability amid collapsing empires and direct indictment of corrupt judges who shield the wicked.",
+      "book_refs": [
+        "Vol II, Ch. 11, 15"
+      ],
+      "scripture_anchors": [
+        "Ps 46:1",
+        "Ps 82:3"
+      ],
+      "prerequisites": [
+        "AX-12",
+        "TH-01"
+      ],
+      "related": [
+        "RD-02"
+      ],
+      "grammatical_kind": "scripture_passage"
+    },
+    {
+      "id": "SC-06",
+      "slug": "isaiah-46-10-atzati-reverse-destiny",
+      "title": "Isaiah 46:10 — Atzati (Locked Blueprint)",
+      "wing": "scripture",
+      "category": "old-testament",
+      "status": "published",
+      "priority": 1,
+      "summary": "Declaring the end from the beginning: Yahweh's counsel (atzati) stands as a binding architectural schematic.",
+      "book_refs": [
+        "Vol II, Ch. 17"
+      ],
+      "scripture_anchors": [
+        "Isa 46:10"
+      ],
+      "prerequisites": [
+        "AX-04",
+        "TH-01"
+      ],
+      "related": [
+        "AP-03",
+        "SC-12"
+      ],
+      "grammatical_kind": "scripture_passage"
+    },
+    {
+      "id": "SC-07",
+      "slug": "matthew-5-to-7-sermon-on-the-mount",
+      "title": "Matthew 5–7 — House Built on Rock",
+      "wing": "scripture",
+      "category": "new-testament",
+      "status": "published",
+      "priority": 1,
+      "summary": "Hearing and doing Christ's words is structural foundation engineering that survives flood load.",
+      "book_refs": [
+        "Vol I, Ch. 1",
+        "Vol II, Ch. 02"
+      ],
+      "scripture_anchors": [
+        "Matt 5:37",
+        "Matt 7:24"
+      ],
+      "prerequisites": [
+        "AX-01",
+        "TH-07"
+      ],
+      "related": [
+        "AP-05",
+        "AP-15",
+        "SC-08"
+      ],
+      "grammatical_kind": "scripture_passage"
+    },
+    {
+      "id": "SC-08",
+      "slug": "matthew-6-24-mammon-two-masters",
+      "title": "Matthew 6:24 — You Cannot Serve God and Mammon",
+      "wing": "scripture",
+      "category": "new-testament",
+      "status": "stub",
+      "priority": 1,
+      "summary": "Incompatible master-systems: covenant loyalty cannot coexist with hoarded wealth worship.",
+      "book_refs": [
+        "Vol I, Ch. 3",
+        "Vol II, Ch. 15"
+      ],
+      "scripture_anchors": [
+        "Matt 6:24"
+      ],
+      "prerequisites": [
+        "SC-07",
+        "AX-02"
+      ],
+      "related": [
+        "AP-17",
+        "RD-12"
+      ],
+      "grammatical_kind": "scripture_passage"
+    },
+    {
+      "id": "SC-09",
+      "slug": "parables-of-the-kingdom",
+      "title": "Parables of the Kingdom — Seed, Debt & Vineyard",
+      "wing": "scripture",
+      "category": "new-testament",
+      "status": "stub",
+      "priority": 2,
+      "summary": "Jesus taught kingdom mechanics through grain, leaven, wages, debts, and harvest—not abstract metaphysics.",
+      "book_refs": [
+        "Vol II, Ch. 13-14"
+      ],
+      "scripture_anchors": [
+        "Matt 13:31",
+        "Matt 20:1"
+      ],
+      "prerequisites": [
+        "TH-11"
+      ],
+      "related": [
+        "AP-07"
+      ],
+      "grammatical_kind": "scripture_passage"
+    },
+    {
+      "id": "SC-10",
+      "slug": "john-1-logos-and-flesh",
+      "title": "John 1:1–14 — Logos Became Flesh",
+      "wing": "scripture",
+      "category": "new-testament",
+      "status": "stub",
+      "priority": 1,
+      "summary": "The ordering Word took physical flesh and dwelt among working people.",
+      "book_refs": [
+        "Vol II, Ch. 18"
+      ],
+      "scripture_anchors": [
+        "John 1:1",
+        "John 1:14"
+      ],
+      "prerequisites": [
+        "TH-02"
+      ],
+      "related": [
+        "AP-01"
+      ],
+      "grammatical_kind": "scripture_passage"
+    },
+    {
+      "id": "SC-11",
+      "slug": "romans-6-to-8-law-sin-and-grace",
+      "title": "Romans 6–8 — Slavery, Law & Creation Groaning",
+      "wing": "scripture",
+      "category": "new-testament",
+      "status": "stub",
+      "priority": 1,
+      "summary": "Liberation from sin's master-system into embodied righteousness and physical renewal of creation.",
+      "book_refs": [
+        "Vol II, Ch. 10-12"
+      ],
+      "scripture_anchors": [
+        "Rom 6:23",
+        "Rom 8:22"
+      ],
+      "prerequisites": [
+        "TH-03",
+        "TH-04",
+        "TH-06"
+      ],
+      "related": [
+        "AP-03",
+        "AP-04"
+      ],
+      "grammatical_kind": "scripture_passage"
+    },
+    {
+      "id": "SC-12",
+      "slug": "philippians-3-13-14-skopos",
+      "title": "Philippians 3:13–14 — Pressing Toward the Skopos",
+      "wing": "scripture",
+      "category": "new-testament",
+      "status": "stub",
+      "priority": 1,
+      "summary": "Leaving sunk tail-error behind while steering hard toward the locked forward marker (skopos).",
+      "book_refs": [
+        "Vol II, Ch. 17"
+      ],
+      "scripture_anchors": [
+        "Phil 3:13",
+        "Phil 3:14"
+      ],
+      "prerequisites": [
+        "AX-03",
+        "AX-04"
+      ],
+      "related": [
+        "SC-06",
+        "TH-12"
+      ],
+      "grammatical_kind": "scripture_passage"
+    },
+    {
+      "id": "AP-01",
+      "slug": "islam-tawhid-and-incarnation",
+      "title": "Islam: Tawhid vs. Relational Incarnation",
+      "wing": "apologetics",
+      "category": "islam",
+      "status": "stub",
+      "priority": 1,
+      "summary": "Answering Islamic objections to the Incarnation without biological caricature, grounded in John 1 and L-H-C mechanics.",
+      "book_refs": [
+        "Vol II, Ch. 18"
+      ],
+      "scripture_anchors": [
+        "John 1:1",
+        "John 1:14",
+        "Phil 2:7"
+      ],
+      "prerequisites": [
+        "AX-06",
+        "TH-01",
+        "TH-02",
+        "SC-10"
+      ],
+      "related": [
+        "AP-02"
+      ],
+      "grammatical_kind": "apologetics_position"
+    },
+    {
+      "id": "AP-02",
+      "slug": "islam-tahreef-and-crucifixion",
+      "title": "Islam: Tahreef & Crucifixion Continuity",
+      "wing": "apologetics",
+      "category": "islam",
+      "status": "stub",
+      "priority": 1,
+      "summary": "Why manuscript evidence (OSHB/SBLGNT) and 1 Cor 15 eyewitness continuity refute late claims of textual erasure and non-crucifixion.",
+      "book_refs": [
+        "Vol II, Ch. 12, 16"
+      ],
+      "scripture_anchors": [
+        "1Cor 15:3",
+        "1Cor 15:14"
+      ],
+      "prerequisites": [
+        "TH-03",
+        "AX-07"
+      ],
+      "related": [
+        "AP-01",
+        "AP-13"
+      ],
+      "grammatical_kind": "apologetics_position"
+    },
+    {
+      "id": "AP-03",
+      "slug": "reformed-tulip-vs-4d-steering",
+      "title": "Reformed/Calvinist: Determinism vs. 4D Pedalion Steering",
+      "wing": "apologetics",
+      "category": "reformed",
+      "status": "stub",
+      "priority": 1,
+      "summary": "Preserving God's locked schematic sovereignty (atzati) without collapsing human moral steering into fatalist puppetry.",
+      "book_refs": [
+        "Vol II, Ch. 10, 17"
+      ],
+      "scripture_anchors": [
+        "Isa 46:10",
+        "Deut 30:19",
+        "Rom 8:28"
+      ],
+      "prerequisites": [
+        "AX-03",
+        "AX-04",
+        "TH-01",
+        "TH-12",
+        "SC-06",
+        "SC-11"
+      ],
+      "related": [
+        "AP-04"
+      ],
+      "grammatical_kind": "apologetics_position"
+    },
+    {
+      "id": "AP-04",
+      "slug": "reformed-faith-works-and-imputation",
+      "title": "Reformed/Calvinist: Sola Scriptura, Works & Real Repair",
+      "wing": "apologetics",
+      "category": "reformed",
+      "status": "stub",
+      "priority": 1,
+      "summary": "Uniting unmerited grace with real physical repentance and shop-floor obedience rather than courtroom-only fiction.",
+      "book_refs": [
+        "Vol I, Ch. 1, 6",
+        "Vol II, Ch. 02"
+      ],
+      "scripture_anchors": [
+        "Eph 2:8",
+        "Jas 2:17",
+        "Rom 6:23"
+      ],
+      "prerequisites": [
+        "TH-05",
+        "TH-06",
+        "TH-07",
+        "SC-11"
+      ],
+      "related": [
+        "AP-03",
+        "AP-08"
+      ],
+      "grammatical_kind": "apologetics_position"
+    },
+    {
+      "id": "AP-05",
+      "slug": "catholic-magisterium-vs-continuity",
+      "title": "Roman Catholic: Magisterium, The Sapling vs. The Oak, and The Mirror Problem",
+      "wing": "apologetics",
+      "category": "catholic",
+      "status": "published",
+      "priority": 1,
+      "summary": "Sublating modern Rome's institutional monopoly claim via the Sapling-and-Oak model, Eusebius V.24, and the Mirror Problem?honoring early Catholic containment while rejecting retroactive infallibility.",
+      "book_refs": [
+        "Vol II, Ch. 13-15"
+      ],
+      "scripture_anchors": [
+        "Rom 11:17",
+        "Rom 11:18",
+        "Acts 17:11",
+        "Matt 7:24",
+        "2Tim 3:16",
+        "Matt 5:17",
+        "Matt 16:18",
+        "Matt 16:23"
+      ],
+      "prerequisites": [
+        "AX-07",
+        "AX-08",
+        "TH-15",
+        "SC-07",
+        "AX-16"
+      ],
+      "related": [
+        "AP-06",
+        "AP-09",
+        "AP-23",
+        "AX-19"
+      ],
+      "grammatical_kind": "apologetics_position"
+    },
+    {
+      "id": "AP-06",
+      "slug": "catholic-sacraments-and-natural-law",
+      "title": "Roman Catholic: Sacraments & Natural Law vs. Chemistry",
+      "wing": "apologetics",
+      "category": "catholic",
+      "status": "stub",
+      "priority": 1,
+      "summary": "Respecting historical Christian liturgy while separating observable physical survival law from scholastic alchemy.",
+      "book_refs": [
+        "Vol II, Ch. 04, 13"
+      ],
+      "scripture_anchors": [
+        "1Cor 11:26",
+        "Rom 2:15"
+      ],
+      "prerequisites": [
+        "AX-09",
+        "AX-10",
+        "TH-15"
+      ],
+      "related": [
+        "AP-05"
+      ],
+      "grammatical_kind": "apologetics_position"
+    },
+    {
+      "id": "AP-07",
+      "slug": "evangelical-rapture-vs-earthly-resurrection",
+      "title": "Evangelical: Rapture Escapism vs. Earthly Resurrection",
+      "wing": "apologetics",
+      "category": "evangelical",
+      "status": "stub",
+      "priority": 1,
+      "summary": "Why dispensationalist evacuation theology contradicts Scripture's bodily resurrection and earth-renewal continuity.",
+      "book_refs": [
+        "Vol II, Ch. 12, 15, 17"
+      ],
+      "scripture_anchors": [
+        "1Thess 4:17",
+        "Rev 21:1",
+        "Matt 6:10"
+      ],
+      "prerequisites": [
+        "AX-03",
+        "AX-07",
+        "TH-03",
+        "TH-11",
+        "SC-09"
+      ],
+      "related": [
+        "AP-08"
+      ],
+      "grammatical_kind": "apologetics_position"
+    },
+    {
+      "id": "AP-08",
+      "slug": "evangelical-prayer-quietism-vs-obedience",
+      "title": "Evangelical: Faith-Only Quietism vs. Embodied Repentance",
+      "wing": "apologetics",
+      "category": "evangelical",
+      "status": "stub",
+      "priority": 1,
+      "summary": "Exposing one-time 'sinner's prayer' ticket-punching against Jesus' plain call to costly obedience.",
+      "book_refs": [
+        "Vol I, Ch. 1",
+        "Vol II, Ch. 02"
+      ],
+      "scripture_anchors": [
+        "Matt 7:21",
+        "Jas 2:17"
+      ],
+      "prerequisites": [
+        "TH-07",
+        "SC-07"
+      ],
+      "related": [
+        "AP-04",
+        "AP-07"
+      ],
+      "grammatical_kind": "apologetics_position"
+    },
+    {
+      "id": "AP-09",
+      "slug": "orthodox-theosis-vs-lhc",
+      "title": "Eastern Orthodox: Theosis & Essence-Energies",
+      "wing": "apologetics",
+      "category": "orthodox",
+      "status": "stub",
+      "priority": 2,
+      "summary": "Engaging Eastern Theosis respectfully while keeping Creature/Creator boundaries clean and non-mystical.",
+      "book_refs": [
+        "Vol II, Ch. 09, 18"
+      ],
+      "scripture_anchors": [
+        "2Pet 1:4",
+        "John 17:21"
+      ],
+      "prerequisites": [
+        "AX-06",
+        "AX-10"
+      ],
+      "related": [
+        "AP-05",
+        "AP-10"
+      ],
+      "grammatical_kind": "apologetics_position"
+    },
+    {
+      "id": "AP-10",
+      "slug": "orthodox-councils-and-empire",
+      "title": "Eastern Orthodox: Councils, Monasticism & Empire",
+      "wing": "apologetics",
+      "category": "orthodox",
+      "status": "stub",
+      "priority": 2,
+      "summary": "Honoring early creedal guardrails while rejecting Byzantine state-church hierarchy and retreat from working-class labor.",
+      "book_refs": [
+        "Vol II, Ch. 14-15"
+      ],
+      "scripture_anchors": [
+        "Acts 2:42",
+        "Matt 20:25"
+      ],
+      "prerequisites": [
+        "AX-09",
+        "TH-15"
+      ],
+      "related": [
+        "AP-09",
+        "AP-21"
+      ],
+      "grammatical_kind": "apologetics_position"
+    },
+    {
+      "id": "AP-11",
+      "slug": "atheist-problem-of-evil-and-hiddenness",
+      "title": "Hard Atheist: Problem of Evil & Divine Hiddenness",
+      "wing": "apologetics",
+      "category": "hard-atheist",
+      "status": "stub",
+      "priority": 2,
+      "summary": "Why physical constraint and suffering are structural prerequisites for real agency, not disproof of God.",
+      "book_refs": [
+        "Vol II, Ch. 05, 11"
+      ],
+      "scripture_anchors": [
+        "Rom 5:3",
+        "Job 38:4"
+      ],
+      "prerequisites": [
+        "AX-05",
+        "TH-09",
+        "TH-14"
+      ],
+      "related": [
+        "AP-12"
+      ],
+      "grammatical_kind": "apologetics_position"
+    },
+    {
+      "id": "AP-12",
+      "slug": "atheist-historicity-and-survival-substrate",
+      "title": "Hard Atheist: Historicity of Jesus & Materialist Survival",
+      "wing": "apologetics",
+      "category": "hard-atheist",
+      "status": "published",
+      "priority": 2,
+      "summary": "Showing atheists why rejecting sky-magic does not refute historical Christianity's irreducible survival architecture.",
+      "book_refs": [
+        "Vol I, Ch. 2",
+        "Vol II, Ch. 04-06, 14"
+      ],
+      "scripture_anchors": [
+        "1Cor 15:6",
+        "Matt 7:24"
+      ],
+      "prerequisites": [
+        "AX-01",
+        "AX-09",
+        "AX-14"
+      ],
+      "related": [
+        "AP-11",
+        "AP-19"
+      ],
+      "grammatical_kind": "apologetics_position"
+    },
+    {
+      "id": "AP-13",
+      "slug": "secular-textual-criticism-and-canon",
+      "title": "Secular Academic: Textual Criticism & Canon Stability",
+      "wing": "apologetics",
+      "category": "secular-academic",
+      "status": "stub",
+      "priority": 2,
+      "summary": "Why documented manuscript variants in OSHB/SBLGNT confirm rather than dissolve the core theological record.",
+      "book_refs": [
+        "Vol II, Ch. 16"
+      ],
+      "scripture_anchors": [
+        "Luke 1:3",
+        "1Cor 15:3"
+      ],
+      "prerequisites": [
+        "AX-07",
+        "AX-09"
+      ],
+      "related": [
+        "AP-02",
+        "AP-14"
+      ],
+      "grammatical_kind": "apologetics_position"
+    },
+    {
+      "id": "AP-14",
+      "slug": "secular-myth-vs-survival-engineering",
+      "title": "Secular Academic: Bronze-Age Myth vs. Survival Engineering",
+      "wing": "apologetics",
+      "category": "secular-academic",
+      "status": "stub",
+      "priority": 2,
+      "summary": "Exposing how academic reduction misses agricultural, debt, and labor-preservation mechanics embedded in Hebrew/Greek roots.",
+      "book_refs": [
+        "Vol II, Ch. 04, 13"
+      ],
+      "scripture_anchors": [
+        "Gen 1:1",
+        "Exod 5:7"
+      ],
+      "prerequisites": [
+        "AX-14",
+        "SC-01",
+        "SC-03"
+      ],
+      "related": [
+        "AP-13"
+      ],
+      "grammatical_kind": "apologetics_position"
+    },
+    {
+      "id": "AP-15",
+      "slug": "mainline-therapeutic-deism",
+      "title": "Mainline Protestant: Therapeutic Deism vs. Cross-Bearing",
+      "wing": "apologetics",
+      "category": "mainline",
+      "status": "stub",
+      "priority": 3,
+      "summary": "Why comfortable therapy-religion strips out sin, accountability, and real structural cost.",
+      "book_refs": [
+        "Vol I, Ch. 1, 7",
+        "Vol II, Ch. 05"
+      ],
+      "scripture_anchors": [
+        "Matt 5:37",
+        "Luke 9:23"
+      ],
+      "prerequisites": [
+        "AX-07",
+        "TH-04",
+        "SC-07"
+      ],
+      "related": [
+        "AP-16"
+      ],
+      "grammatical_kind": "apologetics_position"
+    },
+    {
+      "id": "AP-16",
+      "slug": "mainline-symbolic-only-reduction",
+      "title": "Mainline Protestant: Symbolic Reduction vs. Physical Stakes",
+      "wing": "apologetics",
+      "category": "mainline",
+      "status": "stub",
+      "priority": 3,
+      "summary": "Refuting purely metaphorical readings that keep church vocabulary while surrendering physical resurrection.",
+      "book_refs": [
+        "Vol II, Ch. 12"
+      ],
+      "scripture_anchors": [
+        "1Cor 15:14",
+        "John 1:14"
+      ],
+      "prerequisites": [
+        "TH-03",
+        "AX-10"
+      ],
+      "related": [
+        "AP-15"
+      ],
+      "grammatical_kind": "apologetics_position"
+    },
+    {
+      "id": "AP-17",
+      "slug": "liberalism-individualism-vs-sub-object",
+      "title": "Liberal/Libertarian: Atomized Individualism vs. Sub-Object",
+      "wing": "apologetics",
+      "category": "political-economic",
+      "status": "stub",
+      "priority": 3,
+      "summary": "Why human survival depends on real relational trust fields and covenant limits rather than atomized market contracts.",
+      "book_refs": [
+        "Vol II, Ch. 08, 15",
+        "Vol III, Ch. 04"
+      ],
+      "scripture_anchors": [
+        "Matt 6:24",
+        "Amos 5:11"
+      ],
+      "prerequisites": [
+        "AX-11",
+        "SC-04",
+        "SC-08",
+        "RD-04"
+      ],
+      "related": [
+        "AP-18"
+      ],
+      "grammatical_kind": "apologetics_position"
+    },
+    {
+      "id": "AP-18",
+      "slug": "liberalism-desk-rights-vs-producer-duty",
+      "title": "Liberal/Libertarian: Desk Abstraction vs. Producer Duty",
+      "wing": "apologetics",
+      "category": "political-economic",
+      "status": "stub",
+      "priority": 3,
+      "summary": "Exposing formal legal 'freedom' that leaves working families trapped under extractive rent and speed-up.",
+      "book_refs": [
+        "Vol III, Ch. 03-06"
+      ],
+      "scripture_anchors": [
+        "Exod 5:8",
+        "Jas 5:4"
+      ],
+      "prerequisites": [
+        "AX-02",
+        "RD-03",
+        "RD-04"
+      ],
+      "related": [
+        "AP-17",
+        "RD-06"
+      ],
+      "grammatical_kind": "apologetics_position"
+    },
+    {
+      "id": "AP-19",
+      "slug": "orthodox-marxist-opium-vs-substrate",
+      "title": "Orthodox Marxism: 'Opium of the People' vs. Substrate",
+      "wing": "apologetics",
+      "category": "political-economic",
+      "status": "stub",
+      "priority": 3,
+      "summary": "Agreeing that empire-captured religion drugs workers while proving real Christian continuity built working-class resilience.",
+      "book_refs": [
+        "Vol II, Ch. 14-15",
+        "Vol III, Ch. 02"
+      ],
+      "scripture_anchors": [
+        "Matt 7:24",
+        "Acts 2:44"
+      ],
+      "prerequisites": [
+        "AX-09",
+        "AX-15",
+        "RD-02",
+        "AX-17"
+      ],
+      "related": [
+        "AP-12",
+        "AP-20"
+      ],
+      "grammatical_kind": "apologetics_position"
+    },
+    {
+      "id": "AP-20",
+      "slug": "orthodox-marxist-vanguard-vs-common-sense",
+      "title": "Orthodox Marxism: Vanguard Jargon vs. Common Sense",
+      "wing": "apologetics",
+      "category": "political-economic",
+      "status": "stub",
+      "priority": 3,
+      "summary": "Why working-class sovereignty speaks plain breakroom English rather than imported academic terminology.",
+      "book_refs": [
+        "Vol III, Ch. 08-09, 16"
+      ],
+      "scripture_anchors": [
+        "1Cor 14:9"
+      ],
+      "prerequisites": [
+        "AX-15",
+        "RD-08",
+        "RD-09",
+        "RD-16",
+        "AX-17"
+      ],
+      "related": [
+        "AP-19"
+      ],
+      "grammatical_kind": "apologetics_position"
+    },
+    {
+      "id": "AP-21",
+      "slug": "nationalist-two-flags-vs-empire",
+      "title": "Religious Nationalism: Two Flags, One Class",
+      "wing": "apologetics",
+      "category": "political-economic",
+      "status": "stub",
+      "priority": 3,
+      "summary": "Why producers under rival national banners share the same material struggle against extractive oligarchs.",
+      "book_refs": [
+        "Vol II, Ch. 15",
+        "Vol III, Ch. 14"
+      ],
+      "scripture_anchors": [
+        "Exod 5:7",
+        "Gal 3:28"
+      ],
+      "prerequisites": [
+        "SC-03",
+        "RD-07",
+        "RD-14"
+      ],
+      "related": [
+        "AP-22"
+      ],
+      "grammatical_kind": "apologetics_position"
+    },
+    {
+      "id": "AP-22",
+      "slug": "dugin-fourth-position-vs-producer-republic",
+      "title": "Duginism: Mystical Autocracy vs. Producer Republic",
+      "wing": "apologetics",
+      "category": "political-economic",
+      "status": "stub",
+      "priority": 3,
+      "summary": "Rejecting neo-imperial geopolitical mysticism in favor of concrete local producer self-governance.",
+      "book_refs": [
+        "Vol III, Ch. 03, 14-15"
+      ],
+      "scripture_anchors": [
+        "Matt 20:25",
+        "Ps 82:3"
+      ],
+      "prerequisites": [
+        "RD-03",
+        "RD-14",
+        "RD-15"
+      ],
+      "related": [
+        "AP-21"
+      ],
+      "grammatical_kind": "apologetics_position"
+    },
+    {
+      "id": "AP-23",
+      "slug": "catholic-perpetual-virginity-and-motherhood",
+      "title": "Roman Catholic: Mary's Perpetual Virginity, Greek Kinship & Embodied Motherhood",
+      "wing": "apologetics",
+      "category": "catholic",
+      "status": "published",
+      "priority": 1,
+      "summary": "Examining Semper Virgo via SBLGNT/MorphGNT Greek (adelphos vs. anepsios), Jerome vs. Origen/Basil/Tertullian, and why Materialist Christianity honors ordinary embodied motherhood without Gnostic asceticism.",
+      "book_refs": [
+        "Vol II, Ch. 04, 13-14"
+      ],
+      "scripture_anchors": [
+        "Matt 1:25",
+        "Matt 13:55",
+        "Mark 6:3",
+        "Luke 2:7",
+        "John 7:5",
+        "John 19:26",
+        "Col 4:10",
+        "Rom 11:18"
+      ],
+      "prerequisites": [
+        "AX-02",
+        "AX-10",
+        "TH-02",
+        "AP-05"
+      ],
+      "related": [
+        "AP-06",
+        "AP-09"
+      ],
+      "grammatical_kind": "apologetics_position"
+    },
+    {
+      "id": "RD-00",
+      "slug": "view-from-the-ditch",
+      "title": "Prologue: The View from the Ditch",
+      "wing": "redneck-dictatorship",
+      "category": "foundations",
+      "status": "published",
+      "priority": 1,
+      "summary": "Starting political economy from the physical job site and ditch rather than university seminar rooms.",
+      "book_refs": [
+        "Vol III, Ch. 00"
+      ],
+      "scripture_anchors": [
+        "Gen 3:19"
+      ],
+      "prerequisites": [
+        "AX-02",
+        "AX-15",
+        "AX-17",
+        "AX-21"
+      ],
+      "related": [
+        "RD-01",
+        "RD-02"
+      ],
+      "grammatical_kind": "applied_essay"
+    },
+    {
+      "id": "RD-01",
+      "slug": "aint-nothin-fancy-about-justice",
+      "title": "Ain't Nothin' Fancy About Justice",
+      "wing": "redneck-dictatorship",
+      "category": "foundations",
+      "status": "published",
+      "priority": 1,
+      "summary": "Justice measured by honest wages, unrigged scales, and food on the table rather than procedural slogans.",
+      "book_refs": [
+        "Vol III, Ch. 01"
+      ],
+      "scripture_anchors": [
+        "Amos 5:24",
+        "Exod 5:7"
+      ],
+      "prerequisites": [
+        "RD-00",
+        "SC-03",
+        "SC-04"
+      ],
+      "related": [
+        "AX-02",
+        "RD-02"
+      ],
+      "grammatical_kind": "applied_essay"
+    },
+    {
+      "id": "RD-02",
+      "slug": "god-grit-and-the-shop-floor",
+      "title": "God, Grit & the Shop Floor",
+      "wing": "redneck-dictatorship",
+      "category": "foundations",
+      "status": "published",
+      "priority": 1,
+      "summary": "How rural faith and blue-collar craft discipline form real resistance to extraction.",
+      "book_refs": [
+        "Vol III, Ch. 02"
+      ],
+      "scripture_anchors": [
+        "Ps 46:1",
+        "Acts 2:44"
+      ],
+      "prerequisites": [
+        "RD-01",
+        "AX-09"
+      ],
+      "related": [
+        "AP-19",
+        "SC-05"
+      ],
+      "grammatical_kind": "applied_essay"
+    },
+    {
+      "id": "RD-03",
+      "slug": "the-dirt-road-republic",
+      "title": "The Dirt Road Republic",
+      "wing": "redneck-dictatorship",
+      "category": "foundations",
+      "status": "published",
+      "priority": 1,
+      "summary": "Local working-class mutual responsibility as the real constitutional bedrock.",
+      "book_refs": [
+        "Vol III, Ch. 03"
+      ],
+      "scripture_anchors": [
+        "Ps 82:3"
+      ],
+      "prerequisites": [
+        "RD-02"
+      ],
+      "related": [
+        "RD-04",
+        "AP-18",
+        "AP-22"
+      ],
+      "grammatical_kind": "applied_essay"
+    },
+    {
+      "id": "RD-04",
+      "slug": "when-liberalism-moved-to-the-city",
+      "title": "When Liberalism Moved to the City",
+      "wing": "redneck-dictatorship",
+      "category": "class-diagnosis",
+      "status": "stub",
+      "priority": 2,
+      "summary": "How credentialed desk managers detached political theory from rural and industrial production.",
+      "book_refs": [
+        "Vol III, Ch. 04"
+      ],
+      "scripture_anchors": [
+        "Matt 6:24"
+      ],
+      "prerequisites": [
+        "RD-03"
+      ],
+      "related": [
+        "AP-17",
+        "AP-18",
+        "RD-05"
+      ],
+      "grammatical_kind": "applied_essay"
+    },
+    {
+      "id": "RD-05",
+      "slug": "cultural-mockery-as-class-war",
+      "title": "Cultural Mockery as Class War",
+      "wing": "redneck-dictatorship",
+      "category": "class-diagnosis",
+      "status": "stub",
+      "priority": 2,
+      "summary": "Weaponized contempt against working-class speech and faith used to break solidarity.",
+      "book_refs": [
+        "Vol III, Ch. 05"
+      ],
+      "scripture_anchors": [
+        "1Cor 1:27"
+      ],
+      "prerequisites": [
+        "RD-04"
+      ],
+      "related": [
+        "RD-06"
+      ],
+      "grammatical_kind": "applied_essay"
+    },
+    {
+      "id": "RD-06",
+      "slug": "the-revolt-of-the-useful",
+      "title": "The Revolt of the Useful",
+      "wing": "redneck-dictatorship",
+      "category": "class-diagnosis",
+      "status": "stub",
+      "priority": 2,
+      "summary": "Producers who wire grids, grow food, and maintain infrastructure reclaiming social authority.",
+      "book_refs": [
+        "Vol III, Ch. 06"
+      ],
+      "scripture_anchors": [
+        "2Thess 3:10"
+      ],
+      "prerequisites": [
+        "RD-05"
+      ],
+      "related": [
+        "AP-18",
+        "RD-07"
+      ],
+      "grammatical_kind": "applied_essay"
+    },
+    {
+      "id": "RD-07",
+      "slug": "from-patriot-to-producer",
+      "title": "From Patriot to Producer: The Five Steps",
+      "wing": "redneck-dictatorship",
+      "category": "strategy",
+      "status": "stub",
+      "priority": 2,
+      "summary": "Redirecting honest love of home away from corporate wars and toward neighbor sovereignty.",
+      "book_refs": [
+        "Vol III, Ch. 07"
+      ],
+      "scripture_anchors": [
+        "Matt 22:39"
+      ],
+      "prerequisites": [
+        "RD-06"
+      ],
+      "related": [
+        "AP-21",
+        "RD-08"
+      ],
+      "grammatical_kind": "applied_essay"
+    },
+    {
+      "id": "RD-08",
+      "slug": "the-redneck-mass-line",
+      "title": "The Redneck Mass Line",
+      "wing": "redneck-dictatorship",
+      "category": "strategy",
+      "status": "stub",
+      "priority": 2,
+      "summary": "Listening to shop-floor knowledge, refining it rigorously, and returning it as shared action.",
+      "book_refs": [
+        "Vol III, Ch. 08"
+      ],
+      "scripture_anchors": [
+        "Prov 11:14"
+      ],
+      "prerequisites": [
+        "RD-07"
+      ],
+      "related": [
+        "AP-20",
+        "RD-09"
+      ],
+      "grammatical_kind": "applied_essay"
+    },
+    {
+      "id": "RD-09",
+      "slug": "common-sense-as-method",
+      "title": "Common Sense as Method",
+      "wing": "redneck-dictatorship",
+      "category": "strategy",
+      "status": "stub",
+      "priority": 2,
+      "summary": "Dialectical troubleshooting grounded in observable cause, physical load, and plain speech.",
+      "book_refs": [
+        "Vol III, Ch. 09"
+      ],
+      "scripture_anchors": [
+        "Matt 16:3"
+      ],
+      "prerequisites": [
+        "RD-08",
+        "AX-15"
+      ],
+      "related": [
+        "AP-20",
+        "RD-10"
+      ],
+      "grammatical_kind": "applied_essay"
+    },
+    {
+      "id": "RD-10",
+      "slug": "the-peoples-shop",
+      "title": "The People's Shop",
+      "wing": "redneck-dictatorship",
+      "category": "institutions",
+      "status": "stub",
+      "priority": 2,
+      "summary": "Cooperative tool-banks, repair guilds, and local workshops run by the hands that turn the wrenches.",
+      "book_refs": [
+        "Vol III, Ch. 10"
+      ],
+      "scripture_anchors": [
+        "Acts 2:44"
+      ],
+      "prerequisites": [
+        "RD-09",
+        "TH-15"
+      ],
+      "related": [
+        "RD-11"
+      ],
+      "grammatical_kind": "applied_essay"
+    },
+    {
+      "id": "RD-11",
+      "slug": "planning-with-a-drawl",
+      "title": "Planning with a Drawl",
+      "wing": "redneck-dictatorship",
+      "category": "institutions",
+      "status": "stub",
+      "priority": 2,
+      "summary": "Practical local supply, grid, and harvest coordination without bloated central bureaucracy.",
+      "book_refs": [
+        "Vol III, Ch. 11"
+      ],
+      "scripture_anchors": [
+        "Luke 14:28"
+      ],
+      "prerequisites": [
+        "RD-10"
+      ],
+      "related": [
+        "RD-12"
+      ],
+      "grammatical_kind": "applied_essay"
+    },
+    {
+      "id": "RD-12",
+      "slug": "the-moral-economy-of-a-free-people",
+      "title": "The Moral Economy of a Free People",
+      "wing": "redneck-dictatorship",
+      "category": "institutions",
+      "status": "stub",
+      "priority": 2,
+      "summary": "Subordinating price and credit to household survival, honest scales, and anti-usury limits.",
+      "book_refs": [
+        "Vol III, Ch. 12"
+      ],
+      "scripture_anchors": [
+        "Matt 6:24",
+        "Deut 25:15"
+      ],
+      "prerequisites": [
+        "RD-11",
+        "SC-08"
+      ],
+      "related": [
+        "RD-13"
+      ],
+      "grammatical_kind": "applied_essay"
+    },
+    {
+      "id": "RD-13",
+      "slug": "the-peasant-road-and-the-pipeline-road",
+      "title": "The Peasant Road and the Pipeline Road",
+      "wing": "redneck-dictatorship",
+      "category": "coalition",
+      "status": "stub",
+      "priority": 3,
+      "summary": "Connecting rural land-stewards and energy/trades workers into one unified producer coalition.",
+      "book_refs": [
+        "Vol III, Ch. 13"
+      ],
+      "scripture_anchors": [
+        "Eccl 5:9"
+      ],
+      "prerequisites": [
+        "RD-12"
+      ],
+      "related": [
+        "RD-14"
+      ],
+      "grammatical_kind": "applied_essay"
+    },
+    {
+      "id": "RD-14",
+      "slug": "two-flags-one-class",
+      "title": "Two Flags, One Class",
+      "wing": "redneck-dictatorship",
+      "category": "coalition",
+      "status": "stub",
+      "priority": 1,
+      "summary": "Exposing how rival national symbols divide identical working families while extractors profit.",
+      "book_refs": [
+        "Vol III, Ch. 14"
+      ],
+      "scripture_anchors": [
+        "Gal 3:28"
+      ],
+      "prerequisites": [
+        "RD-13"
+      ],
+      "related": [
+        "AP-21",
+        "AP-22",
+        "RD-15"
+      ],
+      "grammatical_kind": "applied_essay"
+    },
+    {
+      "id": "RD-15",
+      "slug": "the-future-is-local-not-liberal",
+      "title": "The Future Is Local, Not Liberal",
+      "wing": "redneck-dictatorship",
+      "category": "coalition",
+      "status": "stub",
+      "priority": 2,
+      "summary": "Durable self-rule rooted in local watersheds, churches, and trades rather than globalized management.",
+      "book_refs": [
+        "Vol III, Ch. 15"
+      ],
+      "scripture_anchors": [
+        "Mic 4:4"
+      ],
+      "prerequisites": [
+        "RD-14"
+      ],
+      "related": [
+        "AP-22",
+        "RD-16"
+      ],
+      "grammatical_kind": "applied_essay"
+    },
+    {
+      "id": "RD-16",
+      "slug": "talk-like-we-build",
+      "title": "Talk Like We Build",
+      "wing": "redneck-dictatorship",
+      "category": "language",
+      "status": "stub",
+      "priority": 2,
+      "summary": "Refusing dead academic dialect in favor of concrete, accountable working-class language.",
+      "book_refs": [
+        "Vol III, Ch. 16"
+      ],
+      "scripture_anchors": [
+        "1Cor 14:9"
+      ],
+      "prerequisites": [
+        "RD-15",
+        "AX-15"
+      ],
+      "related": [
+        "AP-20",
+        "RD-17"
+      ],
+      "grammatical_kind": "applied_essay"
+    },
+    {
+      "id": "RD-17",
+      "slug": "epilogue-the-little-red-hat",
+      "title": "Epilogue: The Little Red Hat",
+      "wing": "redneck-dictatorship",
+      "category": "language",
+      "status": "stub",
+      "priority": 2,
+      "summary": "Closing emblem uniting hard work, plain faith, and uncaptured neighbor solidarity.",
+      "book_refs": [
+        "Vol III, Ch. 17"
+      ],
+      "scripture_anchors": [
+        "Phil 3:14"
+      ],
+      "prerequisites": [
+        "RD-16",
+        "AX-04"
+      ],
+      "related": [
+        "SC-12"
+      ],
+      "grammatical_kind": "applied_essay"
+    }
+  ]
+}

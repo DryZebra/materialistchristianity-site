@@ -1,131 +1,107 @@
-import Link from 'next/link';
-import { getAllWikiNodes, getNodesByCategory } from '@/lib/wiki';
-import WikiSearch from '@/components/WikiSearch';
+import Link from "next/link";
+import { ALL_NODES, getNodeUrl, readMarkdownInDir } from "@/lib/encyclopedia";
 
-const PILLAR_DESCRIPTIONS: Record<string, string> = {
-  '01-axioms': 'Foundational Metaphysics: Physical boundary conditions, matter preceding hierarchy, and truth as continuity.',
-  '02-thermodynamics': 'Biblical Mechanics: Sin as physical friction, grace as system lubrication, and error-correction in grace.',
-  '03-labor-and-torque': 'Social Production: Labor vs extraction/profit, union memory, and trust as universal commodity.',
-  '04-verse-forensics': 'Scripture Exegesis: Mechanical teardowns of Greek and Hebrew texts (hamartia, pistis, logos).',
-  '05-life-mechanics': 'Applied Life Mechanics: Deconstruction recovery, anxiety elimination, and reconstruction after collapse.'
+export const metadata = {
+  title: "Encyclopedia",
+  description: "Core axioms, theology, definitions, and structural mechanics of Materialist Christianity.",
 };
 
-const PILLAR_NAMES: Record<string, string> = {
-  '01-axioms': 'Pillar I: Structural Axioms',
-  '02-thermodynamics': 'Pillar II: Biblical Thermodynamics',
-  '03-labor-and-torque': 'Pillar III: Labor & Torque',
-  '04-verse-forensics': 'Pillar IV: Scriptural Forensics',
-  '05-life-mechanics': 'Pillar V: Applied Life Mechanics'
-};
-
-export default function WikiHome() {
-  const nodes = getAllWikiNodes();
-  const categories = getNodesByCategory();
-
-  const searchItems = nodes.map(({ content, ...n }) => ({
-    ...n,
-    type: 'node' as const,
-    url: `/wiki/${n.category}/${n.slug}`
-  }));
-
-  const pillarKeys = ['01-axioms', '02-thermodynamics', '03-labor-and-torque', '04-verse-forensics', '05-life-mechanics'];
+export default function WikiIndexPage() {
+  const axioms = ALL_NODES.filter((n) => n.wing === "encyclopedia" && n.category === "core-axioms");
+  const theology = ALL_NODES.filter((n) => n.wing === "encyclopedia" && n.category === "theology");
+  const allWiki = readMarkdownInDir(["wiki"]);
+  const coreEssays = allWiki.filter((a) => a.category !== "reference-archive");
+  const archiveEssays = allWiki.filter((a) => a.category === "reference-archive");
 
   return (
-    <div className="max-w-[1600px] mx-auto pb-32 px-4">
-      {/* HEADER */}
-      <header className="mb-16 border-l-8 border-signal pl-8 pt-8 relative overflow-hidden">
-        <div className="absolute top-0 right-0 font-mono text-[10px] opacity-20 uppercase tracking-[1em] rotate-90 origin-top-right translate-y-8 select-none">
-          Agentic Knowledge Hub // Ground Up
-        </div>
-        <h1 className="text-5xl md:text-8xl mb-4 uppercase leading-none font-black italic tracking-tighter">
-          Materialist Knowledge Hub
-        </h1>
-        <p className="text-lg md:text-2xl uppercase font-mono tracking-tight opacity-70 mb-12">
-          The Interconnected Mechanics of Materialist Christianity & Scriptural Physics
+    <div className="max-w-5xl mx-auto px-4 sm:px-6 py-10 space-y-10">
+      <header className="space-y-2 border-b pb-6" style={{ borderColor: "var(--border-hairline)" }}>
+        <p className="text-xs font-mono uppercase tracking-wider" style={{ color: "var(--accent)" }}>
+          Wing 2 · The Encyclopedia
         </p>
-
-        <WikiSearch items={searchItems} />
+        <h1 className="text-3xl font-bold tracking-tight">Encyclopedia &amp; Definitions</h1>
+        <p className="text-sm sm:text-base max-w-2xl" style={{ color: "var(--text-muted)" }}>
+          Core axioms, theological doctrine, and plain-English mechanics indexed by dependency order.
+        </p>
       </header>
 
-      {/* 5 CANONICAL PILLARS GRID */}
-      <section className="mb-24">
-        <h2 className="text-3xl md:text-5xl uppercase font-black tracking-tighter italic mb-12 border-b-4 border-ash pb-4">
-          The 5 Structural Pillars
-        </h2>
-
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {pillarKeys.map(pillarKey => {
-            const pillarNodes = categories[pillarKey] || [];
-            const pillarName = PILLAR_NAMES[pillarKey] || pillarKey;
-            const description = PILLAR_DESCRIPTIONS[pillarKey] || '';
-
-            return (
-              <div
-                key={pillarKey}
-                className="bg-steel/10 p-8 border-t-4 border-signal hover:border-signal transition-all flex flex-col justify-between"
-              >
-                <div>
-                  <span className="text-[10px] font-mono opacity-40 uppercase mb-2 block tracking-widest">
-                    Pillar // {pillarKey}
-                  </span>
-                  <h3 className="text-2xl font-black uppercase mb-3 text-signal italic">
-                    {pillarName}
-                  </h3>
-                  <p className="text-xs opacity-70 font-mono uppercase leading-relaxed mb-6">
-                    {description}
-                  </p>
-
-                  <div className="space-y-3 mb-6">
-                    {pillarNodes.length > 0 ? (
-                      pillarNodes.map(node => (
-                        <Link
-                          key={node.slug}
-                          href={`/wiki/${node.category}/${node.slug}`}
-                          className="block text-xs font-bold uppercase hover:text-signal truncate border-l-2 border-ash/30 pl-2 hover:border-signal transition-colors"
-                        >
-                          &gt; {node.title}
-                        </Link>
-                      ))
-                    ) : (
-                      <span className="text-[10px] font-mono opacity-40 uppercase italic block">
-                        Nodes currently being forged...
-                      </span>
-                    )}
-                  </div>
-                </div>
-
-                <div className="pt-4 border-t border-ash/20 flex justify-between items-center text-xs font-mono uppercase">
-                  <span className="opacity-50">[{pillarNodes.length} Active Nodes]</span>
-                </div>
+      <section className="space-y-4">
+        <h2 className="text-xl font-bold">Core Axioms &amp; Mechanics ({axioms.length})</h2>
+        <div className="grid sm:grid-cols-2 gap-3">
+          {axioms.map((n) => (
+            <Link key={n.id} href={getNodeUrl(n)} className="ref-card p-4 hover:border-current transition-colors block">
+              <div className="flex items-center justify-between text-xs font-mono mb-1" style={{ color: "var(--accent)" }}>
+                <span>{n.id}</span>
+                <span>{n.status === "published" ? "FULL ENTRY" : "DOSSIER"}</span>
               </div>
-            );
-          })}
+              <h3 className="font-semibold text-sm">{n.title}</h3>
+              <p className="text-xs mt-1 line-clamp-2" style={{ color: "var(--text-muted)" }}>{n.summary}</p>
+            </Link>
+          ))}
         </div>
       </section>
 
-      {/* AMAZON CONVERSION & MANUSCRIPT ANCHOR */}
-      <section className="p-8 md:p-16 bg-ash text-concrete border-t-8 border-signal text-center">
-        <h2 className="text-3xl md:text-5xl font-black uppercase mb-4 text-signal italic">
-          Examine the Master Manuscript
-        </h2>
-        <p className="text-base md:text-xl font-mono uppercase opacity-80 max-w-3xl mx-auto mb-8">
-          The wiki records the interconnected logical nodes. The full unified thesis is available in Volume I and Volume II on Amazon.
-        </p>
-        <div className="flex flex-col sm:flex-row gap-4 justify-center">
-          <Link
-            href="/thank-you-amazon?vol=1"
-            className="cta-terminal bg-amber text-concrete font-black uppercase tracking-widest text-sm inline-block"
-          >
-            Get Volume I on Amazon &rarr;
-          </Link>
-          <Link
-            href="/thank-you-amazon?vol=2"
-            className="cta-terminal bg-signal text-white font-black uppercase tracking-widest text-sm inline-block"
-          >
-            Get Volume II on Amazon &rarr;
-          </Link>
+      <section className="space-y-4">
+        <h2 className="text-xl font-bold">Theology, Doctrine &amp; Definitions ({theology.length})</h2>
+        <div className="grid sm:grid-cols-2 gap-3">
+          {theology.map((n) => (
+            <Link key={n.id} href={getNodeUrl(n)} className="ref-card p-4 hover:border-current transition-colors block">
+              <div className="flex items-center justify-between text-xs font-mono mb-1" style={{ color: "var(--accent)" }}>
+                <span>{n.id}</span>
+                <span>{n.status === "published" ? "FULL ENTRY" : "DOSSIER"}</span>
+              </div>
+              <h3 className="font-semibold text-sm">{n.title}</h3>
+              <p className="text-xs mt-1 line-clamp-2" style={{ color: "var(--text-muted)" }}>{n.summary}</p>
+            </Link>
+          ))}
         </div>
       </section>
+
+      {coreEssays.length > 0 && (
+        <section className="space-y-3">
+          <h2 className="text-lg font-bold">Foundational Reference Essays ({coreEssays.length})</h2>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-2.5 text-sm">
+            {coreEssays.map((a) => (
+              <Link
+                key={`${a.category}/${a.slug}`}
+                href={`/wiki/${a.category}/${a.slug}/`}
+                className="ref-subtle px-3.5 py-2.5 hover:underline block"
+              >
+                <span className="text-[11px] font-mono block" style={{ color: "var(--text-muted)" }}>
+                  {a.category}
+                </span>
+                <span className="font-medium" style={{ color: "var(--accent)" }}>{a.title}</span>
+              </Link>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {archiveEssays.length > 0 && (
+        <section className="ref-card p-5 space-y-3">
+          <details>
+            <summary className="cursor-pointer font-bold text-base">
+              Extended Reference Archive ({archiveEssays.length} migrated essays &amp; research notes)
+            </summary>
+            <p className="text-xs mt-2 mb-4" style={{ color: "var(--text-muted)" }}>
+              All entries below are full-text indexed by site search and linked to canonical encyclopedia nodes.
+            </p>
+            <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-2 text-xs">
+              {archiveEssays.map((a) => (
+                <Link
+                  key={`${a.category}/${a.slug}`}
+                  href={`/wiki/${a.category}/${a.slug}/`}
+                  className="px-2.5 py-1.5 rounded border hover:underline truncate"
+                  style={{ borderColor: "var(--border-hairline)", color: "var(--accent)" }}
+                  title={a.title}
+                >
+                  {a.title}
+                </Link>
+              ))}
+            </div>
+          </details>
+        </section>
+      )}
     </div>
   );
 }
