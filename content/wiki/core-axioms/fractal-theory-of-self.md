@@ -28,9 +28,9 @@ last_audited: "2026-12-05"
 
 ## Overview
 
-In *Volume II*, Chapters 00 and 01, Materialist Christianity dismantles the popular illusion that every individual already houses one tidy, unified inner soul steering all actions cleanly. Observed under real pressure, uncalibrated human personality behaves as **fragmented, context-dependent sub-selves**—the version of you on the shop floor, the version at Sunday parish, the version inside family conflict, and the version hiding online.
+In *Volume II*, Chapters 00, 01, and 07 (*The Fractal Theory of Personality*), Materialist Christianity exposes **the illusion of the pre-built core**—the post-hoc story telling every person they already house one unified inner statue steering all actions cleanly. Observed under real pressure, uncalibrated human personality behaves as **distributed dispositions and fragmented sub-selves**—the version of you on the shop floor, the version at Sunday parish, the version inside family conflict, and the version hiding online.
 
-Each slice protects its own localized comfort by telling itself a smooth private story. Under the law of [[AX-07|continuity as truth]] and the reality of the [[AX-03|4D Time Snake]], keeping those incompatible sub-selves insulated burns chronic metabolic energy—forcing people either to calibrate daily against an [[AX-12|external Optical Comparator]] or shatter across a hard crisis.
+Every observer sees only one slice of the social fractal; a friend, a foreman, and a spouse each reconstruct a partial face while each internal sub-self burns chronic metabolic energy hiding its contradictions from the others. Under [[AX-07|continuity as truth]], [[TH-13|embodied soul and spirit (nephesh & pneuma)]], and [[AX-03|the 4D Time Snake]], unity is never inherited automatically—it is forged by holding every context-slice up against an [[AX-12|external Optical Comparator]] and walking through [[AX-14|the First and Second Cognitive Reversals]] until one coherent `N=1` body emerges.
 
 ---
 
@@ -38,8 +38,8 @@ Each slice protects its own localized comfort by telling itself a smooth private
 
 1. **Fragmentation Multiplies Contact Resistance:** Every sub-self acts like an isolated switchboard wired out of phase with the rest of your body. What the family self promised collides with what the payday self actually did, raising friction across relationships until structures trip.
 2. **Baptism as Rupture of the Fractured Self (`Rom 6:4`):** Under [[AX-19|baptismal rupture of the self]], Christian rebirth draws an honest death-line across the fractured, compartmentalized ego (`Rom 6:4`). You stop defending the patchwork of rival sub-selves and submit the whole life to one transparent ruler.
-3. **Physical Continuity Remains Bound (`N=1` Body):** Rupturing the fractured ego never splices away your physical body or past debts. Reborn or not, your hands still live inside the same neighborhood with the people you harmed—requiring honest restitution and ongoing [[TH-05|forgiveness and repair]].
-4. **Integrated Walking (`Ps 51:10` / `Rom 6:4`):** Healing creates a steadfast (*nakon*, aligned and unshakeable) internal rhythm so your conduct stays consistent whether the boss is watching or nobody is in the room.
+3. **Physical Continuity Remains Bound (`N=1` Body):** Rupturing the fractured ego never splices away your physical body or past debts along [[AX-03|the 4D Time Snake]]. Reborn or not, your hands still live inside the same neighborhood with the people you harmed—requiring honest restitution and ongoing [[TH-05|forgiveness and repair]].
+4. **Integrated Walking (`Ps 51:10` / `Rom 6:4`):** Healing creates a steadfast (*nakon*, aligned and unshakeable) internal rhythm anchored in [[AX-11|triadic relational gravity]] so your conduct stays consistent whether the boss is watching or nobody is in the room—carrying [[TH-03|resurrection continuity]] into everyday labor.
 
 ---
 

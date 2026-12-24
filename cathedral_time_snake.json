@@ -1,0 +1,225 @@
+{
+  "schema_version": "1.0.0",
+  "capstone_z0": {
+    "id": "Z0-CATHEDRAL-AMBASSADOR",
+    "title": "Sovereign Ambassador & Living Forest of Materialist Christianity",
+    "target_condition": "A visitor can explore Materialist Christianity in full depth through a seamless, hyperlinked forest of plain-spoken pages grounded in Volumes I & II, KJV Scripture, Hebrew (OSHB), Greek (SBLGNT), and Williamization archives—without needing to read the books and without defensive meta-framing."
+  },
+  "strata": {
+    "M1": "Apex — Sovereign Ambassador (/, /start-here/)",
+    "M2": "Applied — Living Church, Community, Political Economy (/redneck-dictatorship/)",
+    "M3": "Friction — Steelman Apologetics & Six Hard Questions (/apologetics/)",
+    "M4": "Reversals & Core Mechanics — Axioms & Theology (/wiki/)",
+    "M5": "Bedrock — KJV Baseline, Hebrew (OSHB) & Greek (SBLGNT) Morphology (/scripture/)"
+  },
+  "waves": [
+    {
+      "wave": 0,
+      "name": "Apex Reset & Automated Cathedral Gate",
+      "status": "completed",
+      "volume_slice": "Structural separation of M1 Ambassador from M3 Debate Friction",
+      "strata_touched": [
+        "M1",
+        "M3"
+      ],
+      "nodes_refined": [
+        "/",
+        "/start-here/",
+        "/apologetics/six-hard-questions/"
+      ],
+      "dirty_cone_swept": [
+        "src/app/page.tsx",
+        "src/app/start-here/page.tsx",
+        "src/app/apologetics/page.tsx",
+        "src/app/apologetics/six-hard-questions/page.tsx"
+      ],
+      "audit_result": "PASS (5/5 gates green, 0 warnings)",
+      "completed_at": "2026-12-24T00:18:33"
+    },
+    {
+      "wave": 1,
+      "name": "Volume I Bedrock Ingestion (Preface & Ch. 1–3)",
+      "status": "completed",
+      "volume_slice": "Vol I: Preface, Ch. 1 (What Is Real?), Ch. 2 (Motion Is Real, Not Things), Ch. 3 (Object, Subject, Sub-Object)",
+      "strata_touched": [
+        "M5",
+        "M4",
+        "M1"
+      ],
+      "nodes_refined": [
+        "AX-01",
+        "AX-02",
+        "AX-11",
+        "SC-01"
+      ],
+      "dirty_cone_swept": [
+        "TH-01",
+        "TH-02",
+        "AP-12",
+        "SC-07",
+        "AX-22"
+      ],
+      "audit_result": "PASS (5/5 gates green, 0 warnings, 316 static pages built)",
+      "completed_at": "2026-12-24T00:18:33"
+    },
+    {
+      "wave": 2,
+      "name": "Volume I Labor, Trust & Resonance (Ch. 4–6)",
+      "status": "completed",
+      "volume_slice": "Vol I: Ch. 4 (Morality as Labor Value), Ch. 5 (Trust as Universal Commodity Form), Ch. 6 (Sub-Object Resonance & Gmorknicity)",
+      "strata_touched": [
+        "M4",
+        "M2"
+      ],
+      "nodes_refined": [
+        "AX-13",
+        "TH-04",
+        "TH-05",
+        "TH-06",
+        "TH-07"
+      ],
+      "dirty_cone_swept": [
+        "AX-06",
+        "AX-07",
+        "AX-09",
+        "AX-12",
+        "TH-03",
+        "SC-07"
+      ],
+      "audit_result": "PASS (5/5 gates green, 0 warnings)",
+      "completed_at": "2026-12-24T00:23:28"
+    },
+    {
+      "wave": 3,
+      "name": "Volume I Moral Capital & Parallel Histories (Ch. 7–9)",
+      "status": "completed",
+      "volume_slice": "Vol I: Ch. 7 (Bible as Moral Capital), Ch. 8 (Christianity as Dominant Moral Form), Ch. 9 (Capital & Trust)",
+      "strata_touched": [
+        "M5",
+        "M3",
+        "M2"
+      ],
+      "nodes_refined": [
+        "AX-09",
+        "SC-04",
+        "SC-05",
+        "SC-08"
+      ],
+      "dirty_cone_swept": [
+        "AX-08",
+        "SC-07",
+        "TH-02",
+        "AP-12",
+        "RD-01",
+        "RD-02"
+      ],
+      "audit_result": "PASS (5/5 gates green, 0 warnings, 45/91 published)",
+      "completed_at": "2026-12-24T11:54:20"
+    },
+    {
+      "wave": 4,
+      "name": "Volume I Culmination & Volume II Bridge (Vol I Ch. 10–12 + Vol II Intro & Ch. 1–3)",
+      "status": "completed",
+      "volume_slice": "Vol I Ch. 10–12 + Vol II Intro & Ch. 1–3",
+      "strata_touched": [
+        "M1",
+        "M4"
+      ],
+      "nodes_refined": [
+        "/",
+        "/start-here/",
+        "AX-10",
+        "AX-12"
+      ],
+      "dirty_cone_swept": [
+        "AX-01",
+        "AX-06",
+        "AX-13",
+        "AX-14",
+        "AX-21",
+        "TH-09",
+        "SC-05",
+        "AP-23"
+      ],
+      "audit_result": "PASS (5/5 gates green, 0 warnings, 45/91 published)",
+      "completed_at": "2026-12-24T12:09:07"
+    },
+    {
+      "wave": 5,
+      "name": "Volume II Cognitive Reversals & Personality (Ch. 4–7)",
+      "status": "completed",
+      "volume_slice": "Vol II: Ch. 4 (Death of Animism), Ch. 5–6 (1st & 2nd Cognitive Reversals), Ch. 7 (Fractal Theory of Personality)",
+      "strata_touched": [
+        "M4",
+        "M3"
+      ],
+      "nodes_refined": [
+        "AX-14",
+        "AX-22",
+        "TH-13",
+        "AP-14"
+      ],
+      "dirty_cone_swept": [
+        "AX-10",
+        "AX-13",
+        "AX-19",
+        "TH-09",
+        "SC-01"
+      ],
+      "audit_result": "PASS (5/5 gates green, 0 warnings, 47/91 published)",
+      "completed_at": "2026-12-24T12:18:18"
+    },
+    {
+      "wave": 6,
+      "name": "Volume II Spine, Time Snake & Continuity (Ch. 8–12)",
+      "status": "completed",
+      "volume_slice": "Vol II: Ch. 8–12 (Proof/Our, Relationship as Revelation, 4D Time Snake, Entropic Dance, Continuity as Truth)",
+      "strata_touched": [
+        "M4",
+        "M5"
+      ],
+      "nodes_refined": [
+        "TH-08",
+        "TH-10",
+        "TH-11",
+        "TH-12"
+      ],
+      "dirty_cone_swept": [
+        "AX-03",
+        "AX-04",
+        "AX-18",
+        "AX-23",
+        "SC-04"
+      ],
+      "audit_result": "PASS (5/5 gates green, 0 warnings, 51/91 published)",
+      "completed_at": "2026-12-24T12:28:09"
+    },
+    {
+      "wave": 7,
+      "name": "Volume II Capstone, Empire & Full-Forest Completion (Ch. 13–19)",
+      "status": "completed",
+      "volume_slice": "Vol II: Ch. 13–19 (Well Water, Christian Substrate, Under Empire, Book That Never Burns, Reverse Destiny, AGI)",
+      "strata_touched": [
+        "M3",
+        "M2",
+        "M1"
+      ],
+      "nodes_refined": [
+        "TH-14",
+        "TH-15",
+        "SC-02",
+        "SC-09"
+      ],
+      "dirty_cone_swept": [
+        "AX-05",
+        "AX-08",
+        "AX-11",
+        "TH-11",
+        "AP-05",
+        "SC-01"
+      ],
+      "audit_result": "PASS (5/5 gates green, 0 warnings, 55/91 published ? Axioms 23/23, Theology 15/15, Scripture 9/12)",
+      "completed_at": "2026-12-24T12:31:34"
+    }
+  ]
+}

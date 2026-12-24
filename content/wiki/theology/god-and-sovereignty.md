@@ -35,7 +35,7 @@ Scripture refuses to reduce knowing God to passing a quiz on metaphysical vocabu
 
 ## Core Mechanics
 
-1. **Creator of Ordered Reality (`Gen 1:1`):** Genesis opens by establishing lawful sequence—light, dry ground, seed carrying its own seed, rest and labor—before any priest, king, or empire claims authority.
+1. **Creator of Ordered Reality (`Gen 1:1`):** [[SC-01|Genesis 1:1–2:3]] establishes lawful sequence—light, dry ground, seed carrying its own seed, rest and labor—before any priest, king, or empire claims authority, proving [[AX-02|matter precedes hierarchy]].
 2. **Locked Blueprint (`Isa 46:10`):** In [[SC-06|Isaiah 46:10]], *atzati* names a fixed architectural schematic acting backward on present decisions through [[AX-04|Reverse Destiny]]. No tyrant or committee rewrites the yield point of reality.
 3. **Refusal of Arbitrary Caprice:** Real sovereignty means unwavering faithfulness, honest scales, and consistent consequence. When empires multiply bloodguilt and deceit, the house shears off its foundation on schedule.
 4. **Why Opinions Add Error:** A bubble level that reads "pretty close" tilts the wall across forty feet. Human opinions about morality add error to plumb; God's law holds true line regardless of who argues with it.

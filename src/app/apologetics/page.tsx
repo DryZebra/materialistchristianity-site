@@ -28,6 +28,26 @@ export default function ApologeticsHubPage() {
         </p>
       </header>
 
+      <Link
+        href="/apologetics/six-hard-questions/"
+        className="ref-subtle p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:border-current transition-colors block"
+        style={{ borderLeft: "3px solid var(--accent)" }}
+      >
+        <div className="space-y-1">
+          <p className="text-xs font-mono uppercase tracking-wider" style={{ color: "var(--accent)" }}>
+            Direct Q&amp;A · Plain Terms
+          </p>
+          <h2 className="text-base font-bold">Six Foundational Questions</h2>
+          <p className="text-xs max-w-2xl" style={{ color: "var(--text-muted)" }}>
+            Straight, Scripture-anchored answers on God, salvation, the Incarnation, ordered creation,
+            Athenagoras (177 AD), and objective morality.
+          </p>
+        </div>
+        <span className="text-xs font-semibold shrink-0" style={{ color: "var(--accent)" }}>
+          Read Six Questions →
+        </span>
+      </Link>
+
       <section className="space-y-4">
         <h2 className="text-xl font-bold">Opposing Traditions &amp; Worldviews ({ALL_FRONTS.length})</h2>
         <div className="grid md:grid-cols-2 gap-4">

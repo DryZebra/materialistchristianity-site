@@ -37,8 +37,8 @@ Paired straight with Romans 10:9, the Resurrection declares that empire's sharpe
 ## Core Mechanics
 
 1. **Solid Fluid Under Load (`kenon`):** A hydraulic cylinder only lifts steel because oil is incompressible. *Kenon* describes the opposite: an empty promise that sounds loud until real grief, persecution, or betrayal compresses it.
-2. **Real Deliverance From Fracture:** Resurrection power is witnessed concretely in Romans 6:5—walking in newness of life. Dead habits, cowardice, and ego isolation break open under concrete surrender to Christ.
-3. **Why Empire Cannot Erase It:** Rome owned the cross, the spear, the stone, and the guard detail. Yet within one generation, fishermen who hid behind locked doors turned the Roman world upside down because they walked back into the street anchored to Christ risen.
+2. **Real Deliverance From Fracture:** Resurrection power is witnessed concretely in Romans 6:5—walking in newness of life. Dead habits, cowardice, and ego isolation break open under [[TH-06|grace as structural capacity]] and concrete surrender to Christ.
+3. **Why Empire Cannot Erase It:** Rome owned the cross, the spear, the stone, and the guard detail. Yet within one generation, fishermen who hid behind locked doors turned the Roman world upside down—charging the Church with [[AX-13|Sub-Object Resonance]] born of unforgotten sacrifice because they walked back into the street anchored to Christ risen.
 4. **Continuity Beyond Individual Collapse:** Under [[AX-07|continuity as truth]], falsehood fractures into competing lies while truth holds its single coherent line straight through crisis and death.
 
 ---

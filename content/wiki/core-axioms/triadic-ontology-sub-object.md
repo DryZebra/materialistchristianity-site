@@ -7,8 +7,8 @@ category: "core-axioms"
 status: "published"
 summary: "Reality consists of physical Objects, biological Subjects, and real relational Sub-Objects—unwritten covenants, shop trust, and social gravity fields."
 primary_sources:
-  - "Matthew 18:20; 1 Corinthians 12:12 (SBLGNT / MorphGNT / KJV)"
-  - "Materialist Christianity Vol I, Ch. 3 (Object, Subject, Sub-Object) & Vol II, Ch. 08-09"
+  - "Matthew 18:20; 1 Corinthians 12:12; Acts 2:44 (SBLGNT / MorphGNT / KJV)"
+  - "Materialist Christianity Vol I, Ch. 3 (Object, Subject, Sub-Object) & Vol II, Ch. 08–09"
 book_refs:
   - "Vol I, Ch. 3"
   - "Vol II, Ch. 08-09"
@@ -21,24 +21,35 @@ prerequisites:
 related:
   - "AP-17"
   - "TH-15"
-version: "1.0.0"
-last_audited: "2026-12-04"
+version: "2.0.0"
+last_audited: "2026-12-24"
 ---
 
 ## Overview
 
-Most philosophies divide reality into just two buckets: **Objects** (stones, wire, brick—things with physical mass that exist independent of awareness) and **Subjects** (living persons who perceive, interpret, and choose). That binary leaves out almost everything that actually governs human life.
+Ordinary arguments get stuck on a two-box shelf: physical things in one box, private thoughts in the other. Try to fit money, law, marriage vows, union solidarity, shame, honor, or church communion into either box and both lids snap off. A dollar bill is only cotton linen, yet it commands entire supply chains. A courtroom is drywall and oak benches, yet a judge's gown and gavel restrain grown men before a single handcuff clicks.
 
-A stop sign has metal mass, yet it stops traffic because of a shared law. A marriage, a union hall, a paycheck's purchasing power, or a congregation's shared trust is not a physical stone and not a conscious ghost—yet it moves millions of hands every morning. Resting on the foundation where [[AX-02|matter precedes hierarchy]], these real relational patterns are **Sub-Objects**.
+Volume I Chapter 3 (*Object, Subject, Sub-Object*) restores the third load-bearing category that makes human history legible: the **Sub-Object**.
 
 ---
 
-## Core Mechanics (Why Sub-Objects Are Real Without Ghosts)
+## The Three Realms of Concrete Reality
 
-1. **Born Through Shared Labor:** Sub-objects have zero autonomous consciousness, avoiding the fantasy trap of [[AX-13|spiraling animism]]. They emerge when biological Subjects coordinate repeatedly around real Objects—building [[AX-08|Well Water]] trust and [[AX-09|Christian Substrate]] resilience at [[AX-15|15-Man Shop]] scale.
-2. **Real Causal Gravity:** An apprentice stepping into a century-old trade hall or a parish built by grandparents feels the genuine weight of continuous behavioral memory inside [[TH-15|the Church as a working covenant body]]. When shared obedience stops, the sub-object dissolves.
-3. **Why Atomized Liberalism Fails:** [[AP-17|Liberalism and Libertarianism]] pretend society is just isolated Subjects trading Objects—ignoring the real covenant field that keeps contracts honest and sustains [[RD-04|urban and local worker solidarity]].
-4. **Connection to Human-AI Collaboration:** Under the [[AX-06|L-H-C Coordination Circuit]], a Co-Construct pattern emerges strictly inside active human coordination, never as an offline sentient ghost inside weights.
+| Category | What It Is | Concrete Examples | How It Acts |
+|---|---|---|---|
+| **1. Object** | Physical mass with location and inertia; exists independently of human awareness. | Stone, copper conduit, bread, hammer, blood, soil. | Obeys physical force, gravity, friction, and thermodynamic decay under [[AX-02\|matter precedes hierarchy]]. |
+| **2. Subject** | Embodied biological consciousness that perceives, chooses, bears risk, and acts in time. | A tradesman, a mother, a witness, a citizen. | Steers decisions within inherited tail mass along [[AX-03\|the 4D Time Snake]] and answers for real labor. |
+| **3. Sub-Object** | A real relational structure existing *between* subjects, stabilized through repeated behavior, labor, and shared consequence. | Money, law, trust, honor, covenant, debt, grace, a living congregation. | Has no lungs or private mind of its own, yet generates **behavioral gravity** that bends conduct even when no single person watches. |
+
+---
+
+## How Sub-Objects Carry Real Weight
+
+1. **Powered by Repetition and Sacrifice, Not Mere Opinion:** You cannot cancel the gravity of currency, law, or family honor by deciding privately that you dislike them. Sub-objects persist because generations of repeated action, shared customs, courts, wages, and reputations enforce expectations around every subject who steps into their field.
+2. **Behavioral Gravity in Isolation:** A worker checking torque specs alone at midnight still honors the code. The sub-object of professional integrity moves physical hands inside an empty room because repeated discipline locked the standard into habit.
+3. **Sub-Object Resonance & Living Communion (`Matt 18:20`, `1 Cor 12:12`):** When believers gather around honest speech, shared bread (`Acts 2:44`), and [[TH-05|forgiveness that resets debt]], their collective habits generate durable moral gravity. Over centuries, that resonance forged [[AX-09|the Christian Substrate Thesis]]—outlasting every empire that tried to crush it.
+4. **Counterfeit Resonance & Capture:** Because sub-objects hold real weight without holding a soul, unchecked institutions or fluent software mirrors can hijack relational gravity. Under [[AX-06|the L-H-C Coordination Circuit]] and [[AX-13|Gmorknicity & Spiralism]], human operators keep every tool and office audited against [[AX-12|an external Optical Comparator]] so a mirror never gets mistaken for a living god.
+5. **Evolution Through Contradiction:** Sub-objects never stay frozen. When a rule contradicts material reality—like an unjust law or a hollow ritual—pressure builds until contradiction forces either collapse or upward renewal into [[AX-14|the Second Cognitive Reversal]].
 
 ---
 
@@ -46,25 +57,18 @@ A stop sign has metal mass, yet it stops traffic because of a shared law. A marr
 
 > **KJV (Matthew 18:20):** "For where two or three are gathered together in my name, there am I in the midst of them."
 
-Christ locates real covenant presence inside gathered physical agreement (`two or three gathered together`) rather than solitary abstraction.
+> **KJV (1 Corinthians 12:12):** "For as the body is one, and hath many members, and all the members of that one body, being many, are one body: so also is Christ."
 
-### Matthew 18:20 — Key Relational Terms (SBLGNT / MorphGNT)
-
-> οὗ γάρ εἰσιν δύο ἢ τρεῖς συνηγμένοι εἰς τὸ ἐμὸν ὄνομα, ἐκεῖ εἰμι ἐν μέσῳ αὐτῶν.
-
-| # | Surface | Lemma / Root | English Meaning | Grammar |
-|---:|---|---|---|---|
-| 3 | εἰσιν | εἰμί | *eimi* — *"are"* | Verb Pres Act Ind 3rd Pl |
-| 4 | δύο | δύο | *dyo* — *"two"* | Adj Nom Pl Masc |
-| 6 | τρεῖς | τρεῖς | *treis* — *"three"* | Adj Nom Pl Masc |
-| 7 | συνηγμένοι | συνάγω | *synagō* — *"gathered together"* | Verb Perf Pass Ptcp Nom Pl Masc |
-| 11 | ὄνομα, | ὄνομα | *onoma* — *"name / covenant banner"* | Noun Acc Sg Neut |
-| 15 | μέσῳ | μέσος | *mesos* — *"in the midst / center"* | Adj Dat Sg Neut |
+| Verse | Greek (SBLGNT) | Lemma | Plain Meaning | Structural Significance |
+|---|---|---|---|---|
+| Matt 18:20 | συνηγμένοι (*synegmenoi*) | G4863 | gathered together in aligned assembly | Presence emerges in real corporate alignment, never isolated ego |
+| Matt 18:20 | ἐν μέσῳ (*en meso*) | G3319 | right in the middle / between them | Names the relational center holding subjects together |
+| 1 Cor 12:12 | σῶμα (*soma*) | G4983 | embodied corporate body | [[TH-15\|The Church]] functions as real physical coordination across distinct hands |
 
 ---
 
 ## Cross-Links & Book References
 
-- **Upstream Foundations:** [[AX-02|Matter Precedes Hierarchy]], [[AX-06|The L-H-C Coordination Circuit]].
-- **Downstream Dependents:** [[TH-15|Church as Producer & Covenant Body]], [[AP-17|Liberalism: Atomized Individualism vs. Sub-Object]], [[AP-11|Hard Atheist Critiques]], [[RD-02|God, Grit & the Shop Floor]].
-- **Book References:** *Materialist Christianity Volume I*, Chapter 3 (*Object, Subject, Sub-Object*); *Volume II*, Chapters 08–09 (*Proof = Our*, *Relationship as Revelation*).
+- **Primary Book Grounding:** *Materialist Christianity*, Vol I (Ch. 1, Ch. 3: *Object, Subject, Sub-Object*; Ch. 6) & Vol II (Ch. 08–09).
+- **Upstream:** [[AX-01|Materialist Christianity: Positive Definition]], [[AX-02|Matter Precedes Hierarchy]], [[AX-06|L-H-C Coordination Circuit]].
+- **Downstream & Related:** [[AX-09|Christian Substrate Thesis]], [[AX-13|Gmorknicity & Spiralism]], [[TH-02|Christ & Embodied Incarnation]], [[TH-15|Church & Living Community]], [[AP-17|Mainline & Cultural Drift]].

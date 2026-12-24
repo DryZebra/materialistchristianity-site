@@ -16,7 +16,7 @@ export default function HomePage() {
 
   return (
     <div className="max-w-6xl mx-auto px-4 sm:px-6 py-12 space-y-14">
-      {/* Cathedral Hero */}
+      {/* Cathedral Nave Hero */}
       <section className="space-y-6 max-w-3xl">
         <p
           className="text-xs font-mono uppercase tracking-[0.18em]"
@@ -31,9 +31,9 @@ export default function HomePage() {
           className="text-base sm:text-lg leading-relaxed font-reading"
           style={{ color: "var(--text-muted)" }}
         >
-          No sales funnel. No gimmicks. A plain-spoken Cathedral built to glorify Jesus Christ—showing
-          that Scripture&rsquo;s covenant, incarnation, resurrection, and moral law stand rock-solid
-          under the full weight of real history and concrete labor.
+          A living reference library built to glorify Jesus Christ—tracing how Scripture&rsquo;s
+          covenant, incarnation, resurrection, and moral law operate as the unbending architecture
+          of concrete history and human labor.
         </p>
         <div className="flex flex-wrap items-center gap-3 pt-1">
           <Link
@@ -41,10 +41,10 @@ export default function HomePage() {
             className="px-5 py-2.5 rounded-md text-sm font-semibold transition-opacity hover:opacity-90"
             style={{ backgroundColor: "var(--accent)", color: "#ffffff" }}
           >
-            Start Here (5-Minute Guide) →
+            Enter the Architecture →
           </Link>
           <Link
-            href="/books/"
+            href="/wiki/"
             className="px-5 py-2.5 rounded-md text-sm font-semibold border transition-colors hover:opacity-90"
             style={{
               borderColor: "var(--border-hairline)",
@@ -52,45 +52,45 @@ export default function HomePage() {
               color: "var(--text-primary)",
             }}
           >
-            Read Volumes I &amp; II
+            Explore Encyclopedia
           </Link>
           <Link
-            href="/desk/"
+            href="/books/"
             className="px-3 py-2 text-xs font-medium underline underline-offset-4"
             style={{ color: "var(--text-muted)" }}
           >
-            Open Study Desk
+            Read Volumes I &amp; II
           </Link>
         </div>
       </section>
 
-      {/* Choose Your Entry Door */}
+      {/* Three Clear Doorways */}
       <section className="space-y-4">
         <h2 className="text-xs font-mono uppercase tracking-widest" style={{ color: "var(--text-muted)" }}>
-          Where Are You Starting From?
+          Begin Anywhere in the Forest
         </h2>
         <div className="grid md:grid-cols-3 gap-4">
           <Link
-            href="/start-here/#six-straight-answers"
+            href="/start-here/"
             className="ref-card p-5 hover:border-current transition-colors block space-y-2"
           >
-            <p className="text-xs font-mono" style={{ color: "var(--accent)" }}>FOR CHRISTIANS</p>
-            <h3 className="font-bold text-base">&ldquo;Wait—what is this?&rdquo;</h3>
+            <p className="text-xs font-mono" style={{ color: "var(--accent)" }}>FOUNDATIONS</p>
+            <h3 className="font-bold text-base">Reality, Motion &amp; Christ</h3>
             <p className="text-sm leading-relaxed" style={{ color: "var(--text-muted)" }}>
-              Six straight answers on God, salvation, the Incarnation, ordered creation, and
-              morality—grounded directly in KJV Scripture without attacking the Church.
+              Start with what is real, why motion precedes static things, how relational structures
+              carry physical weight, and why Christ anchors history.
             </p>
           </Link>
 
           <Link
-            href="/start-here/#load-test"
+            href="/apologetics/six-hard-questions/"
             className="ref-card p-5 hover:border-current transition-colors block space-y-2"
           >
-            <p className="text-xs font-mono" style={{ color: "var(--accent)" }}>FOR SKEPTICS &amp; ATHEISTS</p>
-            <h3 className="font-bold text-base">&ldquo;I dropped metaphysics.&rdquo;</h3>
+            <p className="text-xs font-mono" style={{ color: "var(--accent)" }}>PLAIN DOCTRINE</p>
+            <h3 className="font-bold text-base">Six Foundational Questions</h3>
             <p className="text-sm leading-relaxed" style={{ color: "var(--text-muted)" }}>
-              Dropping Greek metaphysics never lets you throw away the Bible. Run the engineering
-              load test on history and watch what remains standing.
+              Direct KJV and historical answers on God&rsquo;s sovereignty, salvation, the
+              Incarnation, ordered creation, Athenagoras (177 AD), and moral law.
             </p>
           </Link>
 
@@ -98,11 +98,11 @@ export default function HomePage() {
             href="/desk/"
             className="ref-card p-5 hover:border-current transition-colors block space-y-2"
           >
-            <p className="text-xs font-mono" style={{ color: "var(--accent)" }}>FOR STUDY &amp; LIVE DEBATE</p>
-            <h3 className="font-bold text-base">&ldquo;Give me the citation.&rdquo;</h3>
+            <p className="text-xs font-mono" style={{ color: "var(--accent)" }}>LIVE STUDY DESK</p>
+            <h3 className="font-bold text-base">Instant Lookup &amp; Citations</h3>
             <p className="text-sm leading-relaxed" style={{ color: "var(--text-muted)" }}>
-              Ezra&rsquo;s Study Desk: instant filter across {ALL_NODES.length} graph entries,{" "}
-              {ALL_FRONTS.length} apologetics fronts, original languages, and one-click copyable citations.
+              Filter across {ALL_NODES.length} graph entries, {ALL_FRONTS.length} apologetics
+              fronts, Hebrew &amp; Greek anchors, and copy clean citations in one click.
             </p>
           </Link>
         </div>
@@ -125,31 +125,32 @@ export default function HomePage() {
       <section className="space-y-4">
         <h2 className="text-xl font-bold tracking-tight">The Four Foundational Pillars</h2>
         <div className="grid md:grid-cols-2 gap-4">
-          <Link href="/books/" className="ref-card p-6 hover:border-current transition-colors block space-y-2">
-            <div className="text-xs font-mono" style={{ color: "var(--accent)" }}>
-              PILLAR 1 · THE LIBRARY
-            </div>
-            <h3 className="font-bold text-lg">Full-Text Books (Vol I &amp; II)</h3>
-            <p className="text-sm leading-relaxed" style={{ color: "var(--text-muted)" }}>
-              Both complete volumes open to read online chapter-by-chapter in a calm, protected
-              reading edition with sepia/night paper modes and local bookmarks.
-            </p>
-            <p className="text-xs pt-1 font-medium" style={{ color: "var(--accent)" }}>
-              Enter the Library →
-            </p>
-          </Link>
-
           <Link href="/wiki/" className="ref-card p-6 hover:border-current transition-colors block space-y-2">
             <div className="text-xs font-mono" style={{ color: "var(--accent)" }}>
-              PILLAR 2 · ENCYCLOPEDIA &amp; THEOLOGY
+              PILLAR 1 · ENCYCLOPEDIA &amp; THEOLOGY
             </div>
             <h3 className="font-bold text-lg">Axioms, Doctrine &amp; Reference</h3>
             <p className="text-sm leading-relaxed" style={{ color: "var(--text-muted)" }}>
-              Core axioms, Christian doctrine, and cross-linked definitions ({fullCount} full entries
-              plus structured reference dossiers across {ALL_NODES.length} graph nodes).
+              An interconnected web of core axioms, Christian theology, and definitions ({fullCount}{" "}
+              full entries across {ALL_NODES.length} dependency nodes) built to be explored on its
+              own.
             </p>
             <p className="text-xs pt-1 font-medium" style={{ color: "var(--accent)" }}>
               Browse Encyclopedia →
+            </p>
+          </Link>
+
+          <Link href="/scripture/" className="ref-card p-6 hover:border-current transition-colors block space-y-2">
+            <div className="text-xs font-mono" style={{ color: "var(--accent)" }}>
+              PILLAR 2 · SCRIPTURE WORKBENCH
+            </div>
+            <h3 className="font-bold text-lg">4-Wall Translation &amp; Morphology</h3>
+            <p className="text-sm leading-relaxed" style={{ color: "var(--text-muted)" }}>
+              KJV baseline paired with Hebrew (OSHB) and Greek (SBLGNT/MorphGNT) root tables across{" "}
+              {scriptCount} foundational Scripture anchors.
+            </p>
+            <p className="text-xs pt-1 font-medium" style={{ color: "var(--accent)" }}>
+              Open Scripture Workbench →
             </p>
           </Link>
 
@@ -159,25 +160,25 @@ export default function HomePage() {
             </div>
             <h3 className="font-bold text-lg">Steelman Apologetics Matrix</h3>
             <p className="text-sm leading-relaxed" style={{ color: "var(--text-muted)" }}>
-              Honest engagement across {ALL_FRONTS.length} traditions ({apolCount} entries): state
-              their strongest primary-source case first, then map the structural resolution.
+              Primary-source engagement across {ALL_FRONTS.length} traditions ({apolCount} entries):
+              present every rival case at full strength, then trace the structural resolution.
             </p>
             <p className="text-xs pt-1 font-medium" style={{ color: "var(--accent)" }}>
               Open Apologetics Matrix →
             </p>
           </Link>
 
-          <Link href="/scripture/" className="ref-card p-6 hover:border-current transition-colors block space-y-2">
+          <Link href="/books/" className="ref-card p-6 hover:border-current transition-colors block space-y-2">
             <div className="text-xs font-mono" style={{ color: "var(--accent)" }}>
-              PILLAR 4 · SCRIPTURE WORKBENCH
+              PILLAR 4 · THE LIBRARY
             </div>
-            <h3 className="font-bold text-lg">4-Wall Translation &amp; Morphology</h3>
+            <h3 className="font-bold text-lg">Complete Volumes I &amp; II</h3>
             <p className="text-sm leading-relaxed" style={{ color: "var(--text-muted)" }}>
-              KJV baseline paired with Hebrew (OSHB) and Greek (SBLGNT/MorphGNT) root tables across{" "}
-              {scriptCount} anchor passages.
+              Both full manuscripts open to read online chapter-by-chapter with light, sepia, and
+              night paper modes and local reading bookmarks.
             </p>
             <p className="text-xs pt-1 font-medium" style={{ color: "var(--accent)" }}>
-              Open Scripture Workbench →
+              Enter the Library →
             </p>
           </Link>
         </div>
@@ -191,9 +192,8 @@ export default function HomePage() {
           </p>
           <h2 className="text-lg font-bold">The Redneck Dictatorship</h2>
           <p className="text-sm leading-relaxed" style={{ color: "var(--text-muted)" }}>
-            Once the theological and scriptural foundation is locked, producer sovereignty follows:
-            desk vs. ditch, honest weights, local common-sense planning, and protecting working
-            families across {rdCount} structured chapters and dossiers.
+            Producer sovereignty, desk vs. ditch, honest weights, local common-sense planning, and
+            defending working households across {rdCount} structured chapters and dossiers.
           </p>
         </div>
         <Link

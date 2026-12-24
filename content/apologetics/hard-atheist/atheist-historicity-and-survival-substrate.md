@@ -29,7 +29,7 @@ last_audited: "2026-12-23"
 
 ## 30-Second Recall (Direct Answer)
 
-Modern atheists assume dropping Greek philosophical metaphysics lets them toss the Bible into the dumpster. That assumption fails under historical load. Set metaphysics to zero as an engineering stress test and Christianity still emerges straight out of concrete history, eyewitness witness (`1Cor 15:6`), human labor, betrayal, repentance, and durable two-thousand-year communities. **Feathers bolted to a jet engine are not what keep the plane aloft.**
+Dropping Greek philosophical metaphysics never disposes of the Bible. Under [[AX-01|Materialist Christianity]], what is real is what holds under contradiction and moves flesh-and-blood history. Set metaphysics to zero as an engineering load test and Christianity still emerges straight out of concrete witness (`1Cor 15:6`), embodied labor ([[AX-02|matter precedes hierarchy]]), relational trust ([[AX-11|triadic ontology]]), repentance, and two-thousand-year durable communities anchored in [[AX-09|the Christian Substrate Thesis]]. **Feathers bolted to a jet engine are not what keep the plane aloft.**
 
 ---
 
@@ -45,9 +45,9 @@ Serious materialist critics make three clean objections worth respecting:
 
 ## Core Contradiction & Materialist Christian Sublation
 
-1. **Rejecting the Wrong Target:** Hard atheism attacks a caricature—a magical sky-hobbyist patching code errors whenever scientists hit an equation gap. That caricature contradicts Genesis 1:11–12 and Proverbs 25:2, where ordered, seed-bearing creation built the very foundation Newton stood on.
-2. **Assuming Atheism Proves the Steel:** Check a bridge without invoking magic: if the deck carries rush-hour traffic, the steel works. Run the exact same load test on Christianity. Even without Greek substance-ontology, forgiveness stops compounding blood feuds, Christian trust builds durable families and guilds, and Christ's refusal to bow to empire exposes corrupt power every single century.
-3. **Bad Actors Prove the Standard, Never Break It:** Calling out a crooked carpenter who misreads his level proves the level works—it never proves plumb lines are fake. The same holds for corrupt rulers invoking Christ's name while violating Matthew 7:24–25.
+1. **Rejecting the Wrong Target:** Hard atheism attacks a caricature—a magical sky-hobbyist patching code errors whenever scientists hit an equation gap. That caricature contradicts [[SC-01|Genesis 1:1–2:3]] and Proverbs 25:2, where ordered, seed-bearing creation built the very foundation Newton stood on.
+2. **Assuming Atheism Proves the Steel:** Check a bridge without invoking magic: if the deck carries rush-hour traffic, the steel works. Run the exact same load test on Christianity. Even without Greek substance-ontology, [[TH-05|forgiveness]] stops compounding blood feuds, Christian trust builds durable families and guilds, and Christ's refusal to bow to empire exposes corrupt power every single century.
+3. **Bad Actors Prove the Standard, Never Break It:** Calling out a crooked carpenter who misreads his level proves the level works—it never proves plumb lines are fake. The same holds for corrupt rulers invoking Christ's name while violating [[SC-07|Matthew 7:24–25]].
 4. **Why Stopping at the First Reversal Leaves You Stranded:** Under [[AX-14|the First and Second Cognitive Reversals]], stripping theatrical costumes off religion exposes working pistons underneath. Mature honesty learns how the engine carried civilization rather than smashing the gauge in teenage rebellion.
 
 ---

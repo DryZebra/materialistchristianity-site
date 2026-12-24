@@ -5,94 +5,77 @@ title: "Genesis 1:1–2:3 — Environmental Standardization"
 wing: "scripture"
 category: "old-testament"
 status: "published"
-summary: "Why Creation opens as physical environmental engineering—separating boundaries, work rhythms, and living cycles before any priest, king, or tax collector exists—and why Jesus appeals directly 'from the beginning'."
+summary: "Why Creation opens as physical environmental engineering—separating boundaries, seed-bearing cycles, and work rhythms before any priest, king, or tax collector exists—and why Jesus appeals directly 'from the beginning'."
 primary_sources:
-  - "Genesis 1:1-2:3; Matthew 19:4 (OSHB / SBLGNT / MorphGNT / KJV)"
-  - "Materialist Christianity Vol II, Ch. 04"
+  - "Genesis 1:1–2:3; Proverbs 25:2; Matthew 19:4 (OSHB / SBLGNT / MorphGNT / KJV)"
+  - "Materialist Christianity Vol I (Ch. 1–2) & Vol II (Ch. 04)"
 book_refs:
+  - "Vol I, Ch. 1-2"
   - "Vol II, Ch. 04"
 scripture_anchors:
   - "Gen 1:1"
+  - "Gen 1:11"
   - "Gen 2:2"
   - "Matt 19:4"
 prerequisites:
   - "AX-01"
 related:
   - "AX-02"
-  - "TH-13"
-  - "AP-14"
-version: "1.0.0"
-last_audited: "2026-12-05"
+  - "TH-01"
+  - "TH-09"
+  - "SC-06"
+version: "2.0.0"
+last_audited: "2026-12-24"
 ---
 
-## Overview
+## Wall 1 — KJV Baseline
 
-Many readers approach the opening chapters of Genesis expecting either modern lab-journal physics or arbitrary magic spells. Under [[AX-01|Materialist Christianity]], Genesis opens by setting down **baseline physical environmental standardization** before a single human empire, bishop, or tax collector ever walks the dirt.
+> **Genesis 1:1–3 (KJV):** "In the beginning God created the heaven and the earth. And the earth was without form, and void; and darkness was upon the face of the deep. And the Spirit of God moved upon the face of the waters. And God said, Let there be light: and there was light."
 
-Boundaries come before bureaucracy. Light separates from darkness, dry ground separates from deep water, seed-bearing plants organize recurring harvest cycles, and six days of concrete productive labor lock cleanly into seventh-day rest (`Gen 2:2`). Understanding *how* Genesis sets baseline creation design explains why Jesus constantly settles hard social disputes—on marriage, work, and Sabbath healing (`Matt 19:4`, `Mark 2:27`)—by reaching straight back **"from the beginning"**.
+> **Genesis 1:11–12 (KJV):** "And God said, Let the earth bring forth grass, the herb yielding seed, and the fruit tree yielding fruit after his kind, whose seed is in itself, upon the earth: and it was so. And the earth brought forth grass, and herb yielding seed after his kind, and the tree yielding fruit, whose seed was in itself, after his kind: and God saw that it was good."
 
----
+> **Genesis 2:2–3 (KJV):** "And on the seventh day God ended his work which he had made; and he rested on the seventh day from all his work which he had made. And God blessed the seventh day, and sanctified it: because that in it he had rested from all his work which God created and made."
 
-## Core Mechanics (Why Creation Logic Precedes Institutional Law)
-
-1. **Order Built Through Separation & Maintenance:** Creation is framed against untamed waste (`Gen 1:2`) through [[AX-05|active thermodynamic ordering]]. Darkness is bounded, dry ground stays dry, and crops reproduce strictly *"after their kind"*—giving human families a stable external world to read and farm under the principle that [[AX-02|matter precedes hierarchy]].
-2. **Rest Anchored Inside Work (`Gen 2:2`):** The Sabbath arrives only after six real intervals of concrete physical craftsmanship (*melakah*), establishing the built-in maintenance rhythm Jesus later defends against Pharisee bureaucrats (*"The sabbath was made for man, and not man for the sabbath"*, `Mark 2:27`).
-3. **Why Jesus Anchors Authority "From the Beginning" (`Matt 19:4`):** When Pharisees tried to use Mosaic loopholes or administrative hair-splitting to overturn household covenant fidelity, Jesus did not cite rabbi committees—He pointed back *ap' archēs* (*"from the beginning"*, `Matt 19:4`), citing Genesis creation order as permanent physical baseline above temporary institutional patches, a pattern unpacked across [[AX-16|4D historical sublation]] and [[AX-19|historical rupture]]. This structural reading stands clear of both fundamentalist young-earth confusion and secular dismissal under [[AP-14|evolutionary reductionism]].
+> **Matthew 19:4 (KJV):** "And he answered and said unto them, Have ye not read, that he which made them at the beginning made them male and female,"
 
 ---
 
-## Scripture & Original-Language Grounding
+## Wall 2 — Original-Language Morphology (Hebrew / OSHB & Greek / SBLGNT)
 
-### Genesis 1:1 — Founding Boundaries of Heaven and Earth (OSHB Hebrew)
+### Genesis 1:1–2 (Hebrew / OSHB)
 
-> **KJV (Genesis 1:1):** "In the beginning God created the heaven and the earth."
+> בְּ/רֵאשִׁ֖ית בָּרָ֣א אֱלֹהִ֑ים אֵ֥ת הַ/שָּׁמַ֖יִם וְ/אֵ֥ת הָ/אָֽרֶץ׃ וְ/הָ/אָ֗רֶץ הָיְתָ֥ה תֹ֨הוּ֙ וָ/בֹ֔הוּ וְ/חֹ֖שֶׁךְ עַל־פְּנֵ֣י תְה֑וֹם וְ/ר֣וּחַ אֱלֹהִ֔ים מְרַחֶ֖פֶת עַל־פְּנֵ֥י הַ/מָּֽיִם׃
 
-Creation opens with physical separation (*shamayim* and *erets*) engineered as habitable infrastructure prior to human priesthoods or states.
+| Passage | Original Form | Lemma | Plain Meaning | Structural Function |
+|---|---|---|---|---|
+| Gen 1:1 | בְּרֵאשִׁית (*bereshith*) | H7225 (*reshith*) | in the beginning / first boundary | Same root echoed in [[SC-06\|Isaiah 46:10]] (*mereshith* — from the beginning) |
+| Gen 1:1 | בָּרָא (*bara*) | H1254 | shaped, brought into ordered existence | Establishes concrete reality prior to all human institutions |
+| Gen 1:2 | תֹהוּ וָבֹהוּ (*tohu wabohu*) | H8414 / H922 | unformed, high-entropy waste | Raw unordered state before boundary separation |
+| Gen 1:2 | ר֣וּחַ ... מְרַחֶפֶת (*ruach ... merachefet*) | H7307 / H7363 | wind/Spirit hovering in active motion | Creation opens with directed motion, confirming [[AX-02\|motion precedes static form]] |
+| Gen 1:11 | אֲשֶׁר זַרְעוֹ־בוֹ (*asher zar'o-bo*) | H2233 (*zera*) | whose seed is inside itself | Self-reproducing, law-governed physical cycles |
+| Gen 2:2 | וַיִּשְׁבֹּת (*wayyishbot*) | H7673 (*shabat*) | ceased, rested from labor | Built-in recovery cycle protecting embodied workers |
+| Matt 19:4 | ἀπ’ ἀρχῆς (*ap' arches*) | G746 (*arche*) | from the beginning | Christ treats creation order as the permanent benchmark overriding loopholes |
 
-> בְּ/רֵאשִׁ֖ית בָּרָ֣א אֱלֹהִ֑ים אֵ֥ת הַ/שָּׁמַ֖יִם וְ/אֵ֥ת הָ/אָֽרֶץ
+---
 
-| # | Surface | Lemma / Root | English Meaning | Grammar |
-|---:|---|---|---|---|
-| 1 | בְּ/רֵאשִׁ֖ית | H7225 (*reshith*) | *in the beginning / foundation* | Prep / Noun cfsa |
-| 2 | בָּרָ֣א | H1254 (*bara*) | *created / formed distinct order* | Verb Qal Perf 3ms |
-| 3 | אֱלֹהִ֑ים | H430 (*elohim*) | *God* | Noun cmpa |
-| 5 | הַ/שָּׁמַ֖יִם | H8064 (*shamayim*) | *the heavens / sky* | Art / Noun cmpa |
-| 7 | הָ/אָֽרֶץ | H776 (*erets*) | *the earth / land* | Art / Noun cbsa |
+## Wall 3 — Structural Teardown (The Working Machine)
 
-### Genesis 2:2 — Craft Completion and Built-In Rest (OSHB Hebrew)
+1. **Environmental Standardization Before Any Throne:** Look at the sequence of Genesis 1: light separated from darkness, sky separated from water, dry ground separated from sea, luminaries setting fixed calendars, seed-bearing plants, living creatures, human labor, and Sabbath rest. Every physical prerequisite for human life is standardized *before* a single king, empire, tax collector, or bureaucracy exists—confirming [[AX-02|matter precedes hierarchy]].
+2. **Motion Enters First (`ruach merachefet`):** Even before day one completes, active directed motion hovers across the unformed deep. Creation builds by separating chaotic noise (*tohu wabohu*) into clear, repeatable structure—the exact movement from scattered entropy to living synthesis traced in [[AX-01|Materialist Christianity]].
+3. **Wheat Carrying Its Own Seed (`Gen 1:11–12`):** Seed lives inside the plant itself, dies into the dirt, and reproduces consistently after its kind. That lawful reliability underwrites [[TH-09|miracles and material reality]] and modern empirical science—standing directly alongside Proverbs 25:2 (*"the honour of kings is to search out a matter"*).
+4. **Sabbath Protects Embodied Labor (`Gen 2:2–3`):** Six days of productive work paired with one sanctified day of rest writes physical recovery straight into the baseline calendar—the very rule Jesus defended in Mark 2:27 (*"the sabbath was made for man"*).
+5. **Jesus Appeals Straight to Creation Order (`Matt 19:4`):** When lawyers tried to stretch Moses's divorce concession into a convenient permission slip, Christ bypassed institutional spin and pointed straight back *from the beginning* (*ap' arches*). [[TH-01|God's physical sovereignty]] holds one settled plumb line from Genesis 1 through the Gospels.
 
-> **KJV (Genesis 2:2):** "And on the seventh day God ended his work which he had made; and he rested on the seventh day from all his work which he had made."
+---
 
-Notice *melakah* denotes concrete physical craftsmanship/occupation, while *shabath* means ceasing active fabrication once the built frame stands complete.
+## Wall 4 — Lived Alignment
 
-> וַ/יְכַ֤ל אֱלֹהִים֙ בַּ/יּ֣וֹם הַ/שְּׁבִיעִ֔י מְלַאכְתּ֖/וֹ אֲשֶׁ֣ר עָשָׂ֑ה וַ/יִּשְׁבֹּת֙ בַּ/יּ֣וֹם הַ/שְּׁבִיעִ֔י מִ/כָּל מְלַאכְתּ֖/וֹ אֲשֶׁ֥ר עָשָֽׂה
-
-| # | Surface | Lemma / Root | English Meaning | Grammar |
-|---:|---|---|---|---|
-| 1 | וַ/יְכַ֤ל | H3615 (*kalah*) | *and finished / completed* | Conj / Verb Piel Wayyiqtol 3ms |
-| 5 | מְלַאכְתּ֖/וֹ | H4399 (*melakah*) | *his craftsmanship / work* | Noun cfsc / Suff p3ms |
-| 7 | עָשָׂ֑ה | H6213 (*asah*) | *he made / executed* | Verb Qal Perf 3ms |
-| 8 | וַ/יִּשְׁבֹּת֙ | H7673 (*shabath*) | *and he ceased / rested* | Conj / Verb Qal Wayyiqtol 3ms |
-
-### Matthew 19:4 — Christ Appealing Back "From the Beginning" (SBLGNT / MorphGNT)
-
-> **KJV (Matthew 19:4):** "And he answered and said unto them, Have ye not read, that he which made them at the beginning made them male and female,"
-
-Jesus treats the physical Genesis design (*ho ktisas ap' archēs*, the Creator from the beginning) as the decisive comparator overriding secondary institutional workarounds.
-
-> ὁ δὲ ἀποκριθεὶς εἶπεν· Οὐκ ἀνέγνωτε ὅτι ὁ κτίσας ἀπʼ ἀρχῆς ἄρσεν καὶ θῆλυ ἐποίησεν αὐτοὺς
-
-| # | Surface | Lemma / Root | English Meaning | Grammar |
-|---:|---|---|---|---|
-| 6 | ἀνέγνωτε | ἀναγινώσκω | *anaginōskō* — *"have you read?"* | Verb Aor Act Ind 2nd Pl |
-| 9 | κτίσας | κτίζω | *ktizō* — *"the One having created"* | Verb Aor Act Ptcp Nom Sg Masc |
-| 11 | ἀρχῆς | ἀρχή | *archē* — *"the beginning / original baseline"* | Noun Gen Sg Fem |
-| 15 | ἐποίησεν | ποιέω | *poieō* — *"made / fashioned"* | Verb Aor Act Ind 3rd Sg |
+Look at your own week, household, and shop floor against Genesis 1–2. Where have chaos and noise replaced clear boundaries? Where does work grind forward without Sabbath rest, or rest rot into idleness without honest labor? Read back from Wall 4 to Wall 1: Genesis opens by ordering time, soil, seed, and labor so real people can flourish under God's settled law.
 
 ---
 
 ## Cross-Links & Book References
 
-- **Upstream Foundation:** [[AX-01|Materialist Christianity: Positive Definition]].
-- **Downstream & Related:** [[AX-02|Matter Precedes Hierarchy]], [[AX-05|The Entropic Dance]], [[AX-16|4D Historical Sublation]], [[AX-19|Historical Rupture & Phase Transitions]], [[TH-13|Soul & Spirit (Nephesh & Pneuma)]], [[AP-14|Science & Evolution]].
-- **Book References:** *Materialist Christianity Volume II*, Chapter 04 (*The Death of Animism*).
+- **Primary Book Grounding:** *Materialist Christianity*, Vol I (Ch. 1–2) & Vol II (Ch. 04).
+- **Upstream:** [[AX-01|Materialist Christianity: Positive Definition]].
+- **Downstream & Related:** [[AX-02|Matter Precedes Hierarchy]], [[AX-11|Triadic Ontology]], [[TH-01|God & Physical Sovereignty]], [[TH-09|Miracles & Material Reality]], [[TH-13|Soul & Spirit (Nephesh & Pneuma)]], [[SC-02|Genesis 3–11 — Fall, Labor Toil & Babel]], [[SC-06|Isaiah 46:10 — Atzati]], [[SC-07|Matthew 5–7 — House Built on Rock]], [[AP-14|Secular Myth vs. Survival Engineering]].

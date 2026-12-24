@@ -51,8 +51,8 @@ last_audited: "2026-12-23"
 
 1. **Same Storm Hits Both Houses:** Notice Christ uses the exact same weather words for both builders—rain descended, floods came, winds blew. Righteousness never promises clear skies; it determines whether your house stays vertical when the storm hits.
 2. **Footing Before Weather (`tethemelioto`):** The pluperfect tense matters. Nobody pours concrete footings after the creek crests over the driveway. [[TH-07|Faith and works unity]] anchors habits, honesty, and mercy long before crisis arrives.
-3. **Plain Speech Reduces Friction (`Matt 5:37`):** Let your yes be yes and your no be no. Every extra layer of spin, corporate hedging, and fine print introduces contact resistance into human trust until deals collapse.
-4. **Moral Objectivity Without Excuses:** Gravity needs zero philosophical lecture to drop a crooked wall set on sand. Violating honest weights, family loyalty, or human life brings the flood straight onto the sill plate—no incremental wall-picture straightening fixes a cracked foundation.
+3. **Plain Speech Reduces Friction (`Matt 5:37`):** Let your yes be yes and your no be no. Every extra layer of spin, corporate hedging, and fine print introduces contact resistance into the relational field defined by [[AX-11|triadic ontology]] until deals collapse.
+4. **Moral Objectivity Without Excuses:** Gravity needs zero philosophical lecture to drop a crooked wall set on sand. Violating honest weights ([[SC-04|Amos 5]]), serving hoarded capital ([[SC-08|Matthew 6:24]]), or harming human life brings the flood straight onto the sill plate—confirming [[AX-02|matter precedes hierarchy]] and leaving no refuge in straightening pictures on a cracking wall.
 
 ---
 

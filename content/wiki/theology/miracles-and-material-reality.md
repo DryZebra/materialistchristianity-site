@@ -34,7 +34,7 @@ Compare that against modern skepticism's caricature of God as a teenager opening
 
 ## Core Mechanics
 
-1. **Ordered Creation Enables Science (`Gen 1:11–12`, `Prov 25:2`):** Wheat carries its own seed inside itself, dies, falls into soil, and yields harvest according to its kind. Because God's creation holds steady law, honest measurement pays off.
+1. **Ordered Creation Enables Science (`Gen 1:11–12`, `Prov 25:2`):** In [[SC-01|Genesis 1:1–2:3]], wheat carries its own seed inside itself, dies, falls into soil, and yields harvest according to its kind. Because God's creation holds steady law measured against [[AX-12|an external Optical Comparator]], honest inquiry pays off.
 2. **Signs Over Spectacle (`John 6:26`):** Christ refused to perform circus stunts for crowds chasing novelty. Even after feeding thousands, He challenged them to recognize the sign pointing to lasting life and obedience, not temporary spectacle.
 3. **Incomplete Models Never Cancel Reality:** Newton's gravity equation is not the final mathematical word on physics, yet it still holds up every steel bridge on earth. Marking the limits of a formula never nullifies the real world acting beneath it.
 4. **The Ongoing Historical Sign:** Two thousand years of hospitals, literacy, family restoration, debt mercy, and unbroken witness stand open to plain observation across human history right now.
