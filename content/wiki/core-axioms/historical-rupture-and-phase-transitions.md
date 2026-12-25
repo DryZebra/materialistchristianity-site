@@ -8,8 +8,10 @@ status: "published"
 summary: "Physical and social history passes through irreversible phase transitions—like 70 AD or post-Trent splits—where prior institutional containers cannot be rewound and survival requires building forward from living substance."
 primary_sources:
   - "Isaiah 43:19; Matthew 5:17; Romans 6:4; Romans 11:18 (OSHB / SBLGNT / MorphGNT / KJV)"
-  - "Materialist Christianity Vol II, Ch. 01, 12 & Ch. 15"
+  - "Materialist Christianity Vol I, Ch. 09-10 & Vol II, Ch. 01, 12, 15"
 book_refs:
+  - "Vol I, Ch. 09"
+  - "Vol I, Ch. 10"
   - "Vol II, Ch. 01"
   - "Vol II, Ch. 12"
   - "Vol II, Ch. 15"
@@ -24,8 +26,8 @@ prerequisites:
 related:
   - "AX-16"
   - "AP-05"
-version: "1.0.0"
-last_audited: "2026-12-05"
+version: "2.0.0"
+last_audited: "2026-12-24"
 ---
 
 ## Overview
@@ -40,7 +42,7 @@ Recognizing genuine historical rupture protects builders from nostalgic delusion
 
 1. **Second Temple Biblical Judaism → 70 AD Rupture (`Matt 5:17`):** Before 70 AD, Second Temple Judaism operated with literal sacrifices, priesthood, and geographic temple center oriented toward Christ's fulfillment (`Matt 5:17`). When Roman legions leveled Jerusalem in 70 AD, the old temple apparatus ceased physically. Post-70 AD Rabbinic/Talmudic Judaism reorganized defensively *after* that structural rupture—meaning it cannot claim exclusive identity with pre-rupture Biblical Judaism once the living olive root grew onward (`Rom 11:18`).
 2. **Pre-Split Catholic Containment → Post-Trent Polarization (`AP-05`):** Before the 16th-century Reformation crisis and the Council of Trent, the historic Church operated as a sprawling institutional container able to carry sharp internal contradictions inside one communion—from Augustine vs. Jerome to Aquinas vs. Duns Scotus. Once Trent reacted defensively point-by-point against Protestant challengers and froze fluid debates into counter-dogmas, Rome crossed an irreversible phase transition under [[AP-05|modern Catholic apologetics]]. Claiming to be the unchanged pre-rupture sapling denies history's actual tree growth.
-3. **Industrial Displacement & Automation (`RD-00`):** As documented in [[RD-00|The View from the Ditch]], microelectronics wiped out regional manufacturing corridors in the 1980s, and generative software is now dissolving insulated white-collar administrative desks in the same physical cycle. You survive a structural phase transition by rebuilding productive local solidarity—not by demanding that dead credentials come back from the grave.
+3. **Industrial Displacement & The Quiet End of Belief (`Vol I, Ch. 9–10`; `RD-00`):** As documented in *Volume I*, Chapters 9–10 and [[RD-00|The View from the Ditch]], systemic rupture rarely opens with dramatic speeches—it starts quietly when working people stop pretending a dead machine returns their hours. A Charlotte mechanic walks away from a half-diagnosed engine; an Alamance crew slows down on scab work without holding a formal meeting; an eastern North Carolina church reopens its basement kitchen for rice and beans; a shuttered Asheboro union hall unlocks its doors for workers fed up with split shifts; a neighbor kneels beside a storm-wrecked house and says *"We'll rebuild this."* When microelectronics hollow factory towns or automation dissolves administrative desks, survival comes from failing forward into productive local solidarity—never from demanding dead credentials rise from the grave.
 4. **Baptism & Rebirth as Rupture of the Self (`Rom 6:4`):** Historical phase transitions happen inside individual human lives as well as empires. Under [[AX-22|the fractal theory of self]], an uncalibrated ego lives split into rival defensive sub-selves consuming energy to hide contradictions. Genuine baptism and rebirth (`Rom 6:4`) execute a clean personal rupture—killing the fractured ego's divided sovereignty so one unified allegiance governs forward motion. Yet this rupture of the self never erases [[AX-07|physical continuity of the body after rebirth]]: you walk out of the water in the same physical body, still responsible for making real restitution toward anyone your prior life harmed.
 
 ---
@@ -100,4 +102,4 @@ Paul anchors rebirth directly in burial (*synthaptō*) followed immediately by r
 
 - **Upstream Foundations:** [[AX-03|The 4D Time Snake]], [[AX-07|Continuity as Truth (N=1)]].
 - **Related Entries:** [[AX-16|4D Historical Sublation]], [[AP-05|Roman Catholic Magisterium vs. Continuity]], [[RD-00|The View from the Ditch]].
-- **Book References:** *Materialist Christianity Volume II*, Chapter 12 (*Continuity as Truth*) & Chapter 15 (*Christianity Under Empire*).
+- **Book References:** *Materialist Christianity Volume I*, Chapters 9 (*Capital and Trust*) & 10 (*The Sub-Objectual Dialectic*); *Volume II*, Chapters 12 (*Continuity as Truth*) & 15 (*Christianity Under Empire*).

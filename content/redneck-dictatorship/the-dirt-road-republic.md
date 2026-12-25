@@ -6,6 +6,9 @@ wing: "redneck-dictatorship"
 category: "foundations"
 status: "published"
 summary: "Local working-class mutual responsibility as the real constitutional bedrock."
+book_refs:
+  - "Vol II, Ch. 13, 15, 19"
+last_audited: "2026-12-24"
 ---
 
 # CHAPTER 3: THE DIRT ROAD REPUBLIC

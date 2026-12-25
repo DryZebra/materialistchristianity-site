@@ -10,7 +10,7 @@ summary: "Exposing how rival national symbols divide identical working families 
 
 # 14 TWO FLAGS, ONE CLASS
 
-*This chapter is currently a placeholder stub in the Volume 3 manuscript. Outline details and source materials are mapped in the [Writer's Bible](writers_bible.md).*
+Structured dossier anchored to the core encyclopedia and Scripture references below.
 
 
 ---

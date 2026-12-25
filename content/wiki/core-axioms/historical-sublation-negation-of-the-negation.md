@@ -10,8 +10,10 @@ primary_sources:
   - "Friedrich Engels, Anti-Dühring, Part I, Ch. XIII ('Dialectics. Negation of the Negation', grain of barley)"
   - "Vladimir Lenin, On the Question of Dialectics (1915, 'splitting of a single whole')"
   - "Isaiah 55:10; Matthew 5:17; Matthew 13:8, 13-15; Matthew 21; John 12:24; Romans 11:17-18 (OSHB / SBLGNT / MorphGNT / KJV)"
-  - "Materialist Christianity Vol II, Ch. 12"
+  - "Materialist Christianity Vol I, Ch. 10 (The Sub-Objectual Dialectic) & Ch. 11 (Toward a Moral Communism); Vol II, Ch. 12"
 book_refs:
+  - "Vol I, Ch. 10"
+  - "Vol I, Ch. 11"
   - "Vol II, Ch. 12"
 scripture_anchors:
   - "Isa 55:10"
@@ -30,8 +32,8 @@ related:
   - "AP-19"
   - "AX-17"
   - "AX-19"
-version: "1.0.0"
-last_audited: "2026-12-05"
+version: "2.0.0"
+last_audited: "2026-12-24"
 ---
 
 ## Overview
@@ -65,6 +67,8 @@ In his 1915 notebook essay, Vladimir Lenin identified what drives that unfolding
 
 Every real historical body carries competing forces inside itself—preservation versus growth, form versus living load. Understanding how those poles collide lets builders steer through [[AX-19|historical rupture]] rather than mistaking the shell for the root.
 
+In *Volume I*, Chapter 10 (*The Sub-Objectual Dialectic*), this unfolds as a concrete lifecycle: a shared structure begins as improvised motion under pressure, hardens through repetition into trust and social gravity, fades into background, and eventually fractures when behavior splits from lived consequence. Living structures survive by **failing forward**—like a man walking into a storm-ruined room who still reaches for the light switch, or a neighbor kneeling beside a wrecked house saying *"We'll rebuild this"* without lecturing from a textbook. In *Volume I*, Chapter 11 (*Toward a Moral Communism*), sublation honors working people's memory and continuity across contradiction—re-entering hollowed civic and Christian symbols to restore their real defense of the weak rather than burning the house down in pursuit of sterile purity.
+
 ### 3. Why Sublation Governs History & Living Cultures (`Matt 5:17`, `Rom 11:18` & Cultural Case Studies)
 
 Look at what changes in practice once this mechanism clicks:
@@ -74,6 +78,7 @@ Look at what changes in practice once this mechanism clicks:
   - **Irish & Celtic Civilization (5th–7th c.):** Missionaries like Patrick and Brigid ended human sacrifice, slavery raids, and vendetta slaughter while preserving Old Irish poetry, Brehon legal custom, and native metalwork/knotwork illuminated inside monastic manuscripts like the *Book of Kells*.
   - **Slavic Literacy & Identity (9th c.):** Instead of forcing Latin uniformity across Eastern Europe, Cyril and Methodius engineered the Glagolitic and Cyrillic alphabets expressly around living Slavic speech—giving Slavic peoples enduring written memory and self-determination.
   - **Aksumite / Ethiopian Christianity (4th–6th c.):** Rather than Europeanizing Africa, Aksum translated Scripture into native Ge'ez, uniting local Solomonic royal memory, liturgy, and stone architecture into a self-sustaining African Christian civilization.
+  - **American Christian Abolitionism & Rural Co-op Sublation (1776–1936):** Rather than burning down the American republic over its unfulfilled founding promise, 19th-century Christian abolitionists (Frederick Douglass, Quakers, Wesleyan Methodists, AME congregations) held the nation directly to its own covenant language (*"created equal"*) until chattel slavery broke—just as 1936 Rural Electrification Administration member-owned electric co-ops lifted isolated family farms into electrified counties without erasing rural self-governance.
   - **Greco-Roman Civic Order (1st–4th c.):** Early Christian assemblies absorbed classical logic, road networks, and urban hospitality while abolishing infant exposure, gladiatorial bloodsport, and emperor worship.
 
 ---
@@ -153,4 +158,4 @@ Notice the structural identity with Engels's grain of barley: preserving the sin
 
 - **Upstream Foundations:** [[AX-01|Materialist Christianity: Positive Definition]], [[AX-03|The 4D Time Snake]], [[AX-07|Continuity as Truth (N=1)]].
 - **Related Entries:** [[AX-17|Dialectical Contradiction & Base-Superstructure Mechanics]], [[AX-19|Historical Rupture & Phase Transitions]], [[AP-05|Roman Catholic Magisterium vs. Continuity]], [[AP-19|Orthodox Marxism Critiques]].
-- **Book References:** *Materialist Christianity Volume II*, Chapter 12 (*Continuity as Truth*).
+- **Book References:** *Materialist Christianity Volume I*, Chapter 10 (*The Sub-Objectual Dialectic*) & Chapter 11 (*Toward a Moral Communism*); *Volume II*, Chapter 12 (*Continuity as Truth*).

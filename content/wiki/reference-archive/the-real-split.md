@@ -1,33 +1,35 @@
 ---
 title: "The Real Split"
 category: "reference-archive"
-summary: "we do not divide the world into academic categories like \"owner\" and \"worker\" when the owner is just a guy with 15 employees trying to keep the lights on. The real split—the one..."
+summary: "Anchored in Volume II Chapters 15 and 19 (Matt 22:19–21; Matt 21:28–31): the primary dividing line in human history is not culture-war branding, but whether a person serves extractive monopoly or enters the vineyard of honest labor and covenant mercy."
 target_node: "RD-02"
+last_audited: "2026-12-24"
 ---
 
-> **Canonical Reference:** Cross-linked with [[RD-02]].
+> **Canonical Reference:** Cross-linked with [[RD-02|God, Grit & the Shop Floor]] and [[RD-00|The View from the Ditch]].
 
-# The Real Split (Those Who Work vs. The Extractors)
+# The Real Split
 
- we do not divide the world into academic categories like "owner" and "worker" when the owner is just a guy with 15 employees trying to keep the lights on. The real split—the one that actually matters on the job site and in the nation—is between **those of us who have to work for a living**, and **everyone else.**
+> **Matthew 22:20–21 (KJV):** "And he saith unto them, Whose is this image and superscription? They say unto him, Caesar's. Then saith he unto them, Render therefore unto Caesar the things which are Caesar's; and unto God the things that are God's."
+>
+> **Matthew 21:31 (KJV):** "Whether of them twain did the will of his father? They say unto him, The first."
 
-## The Productive Working Class (All of Us)
-If you have to put your hands on the job to stay alive—if your work produces or reproduces social life and the gear we need to survive—you are on one side. This includes the trades, the shop floor, the drivers, the cooks, and yes, the **Small Shop Owners** who live the same life and face the same pressure. You are all part of the **Productive Class**.
+Modern political media spends billions keeping working people divided along curated partisan costumes—red team versus blue team, rural versus urban, loud secularist versus loud television preacher—so nobody notices who owns the coin and collects the rent.
 
-## Everyone Else (The Vampiric Layer)
-The "Everyone Else" are the **Non-Productive** layers. This isn't a moral judgment, it's a material fact. These are the ones who exist off the value created by productive laborers:
-- **The Global Extractors**: Monopoly hyper-capitalists.
-- **Finance**: Those who live off paper, interest, and credit without producing anything.
-- **Vampiric Managerialism**: The professional layers that manage people instead of making things.
+## 1. Caesar's Coin vs. God's Image (`Vol II Ch. 15 §15.2`)
 
-## The Rival Master: Mammon
-The primary Scriptural anchor for this split is **Matthew 6:24**. Mammon is the only God that Jesus names as a *rival* master. You cannot serve both.
+In *Materialist Christianity* Volume II Chapter 15 (§15.2), Jesus exposes the true fault line with a single Roman denarius (`Matt 22:19–21`). Caesar's stamped metal coin belongs to Caesar's tax office—pay the physical toll and refuse foolish theatrics—while the human being carrying God's image (`Gen 1:27`) never belongs to Caesar, a corporation, or a state apparatus.
 
-- **Serving God**: Aligning yourself with productive, communal work that sustains human life.
-- **Serving Mammon**: Aligning yourself with the system of equivalent price, extraction, and the hollowed-out pursuit of wealth.
+## 2. Two Sons in the Vineyard (`Vol II Ch. 19 §19.4`)
 
-> "No man can serve two masters: for either he will hate the one, and love the other; or else he will hold to the one, and despise the other. Ye cannot serve God and mammon." — Matthew 6:24
+In **Matthew 21:28–31**, Jesus draws the exact same division inside everyday life: between those who talk right and sit idle versus those who roll up their sleeves and enter the vineyard. As [[RD-00|The View from the Ditch]] illustrates inside a rural North Carolina county commissioner's hearing, the real split runs between people whose hands keep concrete, power, food, and households alive and absentee rent-seekers who treat working towns as disposable balance-sheet lines. Under [[SC-08|Matthew 6:24]] and [[RD-14|Two Flags, One Class]], solidarity begins when working people stop fighting their brothers for Caesar's entertainment.
 
-## Summary
-The "Flesh" of this project is identifying the **Rival Master**. If the structure you are in demands that you skim value from others to survive, you are serving Mammon. If the structure allows you to do the real work of sustaining your neighbors and your nation, you are in the Kingdom. The split is simple: those who work, and those who take.
+---
 
+### Related Content
+- [[RD-00|Prologue: The View from the Ditch]]
+- [[RD-02|God, Grit & the Shop Floor]]
+- [[RD-14|Two Flags, One Class]]
+- [[SC-08|Matthew 6:24 — You Cannot Serve God and Mammon]]
+- [[AX-17|Dialectical Contradiction & Base-Superstructure Mechanics]]
+- [[atheism-and-historical-truth|Atheism and Historical Truth]]

@@ -5,7 +5,7 @@ title: "Hard Atheist: Historicity of Jesus & Materialist Survival"
 wing: "apologetics"
 category: "hard-atheist"
 status: "published"
-summary: "Showing atheists why rejecting sky-magic does not refute historical Christianity's irreducible survival architecture."
+summary: "Showing atheists why setting Greek metaphysics aside leaves historical Christianity's irreducible survival architecture standing intact."
 primary_sources:
   - "Athenagoras of Athens, A Plea for the Christians (c. 177 AD, Ch. 4)"
   - "1 Corinthians 15:6, 14; Matthew 7:24–25; Proverbs 25:2 (KJV / SBLGNT)"
@@ -45,7 +45,7 @@ Serious materialist critics make three clean objections worth respecting:
 
 ## Core Contradiction & Materialist Christian Sublation
 
-1. **Rejecting the Wrong Target:** Hard atheism attacks a caricature—a magical sky-hobbyist patching code errors whenever scientists hit an equation gap. That caricature contradicts [[SC-01|Genesis 1:1–2:3]] and Proverbs 25:2, where ordered, seed-bearing creation built the very foundation Newton stood on.
+1. **Rejecting the Wrong Target:** Hard atheism attacks a caricature—a whimsical figure patching code gaps whenever scientists hit an incomplete equation. That caricature contradicts [[SC-01|Genesis 1:1–2:3]] and Proverbs 25:2, where ordered, seed-bearing creation built the very foundation Newton stood on.
 2. **Assuming Atheism Proves the Steel:** Check a bridge without invoking magic: if the deck carries rush-hour traffic, the steel works. Run the exact same load test on Christianity. Even without Greek substance-ontology, [[TH-05|forgiveness]] stops compounding blood feuds, Christian trust builds durable families and guilds, and Christ's refusal to bow to empire exposes corrupt power every single century.
 3. **Bad Actors Prove the Standard, Never Break It:** Calling out a crooked carpenter who misreads his level proves the level works—it never proves plumb lines are fake. The same holds for corrupt rulers invoking Christ's name while violating [[SC-07|Matthew 7:24–25]].
 4. **Why Stopping at the First Reversal Leaves You Stranded:** Under [[AX-14|the First and Second Cognitive Reversals]], stripping theatrical costumes off religion exposes working pistons underneath. Mature honesty learns how the engine carried civilization rather than smashing the gauge in teenage rebellion.

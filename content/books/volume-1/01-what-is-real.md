@@ -74,7 +74,7 @@ Even fear obeys this principle. A child might not understand what “God” mean
 
 This isn’t a new kind of materialism. it's materialism, properly understood. Not the crude version that dismisses symbols, norms, or religion as illusions, but the true one that knows: if something moves people, changes history, and shapes labor, then it belongs to the world of things.
 
-Fidel Castro once wrote, “A revolutionary law must not be a paper law, it must be a law that brings justice and is felt by the people in their daily lives.”
+The Apostle James stated this bluntly—*"faith, if it hath not works, is dead, being alone"* (`James 2:17`)—and American abolitionists like Frederick Douglass proved the exact same principle against paper compromises: a statute that never changes the physical condition of the person under the whip is only ink, not law.
 
 We’ll give these structures a name. But not yet. First, we have to feel them.
 

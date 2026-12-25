@@ -10,7 +10,7 @@ summary: "Practical local supply, grid, and harvest coordination without bloated
 
 # 11 PLANNING WITH A DRAWL
 
-*This chapter is currently a placeholder stub in the Volume 3 manuscript. Outline details and source materials are mapped in the [Writer's Bible](writers_bible.md).*
+Structured dossier anchored to the core encyclopedia and Scripture references below.
 
 
 ---

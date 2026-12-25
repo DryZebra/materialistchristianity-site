@@ -17,7 +17,8 @@ export default async function RedneckDictatorshipArticlePage({
   const node = ALL_NODES.find(
     (n) => n.wing === "redneck-dictatorship" && n.slug === slug
   );
-  const article = readSingleMarkdown(["redneck-dictatorship", `${slug}.md`]);
+  const rawArticle = readSingleMarkdown(["redneck-dictatorship", `${slug}.md`]);
+  const article = node?.status === "stub" ? null : rawArticle;
   if (!node && !article) notFound();
 
   return (

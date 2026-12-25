@@ -1,50 +1,40 @@
 ---
 title: "The Final Audit"
 category: "reference-archive"
-summary: "The Final Audit is the physical confirmation that a community is strong. It is the moment when all the \"talk\" is stripped away and the neighborhood is forced to stand on its own..."
+summary: "1 Corinthians 3:13 and Matthew 7:24–27 state the law of historical stress-testing: fire and storm burn away every polished excuse, leaving only foundations cut true to unbending covenant load."
 target_node: "RD-02"
+last_audited: "2026-12-24"
 ---
 
-> **Canonical Reference:** Cross-linked with [[RD-02]].
+> **Canonical Reference:** Cross-linked with [[RD-02|God, Grit & the Shop Floor]] and [[SC-07|Matthew 5–7 — House Built on Rock]].
 
-# The Final Audit: The Test of Results
+# The Final Audit
 
-The **Final Audit** is the physical confirmation that a community is strong. It is the moment when all the "talk" is stripped away and the neighborhood is forced to stand on its own. It is the realization that this wiki is not a collection of "ideas," but a set of rules for **Neighborhood Coordination** that can actually keep people alive when the globalist world fails.
+> **1 Corinthians 3:13 (KJV):** "Every man's work shall be made manifest: for the day shall declare it, because it shall be revealed by fire; and the fire shall try every man's work of what sort it is."
+>
+> **Matthew 7:25 (KJV):** "And the rain descended, and the floods came, and the winds blew, and beat upon that house; and it fell not: for it was founded upon a rock."
 
-## How the Audit Works
+Any structure looks respectable on a calm Tuesday morning with fresh paint on the siding. You only learn how a house was framed when sixty-mile-an-hour wind hits the ridge beam and rising water tests the sill plate.
 
-The Final Audit is the absolute measurement of what is real:
-1.  **Complete Connection**: The audit checks that every neighbor is connected and helping every other neighbor. There is no "empty talk" or isolated people. The coordination is 100% real.
-2.  **Closing the Loop**: The audit confirms that our **Actions** produce a predictable, physical result. The empty ideas of the world have been entirely purged.
-3.  **Moving to Action**: The audit marks the point where a person moves from "learning the rules" to "doing the work." The **Neighborhood Leader** is now fully working according to the history of survival found in the Bible.
+## 1. Load-Testing Under Crisis (`1 Cor 3:13`, `Matt 25:31–46`)
 
-## Biblical Diagnosis: The Test of the Neighbors
+Paul compares every human project—whether a church, a business, or an entire civilization—to building materials sorted through fire: gold, silver, and stone endure; wood, hay, and stubble turn to ash (`1 Cor 3:12–13`). Jesus delivers the exact same audit in [[SC-07|Matthew 7:24–27]] and **Matthew 25:31–46**: when the storm arrives, verbal orthodoxy without obedience collapses outright.
 
-The technical nature of the final audit is documented in Matthew 25:31-46 (the Sheep and the Goats).
+## 2. Historical Audits on American Ground
 
--   **The Technical Rule**: The Judge does not ask about "beliefs," "opinions," or "labels." He performs a physical audit of the results: "For I was an hungered, and ye gave me meat: I was thirsty, and ye gave me drink... Naked, and ye clothed me."
--   **The Division**: The "Sheep" (the Coordinated) are those whose actions produced physical survival for their neighbors ("the least of these my brethren"). The "Goats" (the Extractive) are those who took from the community but gave nothing back to the soil.
--   **The Result**: The audit is simple and physical. The "Kingdom" is inherited by those who did the **Hard Work** of helping each other. Everyone else is left with the ruins of their own selfishness.
+Volume II Chapters 15, 16, and 19 show how real historical crises strip away hollow institutions overnight:
 
-## Case Study: The Inspection
+- **The Great Depression (1929–1939):** Speculative banking empires evaporated in weeks, while member-owned credit unions, rural churches, and public infrastructure like the TVA and 1936 REA cooperatives kept real electricity and credit reaching working households.
+- **Hurricane Helene in Western North Carolina:** Floodwater tore out bridges and power lines in hours—exposing slow administrative paperwork while local tradesmen, linemen, and country congregations cleared roads and kept neighbors alive.
 
-We see audits in the real world:
--   **The Engineering Test**: Think of an engineering project. The "Final Audit" is the moment the machine is turned on and put under a full load. Every bolt and every weld is tested. The truth of the machine is not in the blueprints, but in its ability to hold the weight.
--   **The Wiki Normalization**: The physical closing of this standardization sweep. The audit confirms that the "tryhard" jargon has been purged and replaced by **Normal English**. The wiki is now a functional tool for the working man.
+Under [[AX-07|continuity as truth]] and [[RD-02|the shop-floor producer standard]], we do not wait for the roof to fail before checking our welds. We audit our work honestly in daylight so it stands when the fire comes.
 
 ---
 
 ### Related Content
-
-#### Core Foundations
-- [[consequence_as_truth]] — Knowing the truth by the results.
-- [[structural_reflection]] — Seeing our work in our neighbors.
-
-#### Essays & Testimonies
-- [[the_survival_check]] — On the ultimate test of the neighborhood.
-- [[the_materialist_axiom]] — The ground of the rules.
-- [[the_atheist_axiom]] — On the honesty of the results.
-
-#### Scriptural Anchors
-- [[the_biblical_baseline]] — The history of real success.
-
+- [[RD-02|God, Grit & the Shop Floor]]
+- [[SC-07|Matthew 5–7 — House Built on Rock]]
+- [[AX-05|The Entropic Dance]]
+- [[AX-07|Continuity as Truth]]
+- [[writing-on-the-wall|Writing on the Wall: Systemic Rupture]]
+- [[the-survival-check|The Survival Check]]

@@ -5,7 +5,7 @@ title: "Free Will as Pedalion Steering"
 wing: "encyclopedia"
 category: "theology"
 status: "published"
-summary: "Real finite steering of the present 4D head bounded by physical tail mass—neither autonomous sky-magic nor fatalist puppetry."
+summary: "Real finite steering of the present 4D head bounded by physical tail mass—neither autonomous caprice nor fatalist puppetry."
 primary_sources:
   - "Deuteronomy 30:19; James 3:4; Proverbs 16:9 (OSHB / SBLGNT / KJV)"
   - "Materialist Christianity Vol II (Ch. 10: The 4D Time Snake)"

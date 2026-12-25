@@ -1,38 +1,36 @@
 ---
 title: "Money, Mammon, and Christ"
 category: "reference-archive"
-summary: "Money is not a real asset; it is Dead Information. It is the signal of labor that has been hollowed out and turned into a price-point. Mammon is the structural god of this system."
+summary: "Why Matthew 6:24 and 1 Timothy 6:10 separate honest accounting from Mammon—capital crowned as a rival lord that subordinates human households, paychecks, and towns to balance-sheet extraction."
 target_node: "SC-07"
+last_audited: "2026-12-24"
 ---
 
-> **Canonical Reference:** Cross-linked with [[SC-07]].
+> **Canonical Reference:** Cross-linked with [[SC-08|Matthew 6:24 — You Cannot Serve God and Mammon]] and [[SC-07|Matthew 5–7 — House Built on Rock]].
 
-# Money, Mammon, and Christ: The Diagnostic of Price
+# Money, Mammon, and Christ
 
- **Money** is not a real asset; it is **Dead Information**. It is the signal of labor that has been hollowed out and turned into a price-point. **Mammon** is the structural god of this system.
+> **Matthew 6:24 (KJV):** "No man can serve two masters: for either he will hate the one, and love the other; or else he will hold to the one, and despise the other. Ye cannot serve God and mammon."
+>
+> **1 Timothy 6:10 (KJV):** "For the love of money is the root of all evil: which while some coveted after, they have erred from the faith, and pierced themselves through with many sorrows."
 
-##  Prices vs. Productive Labor
-The split between the Kingdom of God and the Kingdom of Mammon (Matthew 6:24) is a technical irreconcilability:
-1.  **Serving Christ (The Real)**: This is the use of tools and community-trust to fix the neighbor's roof or feed the town. It is the work of **Being Human**. This labor has no "equivalent price" because it reproduces social life directly. 
-2.  **Serving Mammon (The Price)**: This is looking at the world through **Credit Cards**, **Debt**, and **Interest**. When you serve Mammon, you prioritize the **Price-Signal** over the **Life-Signal**. You treat your labor as a spreadsheet entry.
-3.  **The Myth of Information**: Money is a "Ghost-Signal"—a promise that you can store labor without actually building anything. This allows the **Globalist Extractor** to command your hands without providing any survival in return.
+Scripture never condemns honest wages (`Luke 10:7`, `1 Tim 5:18`) or fair market scales (`Prov 11:1`, [[SC-04|Amos 5]]). Currency used as a transparent measuring tape serves real trade between working hands. What Christ indicts head-on in [[SC-08|Matthew 6:24]] is **Mammon** (*mamōnas*, G3126)—accumulated wealth promoted into an autonomous master demanding human obedience.
 
-## The Technical Reality: The Capture of the Hand
-When you serve Mammon, your **Work (The Hand)** is no longer yours.
-- It is captured by the system of **Credit**. 
-- You are forced to apply your skill to "Dead Projects" (like speculative corporate HQs floating on debt) because those projects offer the best "Price-Signal," even if they provide nothing to your town. 
-- You build for a globalist that will never see your face and will hollow out your town the moment the profit drops.
+## Parallel Histories of Capital and Trust (Volume I, Ch. 9)
 
-## Scriptural Alignment: Matthew 6:24
-"No man can serve two masters... Ye cannot serve God and mammon."
-- This is a materialist fact. You cannot simultaneously prioritize the **Reproduction of Life** and the **Maximized Price**. 
-- One is the **Flesh of the Real**; the other is the **Hollowed-Out Data** of the extractor. 
+As *Materialist Christianity* Volume I Chapters 5 and 9 trace, capital and trust run on opposite physics:
 
-## Summary
-The **Diagnostic of Money** identifies that the globalist wants your attention and your work to serve a pile of dead data. To be a Materialist Christian is to recognize that the life is in the work, not in the price.
+- **Trust** multiplies when kept in circulation between accountable neighbors—paying fair wages before sundown (`Deut 24:15`), honoring contracts without fine-print traps, and releasing crushing debt (`Lev 25:10`).
+- **Mammon** feeds by turning trust into leverage. In American industrial history, the 1894 Pullman company town and Appalachian coal-scrip stores extracted rent from the exact families whose labor built the railcars and hauled the coal—then shut down whole towns the moment distant balance sheets found cheaper labor elsewhere.
 
-## Related Content
-- [[the_real_split]] — The diagnostic of who works vs who takes.
-- [[systemic_extraction]] — Money as the fuel for extraction.
-- [[revelation_13_the_mechanical_mark]] — The morphology of this capture.
+Serving Christ strips Mammon of its throne: money returns to being a subordinate servant governed by covenant duty, honest craft, and the survival of living households (`Matt 6:33`).
 
+---
+
+### Related Content
+- [[SC-08|Matthew 6:24 — You Cannot Serve God and Mammon]]
+- [[SC-07|Matthew 5–7 — House Built on Rock]]
+- [[SC-04|Amos 5 — Justice, Rent & Honest Weights]]
+- [[AX-17|Dialectical Contradiction & Base-Superstructure Mechanics]]
+- [[trust-as-commodity|Trust as Commodity]]
+- [[revelation-13-the-mechanical-mark|Revelation 13: The Mechanical Mark]]

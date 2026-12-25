@@ -17,6 +17,8 @@ out/
 *.ps1
 *.mjs
 *.py
+*.pyc
+__pycache__/
 *.txt
 !llms.txt
 !llms-full.txt

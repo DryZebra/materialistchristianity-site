@@ -36,7 +36,7 @@ When we examine the Greek text of the Gospels, we are dealing primarily with two
 - **Anastasis (ἀνάστασις):** A noun meaning "a standing up" or "a rising up."
 - **Egeirō (ἐγείρω):** A verb meaning "to awaken," "to rouse," or "to raise up."
 
-Every time Christ predicts his death, he uses these terms to describe an inevitable mechanical sequence. He does not frame it as a magic trick; he frames it as the necessary dialectical outcome of colliding with the world's power structures.
+Every time Christ predicts his death, he uses these terms to describe an inevitable mechanical sequence. He speaks with sober realism about the concrete cost of confronting entrenched power structures?walking straight through betrayal, crucifixion, and bodily resurrection.
 
 ### The Predictions and Old Testament Echoes:
 

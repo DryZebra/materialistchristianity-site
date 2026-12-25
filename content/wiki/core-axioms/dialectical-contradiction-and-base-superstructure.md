@@ -7,14 +7,15 @@ category: "core-axioms"
 status: "published"
 summary: "Contextual primary quotes from Marx, Mao, and Lenin showing why physical production constrains legal and religious institutions—and why Materialist Christianity corrects secular Marxism's blind spot."
 primary_sources:
-  - "Karl Marx & Friedrich Engels, Manifesto of the Communist Party (1848) & 1859 Preface"
-  - "Vladimir Lenin, On the Question of Dialectics (1915); Joseph Stalin, Dialectical and Historical Materialism (1938)"
-  - "Mao Zedong, On Contradiction (August 1937); Fidel Castro, Revolutionary Law Citations (Vol I, §005)"
+  - "Abraham Lincoln, First Annual Message to Congress (Dec. 3, 1861); Karl Marx & Friedrich Engels, 1859 Preface"
+  - "Vladimir Lenin, On the Question of Dialectics (1915); Mao Zedong, On Contradiction (1937)"
   - "Exodus 5:7; Matthew 6:24 (OSHB / SBLGNT / MorphGNT / KJV)"
-  - "Materialist Christianity Vol I, Ch. 03 & Vol III, Ch. 01-03"
+  - "Materialist Christianity Vol I, Ch. 03, Ch. 04 (Morality as Labor Value), Ch. 05 (Trust as Universal Commodity Form) & Ch. 09 (Capital and Trust)"
 book_refs:
   - "Vol I, Ch. 03"
-  - "Vol III, Ch. 01-03"
+  - "Vol I, Ch. 04"
+  - "Vol I, Ch. 05"
+  - "Vol I, Ch. 09"
 scripture_anchors:
   - "Exod 5:7"
   - "Matt 6:24"
@@ -27,8 +28,8 @@ related:
   - "AP-19"
   - "AP-20"
   - "RD-00"
-version: "1.0.0"
-last_audited: "2026-12-05"
+version: "2.0.0"
+last_audited: "2026-12-24"
 ---
 
 ## Overview
@@ -61,13 +62,16 @@ In Section II of *On Contradiction* (August 1937), Mao summarized dialectical mo
 
 On a shop floor, contradiction is never an embarrassing error to sweep under a rug—tension between tool hardness and feed speed, or between real labor capacity and management speedup, is what drives mechanical behavior. Social peace does not come from pretending opposing material interests do not exist; it comes from refusing to serve two incompatible masters (`Matt 6:24`).
 
-### 3. Stalin, Lenin & Castro on Ideas Rising Under Load (`AP-20` & `RD-02`)
+Across *Volume I*, Chapters 4, 5, and 9, this contradiction cuts straight through everyday working life:
+- **Maintenance vs. Preservation (Vol I, Ch. 4):** Moral labor does not ask what slogan you repeat; it asks what structure you actually maintain under load. Decay starts the moment preservation of outward ritual replaces live repair.
+- **Real Trust vs. Counterfeit Compliance (Vol I, Ch. 5):** A roofer laying shingles on deferred payment or a mother leaving her child at daycare runs on **trust as the universal commodity form**—labor stored as obligation across time. Living trust absorbs honest dissent as repair; counterfeit authority punishes dissent while burning years of workers' labor in one betrayal.
+- **Capital vs. Living Trust (Vol I, Ch. 9):** Capital behaves like dead labor riding a conveyor belt whose arms keep moving after the current stopped—seen in Hoke County poultry lines run without sick leave, Durham bus drivers praised as heroes while denied living wages, Nash County parents trapped in endless school-board minutes while black mold stays in classrooms, and western North Carolina mountain towns rebuilt after Hurricane Helene by local unions and neighbors long before distant agencies arrived.
 
-In *Dialectical and Historical Materialism* (1938), Joseph Stalin summarized why ideas become material force only when material contradictions force change:
+### 3. American Producer History & Dialectical Comparison (`AP-20` & `RD-02`)
 
-> *"New social ideas and theories arise precisely because they are necessary to society, because it is impossible to carry out the urgent tasks of development of the material life of society without their organizing, mobilizing and transforming action."*
+American working people never needed foreign slogans to see how material pressure forces real institutions into existence. In his First Annual Message to Congress (December 3, 1861), Abraham Lincoln stated the exact base-superstructure priority from American soil: *"Labor is prior to, and independent of, capital. Capital is only the fruit of labor, and could never have existed if labor had not first existed."* When post-Civil War rail monopolies and crop-lien creditors squeezed Southern and Plains farms, American families organized the Patrons of Husbandry (1867) and the Texas Farmers' Alliance (Lampasas County, 1877; Cleburne Demands, 1886). In the Great Depression, Black and white Christian sharecroppers founded the Southern Tenant Farmers' Union (Tyronza, Arkansas, 1934), and rural counties built member-owned Rural Electrification Administration electric cooperatives (1936) where Wall Street utilities refused to run wire.
 
-In Volume I (§005, §013, §043–044), we examine both what Soviet and Cuban planners got concretely right—rapid industrialization, universal literacy, refusing paper laws that fail to touch lived bread and justice (as Fidel Castro noted, *"a revolutionary law must not be a paper law, it must be a law that brings justice and is felt by the people"*)—and where vanguard states stalled or hardened into top-down coercion once decoupled from working-class faith and parish accountability. Vladimir Lenin noted in *On the Question of Dialectics* (1915) that dialectics means tracing *"the splitting of a single whole and the cognition of its contradictory parts."* Applied to working-class life in [[RD-02|the shop-floor trinity of faith, family, and work]], dialectics gives workers a crowbar against bureaucratic gaslighting without demanding they abandon Christ for [[AP-20|vanguard party jargon]]. Real contradiction resolves upward through [[AX-16|historical sublation]], never through hollow decrees.
+Where foreign dialectical writers like Vladimir Lenin (*On the Question of Dialectics*, 1915) traced *"the splitting of a single whole and the cognition of its contradictory parts,"* we note those comparative mechanics strictly where they bolster honest working-class clarity—and learn openly from where foreign vanguard states hardened into top-down coercion once severed from working-class faith and parish accountability. Applied directly to [[RD-02|the shop-floor trinity of faith, family, and work]], dialectics gives American workers a crowbar against bureaucratic gaslighting without asking them to trade Christ or their own nation's history for [[AP-20|vanguard party jargon]]. Real contradiction resolves upward through [[AX-16|historical sublation]], never through hollow decrees.
 
 ---
 
@@ -110,4 +114,4 @@ Jesus states class and covenant contradiction plainly: human coordination (*doul
 
 - **Upstream Foundations:** [[AX-01|Materialist Christianity: Positive Definition]], [[AX-02|Matter Precedes Hierarchy]], [[AX-11|Triadic Ontology]].
 - **Downstream & Related:** [[AX-16|4D Historical Sublation]], [[AP-19|Orthodox Marxism: Opium of the People]], [[AP-20|Orthodox Marxism: Vanguard Jargon]], [[RD-00|View from the Ditch]], [[RD-01|Ain't Nothin' Fancy About Justice]], [[RD-02|God, Grit & the Shop Floor]].
-- **Book References:** *Materialist Christianity Volume I*, Chapter 3; *Volume III (The Redneck Dictatorship)*, Chapters 01–03.
+- **Book References:** *Materialist Christianity Volume I*, Chapters 3, 4 (*Morality as Labor Value*), 5 (*Trust as the Universal Commodity Form*), and 9 (*Capital and Trust: Parallel Histories*); applied in [[RD-00|The Redneck Dictatorship]].

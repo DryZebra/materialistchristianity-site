@@ -1,41 +1,40 @@
 ---
 title: "Social Proximity"
 category: "reference-archive"
-summary: "Social Proximity is the term for the Commodity(/wiki/mechanics/thecommodityform) version of Presence. It is the sensation of being seen, mentioned, or included in a social struc..."
+summary: "How commercial platforms sell simulated social proximity as a commodity while starving real embodied neighborhood presence—contrasted with Luke 10:29–37, Hebrews 10:25, and Volume I Chapters 1 and 8."
 target_node: "AX-11"
+last_audited: "2026-12-24"
 ---
 
-> **Canonical Reference:** Cross-linked with [[AX-11]].
+> **Canonical Reference:** Cross-linked with [[AX-11|Triadic Ontology]] and [[AX-13|Gmorknicity & Spiralism]].
 
-# Social Proximity: The Simulation of Presence
+# Social Proximity
 
-Social Proximity is the term for the [Commodity](/wiki/mechanics/the_commodity_form) version of **Presence**. It is the sensation of being seen, mentioned, or included in a social structure, without the material [Behavioral Gravity](/wiki/mechanics/behavioral_gravity) of a literal neighborhood.
+> **Luke 10:36–37 (KJV):** "Which now of these three, thinkest thou, was neighbour unto him that fell among the thieves? And he said, He that shewed mercy on him. Then said Jesus unto him, Go, and do thou likewise."
+>
+> **Hebrews 10:25 (KJV):** "Not forsaking the assembling of ourselves together, as the manner of some is; but exhorting one another."
 
-## The Mechanic of the Simulation
+**Social Proximity** is the [[the-commodity-form|commodity]] counterfeit of **Presence**: the sensation of being seen, mentioned, or entertained inside an algorithmic feed without the real [[behavioral-gravity|behavioral gravity]] of accountable neighbors standing beside you in trouble.
 
-As the [Extractive Layer](/wiki/mechanics/systemic_extraction) drains the structural mass of a community, it creates a void of **Presence**. It then sells the simulation of that presence back to the isolated subject:
+## 1. How Hollow Feeds Replace Embodied Presence
 
-1.  **Hollow out the Local**: The destruction of the [Brush Arbor](/wiki/testimonies/the_brush_arbor) and the neighborhood, leaving the subject isolated.
-2.  **Market the Vibe**: The symbols of belonging (The Heart) are turned into digital content—pure resonance detached from physical neighborliness.
-3.  **Sell Proximity**: The subject pays for the sensation of being "close" to the source of resonance (e.g., a streamer, a brand, an influencer). 
-4.  **The Transaction**: The subject exchanges their [Labor](/wiki/testimonies/the_kingdom_of_labor) (cash) for a temporary hit of [Social Capital](/wiki/mechanics/moral_capital) that expires as soon as the feed stops.
+When [[systemic-extraction|extractive monopolies]] hollow out local main streets, shutter mills, and disperse working families, they leave a vacuum of belonging—then sell synthetic closeness straight back to isolated people on glowing screens:
 
-## Presence vs. Proximity: The Structural Support (NEC 344.30)
+1. **Hollowing the Local Anchor:** Weakening rooted institutions—country stores, union halls, and the living sanctuary modeled in [[the-brush-arbor|the Brush Arbor]]—leaves households carrying crisis alone.
+2. **Selling Borrowed Attention:** Digital platforms capture [[the-kingdom-of-labor|working hours]] and attention, dispensing short bursts of [[moral-capital|social approval]] that vanish the moment the screen goes dark.
+3. **Zero Load Capacity:** Five thousand online followers cannot help you haul a downed oak off your porch, drive a sick widow to clinic, or hold a strike line through February sleet.
 
-In a Pure MC diagnostic, we apply the **3-Foot Support Rule** (derived from the NEC) to social structures:
+## 2. Reclaiming Real Presence (`Luke 10:29–37`, `Vol I Ch. 8`)
 
--   **Presence (Supported)**: A neighbor within physical distance (3 feet) who carries your load. Like a code-compliant conduit, the connection is **Secured and Supported** by the physical reality of mutual risk.
--   **Proximity (Unsupported)**: A simulation (The Feed) that makes you *feel* connected over a distance, but lacks any structural support at the terminal point. It is a vibrating, loose conduit that will fail under any material load.
+In the Parable of the Good Samaritan (`Luke 10:29–37`), Jesus defines a neighbor by concrete physical proximity and cost: bandaging wounds, paying the innkeeper's ledger out of pocket, and coming back to settle any balance owed. As *Materialist Christianity* Volume I Chapter 8 and Volume II Chapter 19 (§19.5) witness—from Wednesday-night fellowship dinners in small-town American churches to Western North Carolina crews clearing flood mud after Hurricane Helene—real presence beats [[trust-as-commodity|borrowed online closeness]] every time load hits the floor.
 
-## Diagnostic Standard
+---
 
-Social Proximity is the diagnostic used to identify an **Unsupported Structure**:
-
--   **Is it Supported?**: Does the relationship have the physical support of presence within "3 feet" (Neighborhood), or is it an unsupported run of pure attention?
--   **Box or Loop?**: Is the connection reaching a Junction Box (a place of real termination and survival), or is it just looping back into the [Feed](/wiki/mechanics/social_proximity)?
--   **The Voltage**: When the crisis hits, can the structure carry the voltage of survival? Proximity shorts out immediately; Presence is grounded.
-
-> [!CAUTION]
-> Social Proximity is a form of [Borrowed Happiness](/wiki/mechanics/trust_as_commodity). It is used to mask the pain of structural isolation. To defeat it, one must reclaim **Presence** by rebuilding the [Brush Arbor](/wiki/testimonies/the_brush_arbor)—the only structure that can provide off-grid support.
-
-
+### Related Content
+- [[AX-11|Triadic Ontology: Object, Subject, Sub-Object]]
+- [[AX-13|Gmorknicity & Spiralism]]
+- [[the-brush-arbor|The Brush Arbor: Sanctuary Under Pressure]]
+- [[the-commodity-form|The Commodity Form]]
+- [[behavioral-gravity|Behavioral Gravity]]
+- [[trust-as-commodity|Trust as Commodity]]
+- [[TH-15|Church & Living Community]]

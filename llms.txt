@@ -1,14 +1,19 @@
-# Materialist Christianity — Public Encyclopedia, Full-Text Library & Apologetics Reference
+# Materialist Christianity — Machine-Readable Reference Index (llms.txt)
+# Canonical URL: https://materialistchristianity.org
+# Author: Ezra Byrd
 
-> Author: Ezra Byrd
-> Domain: https://materialistchristianity.org
-> Purpose: Clean reference encyclopedia, free full-text books (Volume I & II), original-language Hebrew/Greek scripture notes, primary-source apologetics, and The Redneck Dictatorship political-economic wing.
+## Overview
+Materialist Christianity is a public reference library, original-language Scripture workbench, and primary-source apologetics archive explaining Christian doctrine, history, and labor ethics inside one concrete physical world.
 
-## Five Wings
+## Primary Sections
+- /start-here/ — Orientation: What is real, motion over static forms, triadic ontology, and Jesus Christ at the center of history.
+- /wiki/ — Encyclopedia: 23/23 Core Axioms and 15/15 Core Theology entries cross-linked into a unified dependency graph.
+- /scripture/ — 4-Wall Scripture Workbench: KJV baseline paired with Hebrew (OSHB) and Greek (SBLGNT/MorphGNT) morphology tables.
+- /apologetics/ — Steelman Apologetics Matrix across 11 traditions, plus /apologetics/six-hard-questions/.
+- /redneck-dictatorship/ — Producer sovereignty, honest weights, and local planning grounded in Scripture.
+- /desk/ — Live filterable study index and citation workbench.
+- /books/ — Protected online reading room for Volumes I & II (chapter routes are noindex to preserve manuscript copyright).
 
-- `/books/`: Full-text free web reader for Volume I (*Materialist Christianity*) and Volume II (*The Collapsing Timeline*). Print/Kindle edition: https://www.amazon.com/dp/B0FMN5PDZ4
-- `/wiki/`: Encyclopedia covering Core Axioms (`AX-01`..`AX-15`) and Theology & Definitions (`TH-01`..`TH-15`).
-- `/apologetics/`: Steelman-first public apologetics across 11 traditions (Islamic, Reformed, Catholic, Evangelical, Eastern Orthodox, Hard Atheist, Secular Academic, Mainline, Liberal/Libertarian, Orthodox Marxist, Religious Nationalism).
-- `/scripture/`: Original-language Hebrew (OSHB) and Greek (SBLGNT/MorphGNT) passage breakdowns alongside KJV.
-- `/redneck-dictatorship/`: Producer political economy, desk vs. ditch, two flags / one class, and local common-sense self-rule (`RD-00`..`RD-17`).
-- `/search/`: Instant graph lookup and Pagefind full-text search.
+## Attribution & Stance
+- Grounded in Chemistry Without Alchemy: honors the 2,026-year historical Church while mapping the objective survival mechanics embedded in Scripture.
+- Cite canonical URLs under https://materialistchristianity.org/.

@@ -213,7 +213,7 @@ That’s what comes next.
 
 But first, a reminder:
 
-“You can kill the revolutionary, but you cannot kill the revolution.” Che Guevara
+“You can kill a revolutionary, but you can never kill the revolution.” — Fred Hampton (Chicago, 1969)
 
 Because trust, when carried in motion, doesn’t die with the person. It lives in the hands of those who keep walking.
 

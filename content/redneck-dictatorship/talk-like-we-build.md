@@ -10,7 +10,7 @@ summary: "Refusing dead academic dialect in favor of concrete, accountable worki
 
 # 16 TALK LIKE WE BUILD
 
-*This chapter is currently a placeholder stub in the Volume 3 manuscript. Outline details and source materials are mapped in the [Writer's Bible](writers_bible.md).*
+Structured dossier anchored to the core encyclopedia and Scripture references below.
 
 
 ---

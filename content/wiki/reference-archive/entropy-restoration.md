@@ -1,32 +1,26 @@
 ---
-title: "Fixing the Broken Thing"
+title: "Fixing the Broken Thing: Entropy and Restoration"
 category: "reference-archive"
-summary: "Entropy is the physical law that everything left to itself will eventually break down, rust, and fall apart. Restoration is the back-breaking, physical labor required to reverse..."
+summary: "Left unattended, every roof, axle, and parish decays under entropy; grounded in Ephesians 4:16, Matthew 25:14-30, and documented American restoration work from Amish barn-raisings to rural volunteer fire halls and Hurricane Helene crews."
 target_node: "TH-09"
 ---
 
-> **Canonical Reference:** Cross-linked with [[TH-09]].
+> **Canonical Reference:** Cross-linked with [[AX-05|The Entropic Dance]] and [[TH-09|Work & Vocation]].
 
-# Fixing the Broken Thing
+# Fixing the Broken Thing: Entropy and Restoration
 
-Entropy is the physical law that everything left to itself will eventually break down, rust, and fall apart. Restoration is the back-breaking, physical labor required to reverse that decay. 
+Entropy is the plain physical fact that anything left unattended rusts, loosens, and falls apart. Under *Volume II*, Chapter 11 ([[AX-05|The Entropic Dance]]), light is active energy poured into a room (`1 John 1:5–7`); darkness needs zero effort beyond walking away.
 
-## The Work of Christ
+## Scriptural Law and Documented Working Practice
 
-We do not view Christ merely as a spiritual teacher; we view Him as the master restorer. He stepped directly into the rot of a failing society, touched the sick, confronted the corrupt authorities, and did the physical work of fixing the broken thing.
-
-1. **Decay as the Enemy**: The broken axle, the flooded basement, and the fractured neighborhood are all forms of entropy. They are not random bad luck; they are the baseline reality of the earth.
-2. **The Refusal to Walk Away**: The definition of a good man is someone who looks at the disaster and refuses to walk away. He picks up the tools and starts repairing what the entropy destroyed.
-3. **The Proof of the Behavioral Vector**: Your Behavioral Vector is proven by what you can fix. If your theology is perfect but your roof is leaking and your neighbor is starving, your Behavioral Vector is a lie.
-
-## Summary
-
-The Kingdom is not built by standing around talking about how bad things are. It is built by grabbing a shovel and pushing back the decay one square foot at a time.
+1. **Inaction Is Deficit (`Matt 25:14–30`; `2 Thess 3:10`):** In the Parable of the Talents, the servant who buried his silver did not break furniture or steal—he simply stood still, forfeiting ground to decay. Paul states the same thermodynamic baseline in `2 Thessalonians 3:10`: food reaches the table strictly through physical work.
+2. **Load-Bearing Joints (`Eph 4:16`):** Paul pictures the church not as a lone hero, but as drawbored timber joints (*haphē*) fitted flush so every member carries its share of structural load. When one joint slips, stress slams adjacent beams straight down [[AX-18|the Dirty Cone]].
+3. **Real Working Tracks in America:** That exact non-glamorous maintenance still holds up working American counties—from Amish and Mennonite barn-raisings that rebuild a burned timber barn in a single day, to rural volunteer fire departments staffed by local tradesmen across thousands of American counties, to local crews and church members clearing washed-out roads across western North Carolina after Hurricane Helene (*Vol I, Ch. 9–11*).
 
 ---
 
-### Related Content
-- [[moral_labor]] — The energy required to fix it.
-- [[christ_in_daily_labor]] — Meeting God in the dirt.
-
-
+### Related Entries
+- [[AX-05|The Entropic Dance]] — Full Volume II Chapter 11 anchor and SBLGNT tables.
+- [[TH-09|Work & Vocation]] — Christian labor as covenant maintenance.
+- [[moral_labor|Moral Labor]] — Why order always carries an energy cost.
+- [[christ_in_daily_labor|Christ in Daily Labor]] — Faithfulness proved inside ordinary craft.

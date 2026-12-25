@@ -1,38 +1,26 @@
 ---
-title: "Working Together: The 15-Man Shop"
+title: "Social Synchronization Engine: Human-Scale Accountability"
 category: "reference-archive"
-summary: "Working Together (the 15-man shop) is the physical act of getting a group to move in the same direction. It is the real-world way a construction crew, a workshop, or a neighborh..."
+summary: "Documented historical and scriptural coordination—from Matthew 18 and Acts 2 to Montgomery's 1955–56 church carpool dispatch network, rural electric co-op boards, and IBEW shop crews—keeps accountability face-to-face."
 target_node: "AX-15"
 ---
 
-> **Canonical Reference:** Cross-linked with [[AX-15]].
+> **Canonical Reference:** Cross-linked with [[AX-15|The 15-Man Shop Breakroom Standard]] and [[AX-08|The Well Water Principle]].
 
-# Working Together: The 15-Man Shop
+# Social Synchronization Engine: Human-Scale Accountability
 
- **Working Together** (the 15-man shop) is the physical act of getting a group to move in the same direction. It is the real-world way a construction crew, a workshop, or a neighborhood street works together to survive without needing a manager from far away.
+Under *Volume II*, Chapters 8 and 9 ([[AX-15|Proof = Our]]), truthful coordination depends on direct proximity to physical load. History and Scripture both show why working structures hold together when accountability stays at human scale—roughly twelve to fifteen people who know one another's hands, craft, and word directly.
 
-## How to Coordinate Locally
+## Documented Track Record in Scripture and American History
 
-Working together is the neighborhood alternative to the bureaucratic rules that globalists try to force on us.
-
-1.  **Direct Talk**: In a 15-man shop, you talk to people directly. You don't need a "human resources department" or an app. You work together because the roof won't go up unless everyone moves at the same time. This builds real trust.
-2.  **Removing the Friction**: Globalist monopolies want to add rules and policies that slow you down. They add this friction to steal your time and sell it back to you. Working together means cutting out the middlemen so you can focus on real work.
-3.  **Local Tools and Food**: Working together means knowing who has the truck, who has the welding machine, and who has extra food. This is the material foundation of helping neighbors first.
-
-## Summary
-
-To follow the rules of the real is to stop waiting for an "Official Plan" from a distant government and start coordinating with your actual neighbors by name. The 15-man shop is the basic unit of human survival.
+1. **Two or Three Witnesses (`Deut 19:15`; `Matt 18:16, 20`):** Just as a machinist scrapes three cast-iron plates against one another to generate a true flat plane, direct face-to-face witnesses check drift before small faults crack the frame. In `Acts 2:44–45` and `1 Corinthians 6`, early congregations settled material needs and disputes directly among members who broke bread together every week.
+2. **Working American Examples Under Load:** When Black churches in Montgomery, Alabama organized the 381-day bus boycott in 1955–56, over forty dispatch stations operated through local church congregations and volunteer drivers who answered directly to their own pews. Across rural America after 1936, member-owned Rural Electrification Administration electric cooperatives placed line construction and billing under elected local farmer boards rather than distant Wall Street holding companies. On an IBEW job site or in Western North Carolina storm-clearing crews after Hurricane Helene (*Vol I, Ch. 9–11*), nobody hides a botched joint behind a corporate memo.
+3. **Matched Acoustic Impedance (`Vol II, §9.2`):** Plain speech traded across a breakroom table carries zero managerial fog, allowing honest correction to land immediately in real shared work.
 
 ---
 
-### Related Content
-
-#### The Mechanics of Motion
-- [[moral_labor]] — The energy of the neighborhood.
-- [[community_rhythms]] — Synchronizing the community.
-
-#### Survival Protocols
-- [[sabbath_shut_off]] — The rule of rest and repair.
-- [[liturgy_motion_coordinator]] — How we gather and move together.
-- [[survival_rhythm]] — The pace of the persistent.
-
+### Related Entries
+- [[AX-15|The 15-Man Shop Breakroom Standard]] — Core Axiom with Deut 19:15 & Matt 18:16–20 tables.
+- [[AX-08|The Well Water Principle]] — Generational aquifer infrastructure.
+- [[AX-05|The Entropic Dance]] — `Eph 4:16` drawbored joints supplying every measure.
+- [[RD-09|The 15-Man Shop]] — Applied working-class cell architecture.

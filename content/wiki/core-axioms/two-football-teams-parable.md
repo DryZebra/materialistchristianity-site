@@ -8,8 +8,10 @@ status: "published"
 summary: "Volume II Chapter 12 parable illustrating how competing imagined futures are trained into physical muscle until game-day contact collapses multiple claims into one standing historical record."
 primary_sources:
   - "Proverbs 16:9; Galatians 6:7; Matthew 5:37; James 2:10 (OSHB / SBLGNT / MorphGNT / KJV)"
-  - "Materialist Christianity Vol II, Ch. 12"
+  - "Materialist Christianity Vol I, Ch. 04 & Ch. 10; Vol II, Ch. 12"
 book_refs:
+  - "Vol I, Ch. 04"
+  - "Vol I, Ch. 10"
   - "Vol II, Ch. 12"
 scripture_anchors:
   - "Prov 16:9"
@@ -23,8 +25,8 @@ related:
   - "AX-04"
   - "AX-18"
   - "AX-23"
-version: "1.0.0"
-last_audited: "2026-12-05"
+version: "2.0.0"
+last_audited: "2026-12-24"
 ---
 
 ## Overview
@@ -39,9 +41,9 @@ Before kickoff, competing claims can both sound confident. Once bodies collide b
 
 Consider two football teams preparing for weeks to meet in a championship game. Both squads inhabit **mutually exclusive futures** as real, physical practices before the whistle ever blows:
 
-1. **Practice Embodying an Assumed Future:** Team A lifts, eats, sleeps, studies film, and drills play-action blocking under the working assumption that their timeline wins the championship. Offensive guards drill exact forty-five-degree step angles to keep leverage; their muscle fibers build mitochondria, heart stroke volume climbs, and quarterback-receiver timing locks into reflex. Team B trains inside the rival future with equal seriousness—preparing their own bodies and playbooks around *their* win.
-2. **Competing Claims Cannot Stand Forever:** All month long, both locker rooms hold contradictory stories about what that relative future looks like. From inside Tuesday's weight room, neither narrative can be dismissed verbally by trash talk alone.
-3. **Kickoff Collapses the Record (`N=1` Collapse):** Then Friday night arrives and physical reality steps onto the field. Within four quarters, everything hidden inside preparation surfaces cleanly: who actually runs faster is now settled, who drives harder off the line is now settled, and who throws more accurately under pass-rush pressure is now settled. Both futures cannot survive contact. Real pressure collapses competing speculations into **one permanent historical record**.
+1. **Practice Embodying an Assumed Future:** Team A lifts, eats, sleeps, studies film, and drills a play-action pass strategy under the working assumption that their timeline wins the championship. Offensive guards and tackles drill exact forty-five-degree double-team step angles to keep inside leverage; their muscle fibers build mitochondria, heart stroke volume climbs, and precise synaptic pathways lock eleven-man millisecond timing into reflex. Team B trains inside a rival cover-three defensive zone with equal seriousness—building its own bodies and game plan around *their* win.
+2. **Competing Claims Cannot Stand Forever:** All month long, both locker rooms hold mutually exclusive futures embodied in real tissue and sweat. From inside Tuesday's weight room, neither narrative can be dismissed verbally by trash talk alone.
+3. **Kickoff Collapses the Record (`N=1` Collapse):** Then Friday night arrives and physical contact steps onto the field. Within four quarters, micro-tears in muscle, glycogen depletion, and clock pressure collapse both competing attractors into one outcome: who runs faster, drives harder off the line, and throws cleanly under pass rush is now settled permanently. The losing squad's prepared victory evaporates into dissipated heat and a final score on the ledger—confirming *Volume I*, Chapter 4's rule that truth is settled strictly by **consequence, not ceremony**.
 
 Notice how this illuminates [[AX-04|Reverse Destiny]], [[AX-18|how causal ripples compound across time]], and [[AX-23|the coin-flip model of human labor]]. Teams do not magically manifest victory by wishing in the mirror—they steer present training daily toward a locked goal, applying intentional physical force to construct the exact material conditions that turn a hoped-for win into reality. And physical law audits every single shortcut mercilessly (`Jas 2:10`): if gravity pulls down at `9.8 m/s²` and your upward acceleration stays under `9.9 m/s²`, you cannot beg gravity or hold an election to make up the gap. Every missed block, cut rep, and broken joint pays out in full at kickoff.
 
@@ -104,4 +106,4 @@ See also **Galatians 6:7** (*"whatsoever a man soweth, that shall he also reap"*
 
 - **Upstream Foundations:** [[AX-03|The 4D Time Snake]], [[AX-07|Continuity as Truth (N=1)]].
 - **Related Entries:** [[AX-04|Reverse Destiny]], [[AX-18|The Dirty Cone]], [[AX-19|Historical Rupture & Phase Transitions]], [[TH-10|Prophecy as Structural Trajectory]].
-- **Book References:** *Materialist Christianity Volume II*, Chapter 12 (*Continuity as Truth*, §§12.1–12.2).
+- **Book References:** *Materialist Christianity Volume I*, Chapters 4 (*Morality as Labor Value*) & 10 (*The Sub-Objectual Dialectic*); *Volume II*, Chapter 12 (*Continuity as Truth*, §§12.1–12.2).

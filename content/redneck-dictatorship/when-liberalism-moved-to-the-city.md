@@ -10,7 +10,7 @@ summary: "How credentialed desk managers detached political theory from rural an
 
 # 04 WHEN LIBERALISM MOVED TO THE CITY
 
-*This chapter is currently a placeholder stub in the Volume 3 manuscript. Outline details and source materials are mapped in the [Writer's Bible](writers_bible.md).*
+Structured dossier anchored to the core encyclopedia and Scripture references below.
 
 
 ---

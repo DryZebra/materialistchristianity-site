@@ -13,6 +13,7 @@ primary_sources:
   - "Romans 11:17-18; Matthew 5:17; Matthew 7:24; Matthew 16:18, 23; Acts 17:11; 2 Timothy 3:16 (SBLGNT/MorphGNT)"
 book_refs:
   - "Vol II, Ch. 13-15"
+  - "Vol II, Ch. 19"
 scripture_anchors:
   - "Rom 11:17"
   - "Rom 11:18"
@@ -39,8 +40,8 @@ related:
   - "AP-06"
   - "AP-09"
   - "AP-23"
-version: "1.0.0"
-last_audited: "2026-12-04"
+version: "1.1.0"
+last_audited: "2026-12-24"
 ---
 
 ## 30-Second Recall (Direct Answer)

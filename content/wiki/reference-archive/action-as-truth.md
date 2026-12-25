@@ -1,39 +1,35 @@
 ---
 title: "Action as Truth: Show Me the Work"
 category: "reference-archive"
-summary: "In any 15-man shop, nobody cares what you \"believe\" or what you \"promise.\" The only thing that is physically true is the Action you take and the Result you produce."
+summary: "Grounded in Volume I Chapter 1, James 2:17–18, Matthew 7:20, and Matthew 21:28–31: truth proves itself in visible labor, kept vows, and real consequence rather than polished declarations."
 target_node: "RD-08"
+last_audited: "2026-12-24"
 ---
 
-> **Canonical Reference:** Cross-linked with [[RD-08]].
+> **Canonical Reference:** Cross-linked with [[AX-07|Continuity as Truth]] and [[RD-08|The Redneck Mass Line]].
 
 # Action as Truth: Show Me the Work
 
-In any 15-man shop, nobody cares what you "believe" or what you "promise." The only thing that is physically true is the **Action** you take and the **Result** you produce.
+> **James 2:18 (KJV):** "Shew me thy faith without thy works, and I will shew thee my faith by my works."
+>
+> **Matthew 7:20 (KJV):** "Wherefore by their fruits ye shall know them."
 
-## 1. The Fact of the Hand
+*Materialist Christianity* Volume I Chapter 1 (*What Is Real?*) states the rule in six plain words: **"Behavior tells the truth. Always."** A person or institution can dress up its mission statement in clean public-relations copy, yet its real allegiance shows up immediately on the job site, the payroll ledger, and the kitchen table.
 
-Christ said it clearly: *"By their fruits ye shall know them"* (Matthew 7:20). 
+## 1. Scripture's Unbending Fruit Test (`Matt 7:20`, `Matt 21:28–31`)
 
-*   **Technical Results**: The only thing that moves the world is the **Mighty Hand**. A "Fixed Truck" is a materialist truth; a "Plan to fix the truck" is just a ghost-story until the engine starts. 
-*   **Reclaiming the Real**: The globalist world wants to replace your hard work with "Words, Statements, and Values." This is the **Hollowing Out** of life. They want you to feel good about a hashtag instead of building a house.
+In the Parable of the Two Sons (`Matt 21:28–31`, Vol II Ch. 19 §19.4), Christ wastes zero time praising the son who answered *"I go, sir"* and stayed on the porch. Truth belongs to the son who picked up his shovel and worked the vineyard. James locks that exact shop-floor standard in **James 2:15–18**: wishing a hungry neighbor warm meals without putting bread in his hands is dead talk.
 
-## 2. The Force of the Kingdom
+## 2. Verifying Leadership in American Working History
 
-The Kingdom of God is built by those who **Do**. 
-
-*   **Priority of Motion**: In Materialist Christianity, we prioritize the **Physical Result** over the narrative. If a neighborhood is fed and the roofs are tight, the Kingdom is there. If people are talking about "love" while their neighbors are starving, that's a mechanical failure.
-*   **The Audit of Truth**: Truth is what remains when the talk stops. It’s the fixed road, the full pantry, and the neighbors who show up when the lights go out.
-
-## 3. Summary
-
-To be a Materialist Christian is to be a person of action. We don't hide behind "beliefs" to avoid doing the hard work. We let our hands do the talking, and we let the results be our witness.
+Across American labor and Christian history—from Quaker abolitionists risking prison on the Underground Railroad to Montgomery church drivers hauling domestic workers 381 straight days in 1955–56 and IBEW linemen restoring rural power lines in freezing rain—working people never trust a stranger's badge before checking his hands. Show the work, check the fruit (`Matt 7:20`), and let consequence render the verdict.
 
 ---
 
 ### Related Content
-- [[moral_labor]] — The work that proves the truth.
-- [[trust_capital]] — The strength we build by doing the work.
-- [[materialist_christianity_research_outline]] — The foundational rules of the real.
-- [[reality_as_consequence]] — The judge of our results.
-
+- [[AX-07|Continuity as Truth]]
+- [[RD-01|Ain't Nothin' Fancy About Justice]]
+- [[RD-08|The Redneck Mass Line]]
+- [[SC-07|Matthew 5–7 — House Built on Rock]]
+- [[faith-as-residue|Social Momentum: The Habits that Stay]]
+- [[the-materialist-axiom|The Materialist Axiom: The Analytical Baseline]]

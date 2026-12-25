@@ -1,31 +1,26 @@
 ---
-title: "The Price Tag on Life"
+title: "The Price Tag on Life: Enclosure & Commodification"
 category: "reference-archive"
-summary: "There is a moment in every dying culture when real, physical life is turned into a consumer product with a price tag. This happens when Wall Street and global corporations stop..."
+summary: "Grounded in Matthew 6:24, Isaiah 5:8, and documented American patent and credit enclosures—from International Harvester parts lockouts to modern seed patents—mapping how capital converts shared human life into rent."
 target_node: "RD-12"
 ---
 
-> **Canonical Reference:** Cross-linked with [[RD-12]].
+> **Canonical Reference:** Cross-linked with [[RD-12|Everything Has a Price Tag]] and [[AX-17|Dialectical Contradiction & Base-Superstructure Mechanics]].
 
-# The Price Tag on Life
+# The Price Tag on Life: Enclosure & Commodification
 
-There is a moment in every dying culture when real, physical life is turned into a consumer product with a price tag. This happens when Wall Street and global corporations stop building things that last, and instead figure out how to charge you rent for simply existing.
+In `Matthew 6:24`, Christ draws an unbending structural line: *"Ye cannot serve God and mammon."* Mammon expands by enclosing necessities that households once held directly—land, tools, seed, and neighborhood trust—and converting every human relation into a metered tollbooth (`Isa 5:8`).
 
-## Recognizing the Trap
+## Documented Enclosures in American History
 
-The globalist system expands by turning every free, normal human activity into something you have to buy.
-
--   **The Death of the Neighborhood**: Instead of walking down the street to borrow a tool from your neighbor, you are forced to rent one from a corporate mega-store. You lose the relationship and the money simultaneously.
--   **Monetizing Attention**: Even your private thoughts and free time are turned into a commodity. Social media algorithms harvest your anger and your attention, selling it to advertisers while leaving you exhausted and angry.
--   **The Pushback**: The only way to survive this is to recognize when a piece of your life is being slapped with a price tag, and physically opt out. Build the thing yourself. Fix it yourself. Help your neighbor for free. 
-
-## Summary
-
-When you help your neighbor without asking for a corporate contract, you break the power of the extractor. The Kingdom is built on trust, not on turning every interaction into a financial transaction.
+1. **Machinery and Seed Patent Lockouts (`RD-03`):** In the early twentieth century, agricultural machinery cartels such as International Harvester and John Deere cut off replacement parts to independent rural cooperative repair shops and enforced exclusive franchised dealership monopolies through patent litigation. Decades later, utility patents on genetically modified seed lines legally barred American farmers from saving their own harvest seed, liquidating generations-old regional seed-saving exchanges.
+2. **Enclosure of Rural Credit and Commons (`1877–1890s`):** When post-Civil War crop-lien merchants and eastern rail monopolies locked Southern and Plains farmers into compounding interest cycles, the Texas Farmers' Alliance (founded in Lampasas County, 1877) and the Patrons of Husbandry (the Grange, 1867) fought directly to keep grain storage, purchasing, and credit from turning farm families into permanent sharecroppers.
+3. **Digital Attention Metering:** Modern ad-driven platforms run the same enclosure playbook on human conversation and spare time—harvesting attention and local grievance for corporate revenue while draining real neighborhood cohesion ([[systemic_extraction|Systemic Extraction]]).
 
 ---
 
-### Related Content
-- [[systemic_extraction]] — The entity doing the extracting.
-- [[money_mammon_and_christ]] — The reality of credit and debt.
-
+### Related Entries
+- [[RD-03|The Dirt Road Republic]] — Documented American populist and patent-enclosure history.
+- [[AX-17|Dialectical Contradiction & Base-Superstructure Mechanics]] — `Matt 6:24` & base-superstructure pressure.
+- [[systemic_extraction|Systemic Extraction]] — Dead labor draining living towns.
+- [[money_mammon_and_christ|Money, Mammon, and Christ]] — Biblical credit and debt mechanics.

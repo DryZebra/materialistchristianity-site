@@ -10,7 +10,7 @@ summary: "Producers who wire grids, grow food, and maintain infrastructure recla
 
 # 06 THE REVOLT OF THE USEFUL
 
-*This chapter is currently a placeholder stub in the Volume 3 manuscript. Outline details and source materials are mapped in the [Writer's Bible](writers_bible.md).*
+Structured dossier anchored to the core encyclopedia and Scripture references below.
 
 
 ---

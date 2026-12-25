@@ -6,6 +6,9 @@ wing: "redneck-dictatorship"
 category: "foundations"
 status: "published"
 summary: "Justice measured by honest wages, unrigged scales, and food on the table rather than procedural slogans."
+book_refs:
+  - "Vol II, Ch. 13, 15, 19"
+last_audited: "2026-12-24"
 ---
 
 # CHAPTER 1: AIN'T NOTHIN' FANCY ABOUT JUSTICE
@@ -296,7 +299,7 @@ To anchor the moral empiricism of the producer, we return to the baseline Englis
 
 The extractor believes he can cheat the ledger. He believes he can sow financial debt and reap real houses; that he can sow deindustrialization and reap social peace. But the material substrate cannot be mocked. 
 
-This law of return is not a mystical promise of spiritual reward; it is a material description of causality. The word *mykterizo* refers to turning up the nose in contemptuous dismissal—an attempt to bypass the physical feedback loops of nature. 
+This law of return names an unbending principle of sowing, harvest, and real causality. The word *mykterizo* refers to turning up the nose in contemptuous dismissal—trying to outsmart the objective feedback loops God built into creation. 
 
 If a nation sows to the flesh—meaning the short-term consumption of resources and the extraction of surplus value without maintaining the physical infrastructure—it inevitably reaps *phthora*, which is the physical decay and decomposition of the system. 
 

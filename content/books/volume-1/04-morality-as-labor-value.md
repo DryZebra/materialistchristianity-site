@@ -37,11 +37,11 @@ Motion.
 
 Moral labor does not only test structures, it builds them. It organizes memory, trust, and survival into repeatable, living forms. When these forms remain aligned with consequence, they preserve motion across generations.
 
-In 1961, the Cuban government launched a nationwide literacy campaign. This was not sentiment. It was moral infrastructure. Over 250,000 volunteers, many of them teenagers, were sent into rural areas to teach reading and writing. In less than a year, illiteracy was reduced from over 20% to under 4%.
+Between 1957 and 1961, starting in a back room on Johns Island, South Carolina, Septima Clark, Esau Jenkins, and Bernice Robinson built the Southern Citizenship Schools—ordinary Black tradespeople and church members teaching tens of thousands of working adults across South Carolina, Georgia, and Mississippi to read, write, and claim their constitutional right to vote. That was not sentiment; it was moral infrastructure. Across the hemisphere in 1961, Cuban volunteer teachers carried out a parallel rural literacy drive—showing the same brotherhood of practical service—yet Americans never need to look away from our own soil to see literacy built as living solidarity.
 
-But the campaign did more than transmit knowledge. It reorganized relationships between people. It created motion: between cities and countryside, between classes, between generations. It transformed isolation into solidarity. It linked the ability to read with the ability to govern, the ability to participate, the ability to survive.
+Those schools did more than transmit letters. They reorganized relationships between neighbors, linking the ability to read directly with the ability to stand up, govern, and protect one another.
 
-This was moral labor. Not because it felt good, but because it created a structure that stabilized survival. It didn't rely on belief, it relied on motion. It produced trust through repetition. It reproduced trust through consequence.
+This was moral labor. Not because it felt good, but because it created a structure that stabilized survival. It didn't rely on slogans, it relied on motion. It produced trust through repetition. It reproduced trust through consequence.
 
 Compare this to the American New Deal, which arose in response to economic collapse. It introduced labor protections, unemployment insurance, and retirement systems, not out of charity, but to stabilize survival at scale.
 

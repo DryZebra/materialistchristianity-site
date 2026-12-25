@@ -1,45 +1,35 @@
 ---
 title: "Social Momentum: The Habits that Stay"
 category: "reference-archive"
-summary: "Social Momentum (technically called Kinetic Social Continuity) is the name for the good habits and trust that stay in a neighborhood even after the big organizations (like the b..."
+summary: "Anchored in Volume I Chapters 7–8, Hebrews 11:1, and James 2:17–19: living faith is durable covenant gravity proved under betrayal and load, never fragile private mood."
 target_node: "AX-09"
+last_audited: "2026-12-24"
 ---
 
-> **Canonical Reference:** Cross-linked with [[AX-09]].
+> **Canonical Reference:** Cross-linked with [[AX-09|Christian Substrate Thesis]] and [[AX-07|Continuity as Truth]].
 
 # Social Momentum: The Habits that Stay
 
-**Social Momentum** (technically called Kinetic Social Continuity) is the name for the good habits and trust that stay in a neighborhood even after the big organizations (like the banks, the government, or the hollowed-out churches) have failed. It’s not just a "belief"; it’s the physical way people keep doing their **Hard Work** and helping each other when the rules of the old world stop working.
+> **Hebrews 11:1 (KJV):** "Now faith is the substance of things hoped for, the evidence of things not seen."
+>
+> **James 2:17, 19 (KJV):** "Even so faith, if it hath not works, is dead, being alone. ... Thou believest that there is one God; thou doest well: the devils also believe, and tremble."
 
-## 1. How Social Momentum Works
+As *Materialist Christianity* Volume I Chapter 8 (*Christianity as the Dominant Moral Form*) puts it plainly: *"What we call 'faith' isn't sentiment. It's gravity. It's consequence under pressure."*
 
-Social Momentum acts as a physical "buffer" that keeps a neighborhood from falling apart during a crisis.
+## 1. Substance (`Hypostasis`) Tested by Load (`Heb 11:1`, `Jas 2:17–19`)
 
-*   **The Memory of Work**: It’s the habit of people showing up for each other. If your neighborhood has a history of sharing tools or checking on the elderly, that **Momentum** carries you through a total collapse.
-*   **The Bridge to the New**: When an old system fails, you don't start from scratch. You start with the habits that still work. Social Momentum is the "Bridge" that allows a community to rebuild.
-*   **The Spark of the Real**: This is what the Bible calls the "Spirit"—not a ghost in the clouds, but the **Kinetic Continuity** of a group of people who refuse to stop moving.
+Notice the Greek noun translated *substance* in Hebrews 11:1: **ὑπόστασις (*hypostasis*)**—literally a load-bearing substructure standing underneath a heavy frame. James pairs that directly with an engineering check (`Jas 2:17–19`): passing a verbal exam about theology proves nothing if your hands refuse to feed a hungry neighbor or hold a promise when money tightens. Even demons pass the verbal quiz and tremble. Living faith carries physical weight through history.
 
-## 2. The Biblical Blueprint: The Remnant
+## 2. The Habits That Outlast Collapse (Volume I, Ch. 7)
 
-The Bible talks about the "Remnant" (Isaiah 10:20-22). This is the physical proof of Social Momentum.
-
-*   **The Refusal to Stop**: When the ancient kingdom of Judea collapsed, most people gave up. But a "Remnant" kept following the **Rules of their Grandfathers**. They kept working and kept looking out for each other even without a government to tell them what to do.
-*   **The Physical Fact**: These habits allowed the people to survive and eventually rebuild. Their momentum was stronger than the empire that tried to crush them.
-
-## 3. Real World Strength: The Neighborhood Reflex
-
-We see this "residue" of trust after every big storm. When the power grid goes down, the people who have **Social Momentum** immediately start sharing food and clearing roads. They don't wait for a "leader" or a "ghost-message"; they move because they’ve been moving together for years.
-
-## 4. Summary
-
-To be a Materialist Christian is to build **Social Momentum** today. It’s about creating the habits of work and trust that will keep your neighborhood alive when the big systems fail. The Kingdom of God is carried by the people who refuse to stop.
+Volume I Chapter 7 (*The Bible as Moral Capital*) records how covenant habits carry people when feelings dry up: repeating the Psalms in grief, keeping the Sabbath when overtime tempts, breaking bread with neighbors through lean winters. In American working-class history—from enslaved families memorizing Scripture in Southern brush arbors to rural churches in eastern North Carolina organizing supply runs and road clearing straight after Hurricane Helene—what held communities upright was not sudden inspiration. It was decades of practiced faithfulness kicking in automatically the moment the flood hit.
 
 ---
 
 ### Related Content
-- [[moral_labor]] — The energy that keeps the momentum going.
-- [[trust_capital]] — The strength we store in our habits.
-- [[social_synchronization_15man]] — How we organize the new work.
-- [[materialist_christianity_research_outline]] — The foundational rules of the real.
-
-
+- [[AX-09|Christian Substrate Thesis]]
+- [[AX-07|Continuity as Truth]]
+- [[TH-06|Grace, Law & Embodied Faith]]
+- [[SC-07|Matthew 5–7 — House Built on Rock]]
+- [[the-brush-arbor|The Brush Arbor]]
+- [[christianity-dominant-form|Christianity: The Dominant Moral Form]]

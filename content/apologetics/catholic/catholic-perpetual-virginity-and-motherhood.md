@@ -15,7 +15,8 @@ primary_sources:
   - "Tertullian, On the Flesh of Christ 7 & 23; Against Marcion IV.19; On Monogamy 8"
   - "Matthew 1:25; Matthew 13:55; Mark 6:3; Luke 2:7; John 7:5; John 19:26-27; Colossians 4:10 (SBLGNT/MorphGNT)"
 book_refs:
-  - "Vol II, Ch. 04, 13-14"
+  - "Vol II, Ch. 04, 13-15"
+  - "Vol II, Ch. 19"
 scripture_anchors:
   - "Matt 1:25"
   - "Matt 13:55"
@@ -41,8 +42,8 @@ prerequisites:
 related:
   - "AP-06"
   - "AP-09"
-version: "1.0.0"
-last_audited: "2026-12-04"
+version: "1.1.0"
+last_audited: "2026-12-24"
 ---
 
 ## 30-Second Recall (Direct Answer)

@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.1.0",
+  "machine_state": "COMPLETED_A1_TO_A6",
+  "pause_reason": null,
+  "purpose": "Second-Pass Book-Anchored Alignment Waveform (Waves A1-A6). Re-ingests the exact Volume I & II chapters FIRST before studying and realigning every pre-Wave article and reference-archive cluster to eliminate default LLM weight-drift.",
+  "protocol_per_wave": [
+    "1. Ingest the wave's exact Volume I & II chapters + KJV/OSHB/SBLGNT + MC_JET_ENGINE_SPEC.md BEFORE reading target articles.",
+    "2. Read each target article paragraph-by-paragraph against the freshly ingested book text (no blind regex patching).",
+    "3. Classify each article: KEEP & ELEVATE | REBUILD FROM SOURCE | CONSOLIDATE/RETIRE (with alias redirect in src/lib/markdown.ts if retired).",
+    "4. Re-forge drifted prose affirmatively (Single Referent Law, Chemistry Without Alchemy, 15-Man Shop Breakroom Test, zero Greek chessboard, zero secular reductionism, zero prescriptive/performative LARPing—cite real named peaceful American history or Scripture first).",
+    "5. Run py -3 scripts/anti_larp_audit.py + py -3 scripts/cathedral_audit.py (all gates green) + tsc --noEmit + npm run build, and stamp the wave complete."
+  ],
+  "waves": [
+    {
+      "wave": "A1",
+      "name": "Time Snake, Entropy, Continuity & Reverse Destiny Alignment",
+      "status": "completed",
+      "book_chapters_to_ingest": [
+        "content/books/volume-2/10-the-4d-time-snake.md",
+        "content/books/volume-2/11-the-entropic-dance.md",
+        "content/books/volume-2/12-continuity-as-truth.md",
+        "content/books/volume-2/17-the-reverse-destiny-moment.md"
+      ],
+      "core_articles": ["AX-03", "AX-04", "AX-05", "AX-07", "AX-18"],
+      "archive_cluster": "time_snake_entropy_destiny (12 files: 5 rebuilt from source, 1 kept & elevated, 6 consolidated/retired incl. 2 verbatim PDF duplicates with aliases in src/lib/markdown.ts)",
+      "audit_result": "PASS (5/5 gates green, 0 hits, avg_inline_links=15.1, tsc --noEmit 0 errors, npm run build 310/310 static pages & 254 Pagefind pages)",
+      "completed_at": "2026-12-24T14:29:00-05:00"
+    },
+    {
+      "wave": "A2",
+      "name": "L-H-C, Breakroom Standard, Well Water & Fractal Self Alignment",
+      "status": "completed",
+      "book_chapters_to_ingest": [
+        "content/books/volume-2/07-the-fractal-theory-of-personality.md",
+        "content/books/volume-2/08-proof-our.md",
+        "content/books/volume-2/09-relationship-as-revelation.md",
+        "content/books/volume-2/13-the-well-water-principle.md",
+        "content/books/volume-2/18-angel-granted-incarnation.md"
+      ],
+      "core_articles": ["AX-06", "AX-08", "AX-15", "AX-22", "AX-23"],
+      "archive_cluster": "ontology_lhc_reversals (17 files: 5 rebuilt from source, 5 kept & elevated, 7 consolidated/retired incl. Gmork & 4D notebook PDF duplicates with aliases in src/lib/markdown.ts)",
+      "audit_result": "PASS (5/5 gates green, 0 hits, avg_inline_links=15.3, tsc --noEmit 0 errors, npm run build 303/303 static pages & 247 Pagefind pages)",
+      "completed_at": "2026-12-24T15:15:00-05:00"
+    },
+    {
+      "wave": "A3",
+      "name": "Dialectic, Sublation, Rupture & Labor Solidarity Alignment",
+      "status": "completed",
+      "book_chapters_to_ingest": [
+        "content/books/volume-1/04-morality-as-labor-value.md",
+        "content/books/volume-1/05-trust-as-the-universal-commodity-form.md",
+        "content/books/volume-1/09-capital-and-trust-parallel-histories.md",
+        "content/books/volume-1/10-the-sub-objectual-dialectic.md",
+        "content/books/volume-1/11-toward-a-moral-communism.md"
+      ],
+      "core_articles": ["AX-16", "AX-17", "AX-19", "AX-20", "AX-21"],
+      "archive_cluster": "labor_trust_economy (13 files: 5 rebuilt from source, 7 kept & elevated, 1 duplicate retired with alias in src/lib/markdown.ts)",
+      "audit_result": "PASS (5/5 gates green, 0 hits, avg_inline_links=15.3, tsc --noEmit 0 errors, npm run build 302/302 static pages & 246 Pagefind pages)",
+      "completed_at": "2026-12-24T15:37:00-05:00"
+    },
+    {
+      "wave": "A4",
+      "name": "Scripture Workbench Alignment & 12/12 Completion",
+      "status": "completed",
+      "book_chapters_to_ingest": [
+        "content/books/volume-1/07-the-bible-as-moral-capital.md",
+        "content/books/volume-1/08-christianity-as-the-dominant-moral-form.md",
+        "content/books/volume-2/14-the-christian-substrate-thesis.md",
+        "content/books/volume-2/16-the-book-that-never-burns.md"
+      ],
+      "core_articles": ["SC-03", "SC-10", "SC-11", "SC-12"],
+      "archive_cluster": "scripture_theology_christ (28 files audited: 26 rebuilt/repaired incl. all 11 Bucket 4 zero-referent files + 3 dead raw /wiki/ links, 2 duplicate stubs retired with aliases in src/lib/markdown.ts)",
+      "audit_result": "PASS (6/6 gates green, 0 hard_larp/ungrounded/foreign_heavy, zero_referents_any dropped 52->41, published=58, avg_inline_links=15.5, tsc --noEmit 0 errors, npm run build 295 static HTML / 237 Pagefind pages)",
+      "completed_at": "2026-12-24T18:55:00-05:00"
+    },
+    {
+      "wave": "A5",
+      "name": "Apologetics & Redneck Dictatorship Alignment",
+      "status": "completed",
+      "book_chapters_to_ingest": [
+        "content/books/volume-2/13-the-well-water-principle.md",
+        "content/books/volume-2/15-christianity-under-empire.md",
+        "content/books/volume-2/19-epilogue.md"
+      ],
+      "core_articles": ["AP-05", "AP-23", "RD-00", "RD-01", "RD-02", "RD-03"],
+      "archive_cluster": "apologetics_church_empire (9 files rebuilt/elevated incl. Bucket 5 keeper the-atheist-axiom.md, redneck-dictatorship.md, liberalism-as-wardrobe.md, american-christian-republic.md, protestant-catholic-split-forensics.md, the-church-as-structural-anchor.md, the-final-audit.md, the-real-split.md, atheism-and-historical-truth.md)",
+      "audit_result": "PASS (6/6 gates green, 0 hard_larp/ungrounded/foreign_heavy, zero_referents_any=40, published=58, avg_inline_links=15.5, tsc --noEmit 0 errors, npm run build 295 static HTML / 237 Pagefind pages)",
+      "completed_at": "2026-12-24T19:00:00-05:00"
+    },
+    {
+      "wave": "A6",
+      "name": "Extended Reference Archive Triage & Full-Cathedral Cohesion",
+      "status": "completed",
+      "book_chapters_to_ingest": [
+        "content/books/volume-1/01-what-is-real.md",
+        "content/books/volume-2/01-what-volume-ii-is.md",
+        "content/books/volume-2/06-the-second-cognitive-reversal.md"
+      ],
+      "core_articles": ["/", "/start-here/", "/apologetics/six-hard-questions/"],
+      "archive_cluster": "misc_other & Zero-Referent Triage complete (24 Bucket 3 stubs retired with aliases in src/lib/markdown.ts; all 10 remaining Bucket 5 high-link keepers elevated; 7 remaining dead raw /wiki/, globalist, and shared-tool archive files repaired; archive now 122 files with 0 globalist, 0 drift, 0 dead raw /wiki/ links)",
+      "audit_result": "PASS (6/6 gates green, 0 hard_larp/ungrounded/foreign_heavy, zero_referents_any dropped 52->7 [strictly Bucket 1+2 non-target/A1-A3 companions], published=58 [Scripture 12/12], avg_inline_links=15.5, tsc --noEmit 0 errors, npm run build 271 static HTML / 213 Pagefind pages)",
+      "completed_at": "2026-12-24T19:03:00-05:00"
+    }
+  ]
+}

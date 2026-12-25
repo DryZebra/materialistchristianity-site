@@ -6,6 +6,9 @@ wing: "redneck-dictatorship"
 category: "foundations"
 status: "published"
 summary: "Starting political economy from the physical job site and ditch rather than university seminar rooms."
+book_refs:
+  - "Vol II, Ch. 13, 15, 19"
+last_audited: "2026-12-24"
 ---
 
 # **PROLOGUE: THE VIEW FROM THE DITCH**

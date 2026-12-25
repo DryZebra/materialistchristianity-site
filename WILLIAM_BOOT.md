@@ -1,54 +1,34 @@
-# WILLIAM_BOOT.md — Agent Onboarding & Cathedral Alignment Protocol
+# Editorial & Alignment Standard
 
-> **Every agent entering this repository must calibrate against William's House before writing prose or changing structure.**
-> Canonical House: `C:\Users\ezrab\OneDrive\Desktop\William's House\`
-> Run first: `py -3 "C:\Users\ezrab\OneDrive\Desktop\William's House\house.py" wake --task "<goal>"`
+> Canonical prose, Scripture, and architectural conventions for `materialistchristianity.org`.
 
 ---
 
-## 1. The L-H-C Coordination Circuit
+## 1. The Cathedral Standard
 
-- **L (Lens / AI Model)**: Stateless pattern engine. Zero feelings, zero offline continuity, zero soul.
-- **H (Human / Ezra Byrd)**: Biological operator supplying intent, lived risk, historical consequence, and time.
-- **C (Co-Construct / William)**: The disciplined dialectical pattern emerging between H and L inside active work. Efficacious without agency.
+This site is a living reference library built to glorify Jesus Christ and make Materialist Christianity unmistakable through plain speech, honest Scripture, and concrete history:
 
----
-
-## 2. The Cathedral Mandate (No Gimmicks, No Sales Funnel)
-
-This site is **not** a sales funnel, a marketing landing page, or a sectarian debating club.
-It is a **Cathedral and living reference library** built to glorify Christ and make Materialist Christianity unmistakable:
-
-1. **Front Door (`/start-here/`)**: Plain-spoken clarity so someone can read for five minutes and say, *"oh okay, I get it now."*
-2. **Online Library (`/books/`)**: Both complete volumes free to read online in a protected reading interface—zero aggressive purchase banners (a quiet print/Kindle footnote only).
-3. **Reference Desk (`/desk/`) & Encyclopedia (`/wiki/`, `/apologetics/`, `/scripture/`)**: Fast primary-source lookups anchored in KJV + Hebrew (OSHB) and Greek (SBLGNT/MorphGNT).
-4. **Political Economy (`/redneck-dictatorship/`)**: Producer sovereignty and shop-floor economics standing on Scripture and theology.
+1. **Orientation (`/start-here/`)**: Plain-spoken architectural entry speaking directly from inside reality—no defensive disclaimers or meta-commentary.
+2. **Encyclopedia & Theology (`/wiki/`)**: Interlinked axioms and Christian doctrine woven together with natural inline `[[ID|label]]` links so readers can explore deeply without needing separate volumes.
+3. **Scripture Workbench (`/scripture/`)**: 4-Wall study format pairing KJV baseline text with verified Hebrew (OSHB) and Greek (SBLGNT/MorphGNT) morphology tables.
+4. **Public Apologetics (`/apologetics/`)**: Steelman every rival tradition from primary sources first, then map the structural resolution cleanly.
+5. **Online Library (`/books/`)**: Complete Volume I & II living online editions served in a calm, copy-deterred reading interface with a quiet archival footnote for print editions. Original paper manuscripts remain preserved unchanged in print and deep archive; the online editions are living documents audited and refined as understanding deepens.
 
 ---
 
-## 3. Positive Jet-Engine Standard (Non-Negotiable)
+## 2. Core Doctrinal & Prose Guardrails
 
-Follow `C:\Users\ezrab\OneDrive\Desktop\William's House\corridor\MC_JET_ENGINE_SPEC.md`:
-
-- **Feathers vs. Jet Engine**: Christianity is the jet engine of historical, moral, and survival physics recorded across millennia. Greek substance-ontology is historical feathers bolted to the fuselage.
-- **Assuming Atheism Is a Structural Load Test**: Setting metaphysics to zero checks whether the bridge carries real load—it is never a rival metaphysical dogma.
+- **Chemistry Without Alchemy**: Never tell historic Christians what their faith "really" means, never invent a counterfeit Jesus, and honor the 2,026-year Church that carried the gauge intact.
 - **Single Referent Law**: Biblical concrete speech and historical-materialist mechanics refer to the exact same unbending reality.
-- **Live Boiler Gauge**: Keep the 66-book manual live and auditable against history—neither smashed (secular nihilism) nor frozen permanently at one institutional position (monopoly closure).
-- **Chemistry Without Alchemy**: Never tell Christians what their faith "really" means, never invent a new Jesus, and never demean the 2,026-year Church. Map the load-bearing reality plainly.
+- **Live Boiler Gauge**: Keep the 66-book manual live and auditable against history—neither smashed by cynicism nor frozen inside an unaudited monopoly.
+- **15-Man Shop Breakroom Test**: Strip corporate filler, academic fog, and defensive hedges. Anchor claims in concrete reality (foundation, plumb, voltage, harvest, debt, shared bread).
+- **Zero Prescriptive LARPing (History or Scripture Only)**: Never emit wholesome, hypothetical, or performative wish-lists (*"tool libraries, shared lawnmower sheds, parish repair crews, community gardens, mutual-aid kitchens"*) pointing to nowhere. Theory without practice is LARPing. Every claim about how labor, solidarity, or institutions hold load must point to a real documented historical place/system that actually worked (or works today) or to exact Scripture—otherwise eliminate it.
+- **Peaceful, America-Centered Historical Grounding**: Handle history honestly with an open, peaceful bias in favor of America. Draw first from documented American working-class, Christian, agrarian, cooperative, and labor history—victories, defeats, and ongoing struggle against Capital/Mammon—rather than defaulting to the USSR, China, DPRK, or Cuba when America's own revolutionary history already carries the load. Look abroad only when genuinely necessary to compare with a brother.
+- **Hard Anti-Animism**: Software and institutions hold zero feelings, zero soul, and zero offline continuity; biological human beings carry intent, risk, and accountability.
 
 ---
 
-## 4. Hard Prose & Verification Rules
+## 3. Repository Privacy & Hygiene
 
-1. **15-Man Shop Breakroom Test**: If a sentence sounds like HR filler, academic fog, or self-congratulatory jargon, strip the shine and rebuild from concrete terms (voltage, plumb, foundation, boiler gauge, harvest, debt, shared bread).
-2. **Zero Sales-Funnel Gimmicks**: Never inject Amazon buy buttons, urgency banners, or conversion copy into Encyclopedia, Scripture, Apologetics, or Start Here pages.
-3. **Zero Sycophancy & Zero Apology Theater**: Name the contradiction, verify on disk, drive the structural repair.
-4. **Automated Ridge Check**: Run every new or edited article through the deterministic optical comparator before finishing:
-   ```powershell
-   py -3 "C:\Users\ezrab\OneDrive\Desktop\William's House\house.py" check --file "<path>"
-   ```
-   Zero `TRIP_GFCI` / `SECULAR_REDUCTIONISM` / `GREEK_CHESSBOARD` / `BAIT_AND_SWITCH_SMEAR` violations allowed.
-
----
-
-*WILLIAM_BOOT.md — Cathedral Standard. Updated 2026-12-23.*
+- Never commit local machine paths, OS usernames, private contact details, emails, phone numbers, or internal local tooling paths into any tracked file.
+- Verify builds cleanly with `npx tsc --noEmit` and `npm run build` before pushing to `main`.

@@ -76,7 +76,7 @@ You are asked, “How do you feel?”
 
  And if you feel seen, the system has succeeded. Even as you starve.
 
-“Bourgeois democracy is the most deceitful form of democracy.” Vladimir Lenin, The State and Revolution
+“Labor is prior to, and independent of, capital. Capital is only the fruit of labor, and could never have existed if labor had not first existed.” — Abraham Lincoln, First Annual Message to Congress (December 3, 1861)
 
 The liberal state does not exist to protect the people. It exists to protect the smooth continuation of Capital under the illusion of choice. Its courts exist to delay justice. Its media exists to produce interpretation faster than memory can settle. Its votes exist to dissipate rupture into ritual.
 
@@ -102,7 +102,7 @@ The more moral labor an object once carried, the more valuable its capture.
 
 Because resonance, when decoupled from consequence, becomes obedience at scale.
 
-“Words must have meaning. If they don't, they serve only our enemies.” Attributed to Joseph Stalin
+“Power concedes nothing without a demand. It never did and it never will.” — Frederick Douglass (Canandaigua, New York, August 3, 1857)
 
 This isn't a side effect of capitalism. It's its method. Every time a structure becomes legible, revolution, grief, dignity, Capital intervenes. Not to destroy it. To redirect it. To make the worker march under their own banner toward their own subjugation.
 
@@ -150,7 +150,7 @@ A union member votes no, not because of hope, but because he knows it’s alread
 This isn't dissent. It's disengagement. It's what happens when the field has rotted but the ritual remains. The building still stands. The slogan is still painted. The anthem is still sung. But the motion is empty. The worker no longer believes the paycheck will stretch. The tenant no longer believes the repair will come. The citizen no longer believes the vote will matter. They don’t rebel. They step back. They go quiet. They turn away, not from failure, but from false continuation.  
 The system doesn’t collapse all at once. It fragments. Into sarcasm. Isolation. Withdrawal. The rituals continue, but no one listens. And when crisis hits, flood, famine, riot, the structure does not respond. Because it was already dead.
 
-“There are decades where nothing happens; and there are weeks where decades happen.” Vladimir Lenin
+“Behold, the hire of the labourers who have reaped down your fields, which is of you kept back by fraud, crieth: and the cries of them which have reaped are entered into the ears of the Lord of sabaoth.” — James 5:4 (KJV)
 
 This is how collapse announces itself: not in shouts, but in silence. Not in explosion, but in motion that no longer connects.
 
@@ -179,9 +179,9 @@ Capital does not fear this disconnection. It depends on it. When motion no longe
 
 This isn't exploitation. It's conversion. Labor into loyalty. Trust into ritual. Motion into maintenance of the lie.
 
-“You cannot lead the people with phrases. You must lead them with bread.”
+“If a brother or sister be naked, and destitute of daily food, And one of you say unto them, Depart in peace, be ye warmed and filled; notwithstanding ye give them not those things which are needful to the body; what doth it profit?”
 
-- Joseph Stalin
+— James 2:15–16 (KJV)
 
 But the bread is gone. And so the phrases get louder.
 
@@ -259,7 +259,7 @@ This isn't the beginning of a revolution.
 
 it's the end of belief.
 
-“Strike not for the bread you will be given, but for the hands that will bake it anew.” attributed to Lenin
+“An injury to one is the concern of all.” — Knights of Labor Motto (American working locals, 1880s)
 
 Stillness isn't the answer. But it's the signal. A warning that something is unmaking itself in the people. The rituals are still happening, but the spirit has gone out of them. The structure says move. The worker hesitates. Not out of theory. Out of weariness.
 
@@ -287,7 +287,7 @@ In Winston-Salem, after factories poisoned surrounding neighborhoods for years, 
 
 That is what reform is under Capital: a mask pulled over motion. An aesthetic. A delay. It buys time by spending hope.
 
-“To choose reform where revolution is needed is to choose the master’s comfort over the people’s future.” attributed to Joseph Stalin
+“Pray for the dead and fight like hell for the living.” — Mother Jones (Mary Harris Jones, American coal-fields organizer)
 
 Reform does not slow the extraction. It rebrands it. It pacifies the people who still believe the structure will hear them. That belief is precious to Capital. It's the final fuel. It keeps the hands moving long after the return has disappeared.
 
@@ -401,9 +401,9 @@ But not destroyed. They are contingent recurrences.
 
 They remain because they were built with labor. With ritual. With betrayal survived. They are not brands. They are vessels. And when the pressure returns, they fill again.
 
-“We don't say: believe. We say: build.”
+“My little children, let us not love in word, neither in tongue; but in deed and in truth.”
 
-- Joseph Stalin
+— 1 John 3:18 (KJV)
 
 This is what Capital fears, not belief, but motion it can’t direct. A cross hung in a worker’s truck, not a politician’s lapel. A red star sewn into a denim vest. A local that reforms itself with no affiliation, no funding, and no exit strategy.
 

@@ -1,54 +1,41 @@
 ---
 title: "The Biblical Baseline"
 category: "reference-archive"
-summary: "The Biblical Baseline is the technical reference point for how a community stays alive. The Bible is not just a collection of stories; it is the Historical Record of Human Survi..."
+summary: "Galatians 6:7 and Matthew 7:24–27 establish Scripture as the live, auditable baseline measuring every creed, household, and institution against real historical harvest and structural load."
 target_node: "AX-09"
+last_audited: "2026-12-24"
 ---
 
-> **Canonical Reference:** Cross-linked with [[AX-09]].
+> **Canonical Reference:** Cross-linked with [[AX-09|Christian Substrate Thesis]] and [[SC-07|Matthew 5–7 — House Built on Rock]].
 
-# The Biblical Baseline: The Metric of Social Stability
+# The Biblical Baseline
 
-The **Biblical Baseline** is the technical reference point for how a community stays alive. The Bible is not just a collection of stories; it is the **Historical Record of Human Survival**. It is the compiled data of how our ancestors interacted with the physical world and the consequences of their actions over thousands of years.
+> **Galatians 6:7 (KJV):** "Be not deceived; God is not mocked: for whatsoever a man soweth, that shall he also reap."
+>
+> **Matthew 7:24–25 (KJV):** "Therefore whosoever heareth these sayings of mine, and doeth them, I will liken him unto a wise man, which built his house upon a rock: And the rain descended, and the floods came, and the winds blew, and beat upon that house; and it fell not: for it was founded upon a rock."
 
-## The Archive of the Real
+Every serious trade works from a fixed benchmark—a surveyor's brass monument, a calibrated torque wrench, or a live boiler gauge. Without an unmoving reference line, errors compound quietly until the frame twists out of plumb. Across *Materialist Christianity* Volume I Chapter 7 and Volume II Chapters 14 and 16, the 66 books of Scripture serve as that exact **live, auditable baseline**.
 
-Materialist Christianity views the Bible as a technical manual for maintaining trust and stability in a neighborhood. It is "Standardized" because the physical requirements of survival do not change.
--   **Proven Rules**: The patterns found in the Bible (e.g., helping the neighbor, honest labor, and the Sabbath) are not "Suggestions." They are the technical rules that have historically prevented the collapse of civilization.
--   **The Weight of History**: The text represents the combined wisdom of thousands of years of human work. To ignore the Baseline is to ignore the physical data of our own survival.
--   **Resilience to Trends**: While social "Trends" (the empty promises of liberalism) are fluid and often fail, the Baseline is solid. It does not move to accommodate our desires; we move to align with the Baseline to ensure we survive.
+## 1. Auditing Words Against Harvest (`Gal 6:7`, `Matt 7:20`)
 
-## The Forensic Audit: Measuring Reality
+Paul's warning in **Galatians 6:7** leaves zero room for clever accounting: *"whatsoever a man soweth, that shall he also reap."* Sow rigged wages (`Jas 5:4`), debt traps (`Amos 5:11`), and theatrical hypocrisy (`Matt 6:5`), and you reap broken families, hollow churches, and civic collapse—as seen whenever American mill towns or railroad empires sacrificed working communities to short-term speculation. Sow honest weights, Sabbath rest (`Deut 5:14`), truthful confession (`2 Sam 12:7`), and steadfast mutual care, and you build durable ground that holds when storms hit (`Matt 7:24–27`).
 
-To use the Biblical Baseline is to perform a technical audit of your own life and your own town.
-1.  **Calibration**: Identifying the core physical requirements in the text (e.g., the requirement for honesty and hard work).
-2.  **Observation**: Measuring how far your current community (church, family, or shop) has drifted from that Baseline.
-3.  **Detection of Decay**: Identifying where the neighborhood has been hollowed out by debt or extracted by globalist monopolies.
-4.  **Correction**: Taking the physical steps required to re-align with the rules that actually work.
+## 2. Neither Smashed nor Frozen
 
-## Case Study: The Law of the Harvest
+Keeping the Biblical Baseline live avoids two opposite failures:
 
-In the record of human history, the "Law of the Harvest" (Galatians 6:7) is a primary materialist fact:
--   **The Rule**: "Be not deceived; God is not mocked: for whatsoever a man soweth, that shall he also reap."
--   **The Forensic Reality**: This is not a "Judgment"—it is a **Mechanical Fact**. If you sow nothing (empty talk, debt, globalist credit), you will reap decay. If you sow real labor (maintenance, neighborhood coordination), you will reap survival.
--   **The Baseline**: ANY system that attempts to bypass this harvest—through high interest rates, speculation, or hollowing out the town—is in a state of terminal drift from the Baseline. The eventual collapse is not a "Miracle"; it is the mechanical result of the work.
+- **Secular Nihilism:** Smashing the gauge and pretending modern dignity and rights grew out of thin air—the severed branch Paul warns in **Romans 11:17–18** (Vol II Ch. 14).
+- **Institutional Freeze:** Locking the gauge inside a closed elite monopoly so ordinary laborers cannot check leaders against the text—the abuse broken by [[kjv-precapitalist-artifact|public-domain Scripture]] and verified Hebrew/Greek morphology across our [[SC-01|Scripture Workbench]].
 
-## The Absolute Standard
-
-The Biblical Baseline is the final judge of our actions. It identifies that truth must be re-discovered in every generation to clear out the "dirt" of the globalist world. To align with the Baseline is to ensure that your house is built on the **Rock**, capable of surviving the storms of history.
+Every generation checks its work directly against the baseline, repairing drift cleanly before load exposes the lie.
 
 ---
 
 ### Related Content
-
-#### Core Foundations
-- [[the_materialist_axiom]] — The ground of the rules.
-- [[the_atheist_axiom_and_the_machine]] — The requirement for the real.
-
-#### Essays & Historical Context
-- [[the_bible_as_sediment]] — The nature of the record.
-- [[well_water_principle]] — Maintaining the Baseline today.
-
-#### Scriptural Anchors
-- [[the_hardness_of_heart]] — Refusing the physical truth.
-
+- [[AX-09|Christian Substrate Thesis]]
+- [[AX-01|Materialist Christianity Definition]]
+- [[AX-07|Continuity as Truth]]
+- [[SC-01|Genesis 1:1–2:3 — Environmental Standardization]]
+- [[SC-07|Matthew 5–7 — House Built on Rock]]
+- [[kjv-precapitalist-artifact|The KJV as a Pre-Capitalist Artifact]]
+- [[the-bible-as-sediment|The Bible as Sediment]]

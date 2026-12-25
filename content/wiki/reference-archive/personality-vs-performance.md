@@ -1,26 +1,27 @@
 ---
-title: "Personality vs Performance"
+title: "Character Under Load vs. Curated Performance"
 category: "reference-archive"
-summary: "Your material value is defined by your technical performance within the community structure, not by the curated personality you present to the market."
-target_node: "SC-09"
+summary: "Anchored to Volume II Chapter 7, character is the kinetic residue of real behavior under load—never the polished post-hoc press release composed by an insecure narrator."
+target_node: "AX-22"
 ---
 
-> **Canonical Reference:** Cross-linked with [[SC-09]].
+> **Canonical Reference:** Cross-linked with [[AX-22|The Fractal Theory of Self]] and [[AX-23|The Coin-Flip Model of Human Labor]].
 
-# Personality vs Performance
+# Character Under Load vs. Curated Performance
 
-Your material value is defined by your technical performance within the community structure, not by the curated personality you present to the market.
+Consumer culture trains workers to curate a polished "personal brand"—smooth smiles, rehearsed talking points, and clean bios edited after the fact. Under *Volume II*, Chapter 7 §7.1, that polished image is the work of the **post-hoc narrator**, the same voice that blames a slipping table-saw fence two seconds after sloppy hand pressure ruined the cut.
 
-## The Technical Reality: How it Works
-In a 15-man fabrication shop, "Being a Good Person" is defined as **Performing Your Job Well**. If a worker has a "Great Personality" but can't weld a straight line, they are a defect in the system. The market wants you to focus on your "Personal Brand" (Personality) because it's easier to manipulate and sell. 
+## What Actually Holds Weight
 
-Materialist Christianity identifies that the Kingdom requires **Functional Output** (Performance) because that's what keeps the community from starving. Personality is a "Ghost-Layer" designed to obscure the reality of labor. We value the "Difficult" worker who keeps the machines running over the "Pleasant" worker who sabotages the group through incompetence.
+1. **Kinetic Residue Under Load:** Real character shows up when timber binds, deadlines crush in, or a neighbor calls at two in the morning. Nobody eats a mission statement; people rely on whether the joint holds when weight hits it.
+2. **Direct Shop Verification:** Across a fifteen-man breakroom ([[AX-15|The 15-Man Shop Breakroom Standard]]), curated charm wears off by Tuesday afternoon. Showing up on time, owning a bad weld openly, and carrying your end of the beam speak louder than any self-description.
+3. **Continuity Across Generations:** Real craft and faithful stewardship outlive applause and pass down durable tools to the next crew ([[structural_succession|Structural Succession]]).
 
-## Scriptural Grounding
-**Matthew 21:28-31** (The Parable of the Two Sons). One son had the "Personality" of obedience (he said yes) but didn't perform the task. The other had a "Difficult Personality" (he said no) but actually did the work. Christ identifies the second son—the one who **performed**—as the one who actually fulfilled the law.
+---
 
-## Related Content
-- [[moral_labor]] — The energy of the performance.
-- [[structural_succession]] — How skills are maintained.
-- [[the_commodity_form]] — Why personality is sold.
-
+### Related Entries
+- [[AX-22|The Fractal Theory of Self]] — Post-hoc narrator vs. kinetic residue.
+- [[AX-23|The Coin-Flip Model of Human Labor]] — Deliberate physical force in the active window.
+- [[moral_labor|Moral Labor]] — Energy invested in holding order upright.
+- [[structural_succession|Structural Succession]] — Passing load-bearing craft forward.
+- [[the_commodity_form|The Commodity Form]] — When appearance replaces substance.
