@@ -1,7 +1,7 @@
 ---
 title: "Acts 1:15-20: The Forensic Registry"
 category: "reference-archive"
-summary: "The earliest record of Materialist Christian Maintenance occurs in Acts 1, immediately following the departure of the Christ. The community is faced with a broken circuit: a mis..."
+summary: "Examines Acts 1 as an early record of institutional repair, showing how the first apostles replaced a broken office through shared witness and lot."
 target_node: "AX-03"
 ---
 

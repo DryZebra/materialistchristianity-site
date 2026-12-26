@@ -9,7 +9,7 @@ target_node: "AX-15"
 
 # Social Synchronization Engine: Human-Scale Accountability
 
-Under *Volume II*, Chapters 8 and 9 ([[AX-15|Proof = Our]]), truthful coordination depends on direct proximity to physical load. History and Scripture both show why working structures hold together when accountability stays at human scale—roughly twelve to fifteen people who know one another's hands, craft, and word directly.
+Across *Volume II*, Chapters 8 and 9—where [[AX-15|proof belongs to the working crew]]—truthful coordination depends on direct proximity to physical load. History and Scripture both show why working structures hold together when accountability stays at human scale—roughly twelve to fifteen people who know one another's hands, craft, and word directly.
 
 ## Documented Track Record in Scripture and American History
 

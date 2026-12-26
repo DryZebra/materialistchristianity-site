@@ -15,7 +15,7 @@ target_node: "AX-13"
 
 ## 1. From Living Sub-Object to Zombie Shell (Vol I, Ch. 6)
 
-Human communities survive through real relational **sub-objects** ([[AX-11|Triadic Ontology]])—unwritten neighborhood covenants, guild standards, parish mutual aid, and shared shop trust forged across generations of sacrifice. **Gmorknicity** names the mechanical hollowing-out of those structures when extractive forces keep the outward shell, logo, and vocabulary alive while draining the living labor and trust underneath.
+Human communities survive through real relational **sub-objects** mapped by [[AX-11|Triadic Ontology]]—unwritten neighborhood covenants, guild standards, parish mutual aid, and shared shop trust forged across generations of sacrifice. **Gmorknicity** names the mechanical hollowing-out of those structures when extractive forces keep the outward shell, logo, and vocabulary alive while draining the living labor and trust underneath.
 
 That capture moves through four observable stages:
 1. **Parasitic Attachment:** Extractors stop building new capacity and attach fee collectors, middlemen, and credential gates onto existing working infrastructure.

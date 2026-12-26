@@ -11,6 +11,7 @@ export default function HomePage() {
   const fullCount = ALL_NODES.filter((n) => n.status === "published").length;
   const apolCount = ALL_NODES.filter((n) => n.wing === "apologetics").length;
   const scriptCount = ALL_NODES.filter((n) => n.wing === "scripture").length;
+  const sourceCount = ALL_NODES.filter((n) => n.wing === "sources").length;
   const rdCount = ALL_NODES.filter((n) => n.wing === "redneck-dictatorship").length;
   const uniqueFrontRoutes = getAllFrontRouteSlugs();
 
@@ -182,6 +183,32 @@ export default function HomePage() {
             </p>
           </Link>
         </div>
+      </section>
+
+      {/* Sources & Justifications Wing */}
+      <section className="ref-subtle p-6 flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <div className="space-y-1.5 max-w-2xl">
+          <p className="text-xs font-mono uppercase tracking-wider" style={{ color: "var(--accent)" }}>
+            Show Your Work · Claims &amp; Primary-Source Justifications
+          </p>
+          <h2 className="text-lg font-bold">Sources &amp; Justifications</h2>
+          <p className="text-sm leading-relaxed" style={{ color: "var(--text-muted)" }}>
+            Live Hebrew/Greek morphology audits, KJV benchmark experiments, historical records, and
+            primary-source justifications behind the claims across Volumes I &amp; II ({sourceCount}{" "}
+            published entries and growing).
+          </p>
+        </div>
+        <Link
+          href="/sources/"
+          className="px-4 py-2 rounded-md border text-xs font-semibold shrink-0 hover:underline"
+          style={{
+            borderColor: "var(--border-hairline)",
+            backgroundColor: "var(--bg-surface)",
+            color: "var(--accent)",
+          }}
+        >
+          Inspect Sources →
+        </Link>
       </section>
 
       {/* Downstream Political Economy Wing */}

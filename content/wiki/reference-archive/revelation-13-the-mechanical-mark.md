@@ -12,7 +12,7 @@ last_audited: "2026-12-24"
 
 > **Revelation 13:16–17 (KJV):** "And he causeth all, both small and great, rich and poor, free and bond, to receive a mark in their right hand, or in their foreheads: And that no man might buy or sell, save he that had the mark, or the name of the beast, or the number of his name."
 
-John wrote Revelation from exile on Patmos to working congregations living inside the Roman Empire's commercial chokehold. The Greek word rendered *mark* is **χάραγμα (*charagma*)**—an imperial stamp, seal, or brand cut into metal or skin—and the text ties it straight to two concrete parts of a worker's life: the **right hand (*cheir*)**, which carries labor and craft, and the **forehead (*metōpon*)**, which carries open public allegiance.
+John wrote Revelation from exile on Patmos to working congregations living inside the Roman Empire's commercial chokehold. The Greek word rendered *mark* literally names an imperial stamp, seal, or brand cut into metal or skin—and the text ties it straight to two concrete parts of a worker's life: the **right hand**, which carries labor and craft, and the **forehead**, which carries open public allegiance.
 
 ## Buying and Selling Under Monopoly (`agorasai ē pōlēsai`)
 

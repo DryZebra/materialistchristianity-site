@@ -59,8 +59,10 @@ Serious secular historians and textual scholars advance three real observations:
 
 > **KJV (Exodus 5:7–8):** "Ye shall no more give the people straw to make brick, as heretofore: let them go and gather straw for themselves. And the tale of the bricks, which they did make heretofore, ye shall lay upon them..."
 
-- **Hebrew `זַרְעוֹ־בוֹ` (*zar'o-bo*, Gen 1:11):** Self-contained reproducible biological order—the exact antithesis of chaotic pagan magic.
-- **Hebrew `שָׁבַת` (*shabat*, Gen 2:2):** Institutionalized rest rhythm defending biological endurance before any labor union existed.
+| Hebrew Form | Transliteration | Anchor | Mechanical Meaning |
+| :--- | :--- | :--- | :--- |
+| `זַרְעוֹ־בוֹ` | *zar'o-bo* | `Gen 1:11` | Self-contained reproducible biological order—the exact antithesis of chaotic pagan magic. |
+| `שָׁבַת` | *shabat* | `Gen 2:2` | Institutionalized rest rhythm defending biological endurance before any labor union existed. |
 
 ---
 

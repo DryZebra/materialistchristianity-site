@@ -6,7 +6,7 @@ target_node: "AX-09"
 last_audited: "2026-12-24"
 ---
 
-> **Canonical Reference:** Cross-linked with [[AX-09|Christian Substrate Thesis]] and [[SC-01|Scripture Workbench]].
+> **Canonical Reference:** Cross-linked with [[SRC-01|Why KJV Only: Benchmark Engineering]], [[SRC-02|19 Controlled Hebrew & Greek Audits]], [[SRC-03|KJV vs. Modern Editions]], [[SRC-04|Honest Seams]], [[AX-09|Christian Substrate Thesis]], and [[SC-01|Scripture Workbench]].
 
 # The KJV as a Pre-Capitalist Artifact
 
@@ -29,7 +29,7 @@ Commercial publishers rely on recurring editions marketed around "readability," 
 
 - **Colossians 2:8 (*sylagōgōn*):** The KJV renders Paul's warning as *"spoil you"*—preserving the blunt physical picture of being looted or hauled off as plunder. Smoothed editions often swap in softer words like *"take captive"* or *"deceive."*
 - **Colossians 2:14 (*cheirographon tois dogmasin*):** The KJV's *"handwriting of ordinances"* preserves the literal Greek IOU—a hand-signed debt ledger nailed out of the way on the cross.
-- **Matthew 6:24 (*mamōnas*):** The KJV keeps **Mammon** named as a rival master ([[SC-08|Matthew 6:24]]), whereas casual paraphrases flatten it into generic "money."
+- **Matthew 6:24:** In [[SC-08|Christ's warning against serving two masters]], the KJV keeps **Mammon** named as a rival master, whereas casual paraphrases flatten it into generic "money."
 
 ## Why Working People Guarded Unredacted Scripture
 

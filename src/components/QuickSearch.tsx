@@ -57,6 +57,8 @@ function nodeHref(n: GraphNodeLite): string {
       return `/apologetics/${n.category}/${n.slug}/`;
     case "scripture":
       return `/scripture/${n.slug}/`;
+    case "sources":
+      return `/sources/${n.slug}/`;
     case "redneck-dictatorship":
       return `/redneck-dictatorship/${n.slug}/`;
     default:

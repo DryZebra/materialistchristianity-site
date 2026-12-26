@@ -1,7 +1,7 @@
 ---
 title: "Shared Rhythms: How We Move Together"
 category: "reference-archive"
-summary: "Shared Rhythms (technically called Liturgy) are the rules for how a large group of people moves together. They are the \"instructions\" for Neighborhood Coordination—providing the..."
+summary: "Examines historic Christian liturgy as shared calendar, song, and weekly gathering that keep scattered households synchronized across generations."
 target_node: "RD-02"
 ---
 

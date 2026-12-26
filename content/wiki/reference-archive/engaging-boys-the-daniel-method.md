@@ -1,7 +1,7 @@
 ---
 title: "Engaging Boys: The Daniel Method"
 category: "reference-archive"
-summary: "The Daniel Method is the technical program for training the next generation of the productive class. It is the pedagogical forensic of how to resist the Ghost-Food and the Ideal..."
+summary: "Draws from the book of Daniel to outline disciplined formation that trains young men in competence, restraint, and loyalty to neighbor under pressure."
 target_node: "RD-02"
 ---
 

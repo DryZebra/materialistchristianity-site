@@ -1,7 +1,7 @@
 ---
-title: "Neighborhood Trust: The Strength of the 'We"
+title: "Neighborhood Trust: The Strength of the 'We'"
 category: "reference-archive"
-summary: "Neighborhood Trust (technically called Sub-Object Resonance) is the strength created when people work together. It is the power generated when neighbors align their Real Labor a..."
+summary: "Describes neighborhood trust as the concrete strength generated when working people align honest daily labor around shared covenant standards."
 target_node: "AP-17"
 ---
 

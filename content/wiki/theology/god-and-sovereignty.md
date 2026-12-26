@@ -46,8 +46,10 @@ Scripture refuses to reduce knowing God to passing a quiz on metaphysical vocabu
 
 > **KJV (Isaiah 46:10):** "Declaring the end from the beginning, and from ancient times the things that are not yet done, saying, My counsel shall stand, and I will do all my pleasure:"
 
-- **Hebrew `עֲצָתִי` (*atzati*, Strong's H6098):** *"my counsel, fixed plan, settled blueprint."* Not a passing mood or arbitrary whim, but the load-bearing design that holds under historical pressure.
-- **Greek `πιστεύουσιν` (*pisteuousin*, James 2:19):** Mental assent shared even by demons when divorced from submission and obedience.
+| Original Form | Transliteration | Reference | Mechanical Meaning |
+| :--- | :--- | :--- | :--- |
+| `עֲצָתִי` | *atzati* | `H6098` (`Isa 46:10`) | *"My counsel, fixed plan, settled blueprint"*—not a passing mood or arbitrary whim, but the load-bearing design that holds under historical pressure. |
+| `πιστεύουσιν` | *pisteuousin* | `Jas 2:19` | Mental assent shared even by demons when divorced from submission and obedience. |
 
 ---
 

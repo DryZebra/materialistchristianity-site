@@ -1,7 +1,7 @@
 ---
 title: "Genesis 28 — 36: The Logic of Negotiation"
 category: "reference-archive"
-summary: "The Jacob Cycle documents the Optimization Phase of the Protocol. It is the survival manual for a node operating within hostile, extractive environments, demonstrating how to ac..."
+summary: "Follows Jacob across Genesis 28 through 36 as hard labor under Laban and wrestling at the Jabbok forge durable character under hostile pressure."
 target_node: "AX-09"
 ---
 

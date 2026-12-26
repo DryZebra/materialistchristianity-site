@@ -1,7 +1,7 @@
 ---
 title: "Reality As Consequence"
 category: "reference-archive"
-summary: "reality is not defined by \"ideas\" or claims, but by consequence. A rule, an idea, or a group is \"Real\" only to the extent that it produces a physical result in the world. Truth..."
+summary: "Establishes that rules, beliefs, and institutions prove their reality through the tangible outcomes they produce in human life."
 target_node: "AX-07"
 ---
 

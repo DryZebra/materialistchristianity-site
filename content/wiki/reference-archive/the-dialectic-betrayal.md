@@ -1,7 +1,7 @@
 ---
 title: "The Broken Contract"
 category: "reference-archive"
-summary: "The Broken Contract (technically called the Dialectic Betrayal) is the technical rule for the moment an organization stops helping its members. It is the real-world \"breaking of..."
+summary: "Defines institutional betrayal as the breaking point when an organization turns against the survival and dignity of the members who built it."
 target_node: "RD-02"
 ---
 

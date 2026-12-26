@@ -18,7 +18,7 @@ Christ never left His people with an invisible lecture club. He anchored His cov
 
 ## 1. Remembrance (`Anamnēsis`) Audited by Hunger (`1 Cor 11:20–26`)
 
-In `1 Cor 11:24–25`, Paul records Christ's command: *"this do in remembrance of me"* (**ἀνάμνησιν**, *anamnēsis*—active, embodied recall, not idle daydreaming). Look directly above those verses (`1 Cor 11:20–22`) to see how Paul tests whether the Corinthians actually keep the Lord's Supper: wealthy members were arriving early, gorging on their own food, and leaving working laborers hungry and humiliated at the back of the room. Paul cuts straight through the performance: if the poor go hungry at your communion table, *"this is not to eat the Lord's supper"* (`1 Cor 11:20`).
+In `1 Cor 11:24–25`, Paul records Christ's command: *"this do in remembrance of me"*—using the Greek word for active, embodied recall rather than idle daydreaming. Look directly above those verses (`1 Cor 11:20–22`) to see how Paul tests whether the Corinthians actually keep the Lord's Supper: wealthy members were arriving early, gorging on their own food, and leaving working laborers hungry and humiliated at the back of the room. Paul cuts straight through the performance: if the poor go hungry at your communion table, *"this is not to eat the Lord's supper"* (`1 Cor 11:20`).
 
 ## 2. Durable Ritual Containers (Volume I, Ch. 7)
 

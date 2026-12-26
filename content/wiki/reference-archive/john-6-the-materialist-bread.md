@@ -20,7 +20,7 @@ Roman governors knew how to quiet restless cities with grain doles (*panem et ci
 
 ## 2. Embodied Sustenance Shared Across Collapse (`John 6:51–58`)
 
-When Jesus identifies Himself as *"the living bread"* giving His actual flesh (*sarx*, matching [[SC-10|John 1:14]]) for the life of the world, half the casual crowd walks away (`John 6:66`). Real covenant solidarity demands skin in the game—breaking bread together across scarcity, forgiving betrayals, and refusing to turn hungry neighbors away. As *Materialist Christianity* Volume I Chapter 8 documents across poor Appalachian towns and frontier churches, wherever Christ's pattern stays alive, *"there is always bread"*—real loaves shared from real kitchens alongside the enduring covenant of the Lord's table (`1 Cor 11:23–26`).
+When Jesus identifies Himself as *"the living bread"* giving His actual flesh—matching [[SC-10|John 1:14's embodied Incarnation]]—for the life of the world, half the casual crowd walks away (`John 6:66`). Real covenant solidarity demands skin in the game—breaking bread together across scarcity, forgiving betrayals, and refusing to turn hungry neighbors away. As *Materialist Christianity* Volume I Chapter 8 documents across poor Appalachian towns and frontier churches, wherever Christ's pattern stays alive, *"there is always bread"*—real loaves shared from real kitchens alongside the enduring covenant of the Lord's table (`1 Cor 11:23–26`).
 
 ---
 

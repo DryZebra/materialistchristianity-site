@@ -1,7 +1,7 @@
 ---
 title: "Social Reinvestment Loop"
 category: "reference-archive"
-summary: "A Social Reinvestment Loop is the mechanical process by which a social structure reinvests its accumulated Moral Capital (trust, labor, memory) back into its own \"Soil\"—the subj..."
+summary: "Traces how healthy communities reinvest accumulated trust, skill, and shared memory back into the households and soil that sustain them."
 target_node: "AX-11"
 ---
 

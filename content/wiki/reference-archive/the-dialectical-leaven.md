@@ -17,7 +17,7 @@ In `Matthew 13:33`, Christ compares the Kingdom of Heaven to **leaven** hidden i
 
 1. **Action Before Banners:** Like the neighbor kneeling beside a storm-wrecked porch saying *"We'll rebuild this"* without quoting Scripture or Marx, or volunteers dragging an extension cord across the yard during an outage so an elderly neighbor's oxygen machine stays running, real solidarity proves itself in immediate physical relief.
 2. **Continuous Fermentation Through Crisis:** When an eastern North Carolina church reopens its basement kitchen for rice and beans, or Yanceyville veterans gather on Sundays to fix trucks together, quiet weekly repetition multiplies trust across the county until a hollowed system loses its monopoly on daily survival.
-3. **Sublation Without Erasure ([[AX-16]]):** Leaven does not throw away the flour—it enters ordinary working-class memory, faith, and craft and lifts the whole dough into load-bearing strength.
+3. **[[AX-16|Sublation Without Erasure]]:** Leaven does not throw away the flour—it enters ordinary working-class memory, faith, and craft and lifts the whole dough into load-bearing strength.
 
 ---
 

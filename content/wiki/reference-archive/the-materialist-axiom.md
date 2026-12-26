@@ -20,7 +20,7 @@ last_audited: "2026-12-24"
 
 From the opening sentence of [[SC-01|Genesis 1:1]], Scripture anchors moral order directly inside physical creation—day and night, land and watershed, seed reproducing after its kind, and honest human labor tending real ground. Under [[AX-01|the Single Referent Law]], biblical concrete speech and historical-materialist mechanics point to that exact same unbending world.
 
-Volume I Chapter 1 uses an everyday street example: a stop sign is only a sheet of stamped aluminum until drivers actually brake at the intersection. Its reality is measured in the shared motion and safety it enforces—what Volume I Chapter 3 names a **sub-object** ([[AX-11|Triadic Ontology]]): relational patterns with no single body of their own, yet carrying physical consequences no one can safely ignore.
+Volume I Chapter 1 uses an everyday street example: a stop sign is only a sheet of stamped aluminum until drivers actually brake at the intersection. Its reality is measured in the shared motion and safety it enforces—what Volume I Chapter 3 names a **sub-object** inside [[AX-11|Triadic Ontology]]: relational patterns with no single body of their own, yet carrying physical consequences no one can safely ignore.
 
 ## 2. Why Working People Trust This Baseline
 

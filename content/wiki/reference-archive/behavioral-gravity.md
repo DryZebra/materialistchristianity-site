@@ -1,7 +1,7 @@
 ---
 title: "The Weight of Habit"
 category: "reference-archive"
-summary: "In the real world, The Weight of Habit (sometimes called Behavioral Gravity) is the pull that an established way of living has on a person. It is the physical force that makes c..."
+summary: "Explains behavioral gravity as the steady pull of inherited habits, shared rhythms, and concrete routines that hold a working community on course."
 target_node: "AX-03"
 ---
 

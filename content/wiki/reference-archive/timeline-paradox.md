@@ -19,15 +19,15 @@ Human experience operates inside a permanent, non-negotiable asymmetry across [[
 
 1. **The Verifiable Past (Closed Ledger):** Looking backward through memory and material evidence, choices are bounded by truth and falsehood. Drop a heavy framing hammer off scaffolding and gravity leaves a measurable dent in the subfloor. Scars on your hands, debts on the ledger, and depleted topsoil stand as hard baseline mass that cannot be talked away.
 2. **The Unverified Future (Open Field of Calculation):** Looking forward, the future cannot be inspected or verified in advance. It exists strictly as expectation, calculation, and embodied preparation awaiting collision on the field.
-3. **Active Real-Time Verification:** Consciousness exists at the exact boundary where open possibility collapses irreversibly into unerasable fact ([[the_collapsing_timeline|The Collapsing Timeline]]). Verification always trails real action.
+3. **Active Real-Time Verification:** Consciousness exists at the exact boundary of [[the_collapsing_timeline|the collapsing timeline]], where open possibility collapses irreversibly into unerasable fact. Verification always trails real action.
 
 ---
 
 ## 2. Why Pre-Computed Simulation Fails Structurally
 
-A pre-computed simulation exists entirely inside pre-calculated coordinates: every state value is already settled on disk before the frame renders. Such a system contains zero genuine novelty because its "future" is structurally identical to a stored past waiting to be read sequentially.
+A pre-computed simulation exists entirely inside pre-determined coordinates: every outcome is already fixed before the sequence plays out. Such a system contains zero genuine novelty because its "future" is structurally identical to a finished recording waiting to be read line by line.
 
-Living human beings inhabit the unbalanced middle zone where steering decisions genuinely alter the physical state vector in real time—pulling the [[AX-03|4D Time Snake]] toward a locked target coordinate under [[AX-04|Reverse Destiny]].
+Living human beings inhabit the unbalanced middle zone where real decisions alter physical history as it unfolds—steering the [[AX-03|4D Time Snake]] toward a locked destination under [[AX-04|Reverse Destiny]].
 
 ---
 

@@ -9,7 +9,7 @@ target_node: "AX-22"
 
 # Embodied Self & Shared Habitat
 
-Nobody raises themselves in a vacuum or calibrates their own character locked alone in a closet. Across *Volume II*, Chapters 7 and 8 ([[AX-22|The Fractal Theory of Self]] and [[AX-15|Proof = Our]]), Scripture and lived craft agree: human personhood develops as living embodied continuity inside real communities—*"in him we live, and move, and have our being"* (`Acts 17:28`).
+Nobody raises themselves in a vacuum or calibrates their own character locked alone in a closet. Across *Volume II*, Chapters 7 and 8—unpacked in [[AX-22|the fractal theory of self]] and [[AX-15|the breakroom proof standard]]—Scripture and lived craft agree: human personhood develops as living embodied continuity inside real communities—*"in him we live, and move, and have our being"* (`Acts 17:28`).
 
 ## Two Contrasting Habitats
 

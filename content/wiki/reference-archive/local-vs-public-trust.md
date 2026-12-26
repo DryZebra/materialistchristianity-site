@@ -1,7 +1,7 @@
 ---
 title: "Neighborhood Trust vs. Official Trust"
 category: "reference-archive"
-summary: "trust is a real-world resource that we only have so much of. The main struggle in the modern world is that our Neighborhood Trust (the real strength we build with each other) is..."
+summary: "Contrasts face-to-face neighborhood trust forged through mutual reliability with brittle institutional trust managed by distant bureaucracies."
 target_node: "AX-09"
 ---
 

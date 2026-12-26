@@ -29,7 +29,7 @@ last_audited: "2026-12-23"
 
 ## 30-Second Recall (Direct Answer)
 
-Dropping Greek philosophical metaphysics never disposes of the Bible. Under [[AX-01|Materialist Christianity]], what is real is what holds under contradiction and moves flesh-and-blood history. Set metaphysics to zero as an engineering load test and Christianity still emerges straight out of concrete witness (`1Cor 15:6`), embodied labor ([[AX-02|matter precedes hierarchy]]), relational trust ([[AX-11|triadic ontology]]), repentance, and two-thousand-year durable communities anchored in [[AX-09|the Christian Substrate Thesis]]. **Feathers bolted to a jet engine are not what keep the plane aloft.**
+Dropping Greek philosophical metaphysics never disposes of the Bible. Under [[AX-01|Materialist Christianity]], what is real is what holds under contradiction and moves flesh-and-blood history. Set metaphysics to zero as an engineering load test and Christianity still emerges straight out of concrete witness (`1Cor 15:6`), embodied labor showing [[AX-02|matter precedes hierarchy]], relational trust operating through [[AX-11|triadic ontology]], repentance, and two-thousand-year durable communities anchored in [[AX-09|the Christian Substrate Thesis]]. **Feathers bolted to a jet engine are not what keep the plane aloft.**
 
 ---
 

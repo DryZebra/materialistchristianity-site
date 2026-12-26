@@ -47,8 +47,10 @@ Compare that against modern skepticism's caricature of God as a teenager opening
 
 > **KJV (Proverbs 25:2):** "It is the glory of God to conceal a thing: but the honour of kings is to search out a matter."
 
-- **Greek `σημεῖον` (*semeion*, Strong's G4592):** Sign, marker, confirming witness pointing straight to covenant restoration.
-- **Hebrew `זֶרַע` (*zera*, Gen 1:11):** Seed bearing reproducible order inside itself.
+| Original Form | Transliteration | Reference | Mechanical Meaning |
+| :--- | :--- | :--- | :--- |
+| `σημεῖον` | *semeion* | `G4592` | Sign, marker, confirming witness pointing straight to covenant restoration. |
+| `זֶרַע` | *zera* | `Gen 1:11` | Seed bearing reproducible order inside itself. |
 
 ---
 

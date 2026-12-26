@@ -1,7 +1,7 @@
 ---
 title: "What You Carry"
 category: "reference-archive"
-summary: "In a 15-man shop, everyone knows who's carrying the weight. If a truck needs to be loaded by 5 PM, and three guys are slacking, the other twelve feel the Pressure. This isn't ju..."
+summary: "Uses the everyday reality of a fifteen-man work crew to show how shared burden, accountability, and slack are felt immediately across a team."
 target_node: "AX-03"
 ---
 

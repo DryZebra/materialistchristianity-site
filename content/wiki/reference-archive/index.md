@@ -33,7 +33,6 @@ Anchored in [[the-biblical-baseline|the Biblical Baseline]] and [[AX-01|the Sing
 
 | Passage | Archive Study | Focus |
 |---|---|---|
-| Genesis 1:1–2:3 | [[gen-1-rhythm|The Seventh Day Protocol]] | Creation rhythm and Sabbath safeguard |
 | Genesis 2:4–3:24 | [[gen-2-3-rupture|The Rupture of the Substrate]] | First fracture and [[gmorknicity|hollowing decay]] |
 | Genesis 4–11 | [[gen-4-11-reset|The Accumulation of Noise and the Reset]] | Collapse under unchecked violence and reset |
 | Genesis 12–25 | [[gen-12-25-property|The Covenant as Property]] | Covenant stewardship across migration |

@@ -1,7 +1,7 @@
 ---
 title: "Rupture Re-entry"
 category: "reference-archive"
-summary: "Rupture Re-entry is the mechanical process of re-establishing a stable, moral trajectory after the shattering of an old structure (Rupture). It is the act of re-connecting indiv..."
+summary: "Maps the disciplined rebuilding process by which a community re-establishes moral coherence and shared labor after institutional collapse."
 target_node: "SC-02"
 ---
 

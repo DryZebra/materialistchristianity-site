@@ -9,6 +9,7 @@ export type WingId =
   | "encyclopedia"
   | "apologetics"
   | "scripture"
+  | "sources"
   | "redneck-dictatorship";
 
 export interface GraphNode {
@@ -99,6 +100,8 @@ export function getNodeUrl(node: GraphNode): string {
       return `/apologetics/${node.category}/${node.slug}/`;
     case "scripture":
       return `/scripture/${node.slug}/`;
+    case "sources":
+      return `/sources/${node.slug}/`;
     case "redneck-dictatorship":
       return `/redneck-dictatorship/${node.slug}/`;
   }

@@ -108,7 +108,7 @@ When someone steps off a cliff, for the first 15 seconds they really are flying.
 
 > **KJV (Romans 11:17–18):** "And if some of the branches be broken off, and thou, being a wild olive tree, wert graffed in among them, and with them partakest of the root and fatness of the olive tree; Boast not against the branches. But if thou boast, thou bearest not the root, but the root thee."
 
-Paul states the structural order plainly: branches (*κλάδος*) do not sustain or own the root (*ῥίζα*); the root sustains the branches. No single branch can claim to be the exclusive original sapling once the tree has grown.
+Paul states the structural order plainly: branches do not sustain or own the root; the root sustains the branches. No single branch can claim to be the exclusive original sapling once the tree has grown.
 
 ### Romans 11:18 — Greek (SBLGNT / MorphGNT)
 
@@ -152,7 +152,7 @@ See also **Acts 17:11** (testing every teaching daily against the written Script
 
 > **KJV (Matthew 16:23):** "But he turned, and said unto Peter, Get thee behind me, Satan: thou art an offence unto me: for thou savourest not the things that be of God, but those that be of men."
 
-The exact word *skandalon* (stumbling-block / trap-stick) shows how human institutional concern (`τὰ τῶν ἀνθρώπων`) collides straight into God's purpose (`τὰ τοῦ θεοῦ`) inside the same Apostle—without revoking his fellowship.
+The word rendered *"offence"*—literally a stumbling-block or trap-stick—shows how human institutional concern collides straight into God's purpose inside the same Apostle, without revoking his fellowship.
 
 > ὁ δὲ στραφεὶς εἶπεν τῷ Πέτρῳ· Ὕπαγε ὀπίσω μου, Σατανᾶ· σκάνδαλον εἶ ἐμοῦ, ὅτι οὐ φρονεῖς τὰ τοῦ θεοῦ ἀλλὰ τὰ τῶν ἀνθρώπων.
 

@@ -50,7 +50,7 @@ Labor—not armchair debate—breaks unexamined animism. When hands meet timber,
 
 Modern skepticism stops halfway across the bridge. Seeing mechanical pistons beneath ancient customs, cynics smash the boiler gauge and try to operate a high-voltage shop floor **without a grounding grid**. Ungrounded resentment, unconfessed harm, and compounding debt build invisible voltage until a single crisis discharges and shatters the community.
 
-Volume II Chapter 6 names that stranded wasteland the **mechanical desert**. A steam fitter running a live boiler cannot compute thermodynamic differential equations mid-shift; he relies on the pressure gauge as a **compression layer** built to match human limits. Stripping away the living narrative interface leaves ordinary households defenseless against chaos and exploitation.
+Volume II Chapter 6 names that stranded wasteland the **mechanical desert**. A steam fitter running a live boiler cannot compute thermodynamic differential equations mid-shift; he relies on the pressure gauge as a **practical dial** built to match human limits. Stripping away the living narrative interface leaves ordinary households defenseless against chaos and exploitation.
 
 ---
 

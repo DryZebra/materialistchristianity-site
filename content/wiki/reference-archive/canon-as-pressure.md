@@ -1,7 +1,7 @@
 ---
 title: "The Weight of the Book"
 category: "reference-archive"
-summary: "the Bible (The Canon) is not viewed simply as a set of spiritual opinions; it is the mechanical application of Pressure to human behavior. It is the compiled record of 2000 year..."
+summary: "Examines how the sixty-six books of Scripture apply steady historical pressure on human conduct, preserving hard-won survival memory across generations."
 target_node: "RD-02"
 ---
 

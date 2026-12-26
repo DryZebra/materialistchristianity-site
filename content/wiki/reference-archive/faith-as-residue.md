@@ -18,7 +18,7 @@ As *Materialist Christianity* Volume I Chapter 8 (*Christianity as the Dominant 
 
 ## 1. Substance (`Hypostasis`) Tested by Load (`Heb 11:1`, `Jas 2:17–19`)
 
-Notice the Greek noun translated *substance* in Hebrews 11:1: **ὑπόστασις (*hypostasis*)**—literally a load-bearing substructure standing underneath a heavy frame. James pairs that directly with an engineering check (`Jas 2:17–19`): passing a verbal exam about theology proves nothing if your hands refuse to feed a hungry neighbor or hold a promise when money tightens. Even demons pass the verbal quiz and tremble. Living faith carries physical weight through history.
+Notice what the Greek noun translated *substance* in Hebrews 11:1 actually names: literally a load-bearing substructure standing underneath a heavy frame. James pairs that directly with an engineering check (`Jas 2:17–19`): passing a verbal exam about theology proves nothing if your hands refuse to feed a hungry neighbor or hold a promise when money tightens. Even demons pass the verbal quiz and tremble. Living faith carries physical weight through history.
 
 ## 2. The Habits That Outlast Collapse (Volume I, Ch. 7)
 

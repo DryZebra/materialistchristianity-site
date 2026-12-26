@@ -14,8 +14,8 @@ Consumer culture trains workers to curate a polished "personal brand"—smooth s
 ## What Actually Holds Weight
 
 1. **Kinetic Residue Under Load:** Real character shows up when timber binds, deadlines crush in, or a neighbor calls at two in the morning. Nobody eats a mission statement; people rely on whether the joint holds when weight hits it.
-2. **Direct Shop Verification:** Across a fifteen-man breakroom ([[AX-15|The 15-Man Shop Breakroom Standard]]), curated charm wears off by Tuesday afternoon. Showing up on time, owning a bad weld openly, and carrying your end of the beam speak louder than any self-description.
-3. **Continuity Across Generations:** Real craft and faithful stewardship outlive applause and pass down durable tools to the next crew ([[structural_succession|Structural Succession]]).
+2. **Direct Shop Verification:** Across [[AX-15|the fifteen-man shop breakroom]], curated charm wears off by Tuesday afternoon. Showing up on time, owning a bad weld openly, and carrying your end of the beam speak louder than any self-description.
+3. **Continuity Across Generations:** Real craft and faithful stewardship outlive applause and pass down durable tools to the next crew through [[structural_succession|structural succession]].
 
 ---
 

@@ -14,7 +14,7 @@ last_audited: "2026-12-24"
 >
 > **Ephesians 4:16 (KJV):** "From whom the whole body fitly joined together and compacted by that which every joint supplieth, according to the effectual working in the measure of every part."
 
-Modern flat materialism and hyper-individualist liberalism share the exact same blind spot: they recognize only **Objects** (bricks, steel, cash) and solitary **Subjects** (atomized private consumers). Between those two sits the third category that actually builds or ruins civilizations—what *Materialist Christianity* Volume I Chapters 1 and 3 name the **Sub-Object** ([[AX-11|Triadic Ontology]]).
+Modern flat materialism and hyper-individualist liberalism share the exact same blind spot: they recognize only **Objects** (bricks, steel, cash) and solitary **Subjects** (atomized private consumers). Between those two sits the third category that actually builds or ruins civilizations—what *Materialist Christianity* Volume I Chapters 1 and 3 name the **Sub-Object** inside [[AX-11|Triadic Ontology]].
 
 ## 1. Real Without Having a Single Body (`Vol I Ch. 1 & 3`)
 

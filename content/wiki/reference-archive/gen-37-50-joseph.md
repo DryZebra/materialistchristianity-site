@@ -1,7 +1,7 @@
 ---
 title: "Genesis 37 — 50: The Joseph Protocol"
 category: "reference-archive"
-summary: "The Joseph Cycle documents the Global Administrative Phase of the Protocol. It is the manual for a node operating at the highest tier of a foreign empire, demonstrating how to u..."
+summary: "Reads Genesis 37 through 50 as famine logistics and covenant fidelity, tracing how Joseph turns betrayal into grain storage that saves whole households."
 target_node: "TH-01"
 ---
 

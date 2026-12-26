@@ -1,5 +1,12 @@
 # Changelog
 
+## [2026-12-25] - `/sources/` Forensic Wing, `/wiki/foundations/`, Expanded Apologetics & Site-Wide Quality Cutoff
+### Added & Published (Published Graph Nodes: 58 → 84 / 115 | 100% Site-Wide Audit Pass)
+- **Primary-Source Dissection Wing (`/sources/`)**: Built the 6th top-level wing with 15 verified primary-source dissections (`SRC-01..09`, `SRC-19..24`) covering KJV benchmark engineering & OSHB/SBLGNT methodology, Russian Orthodox Church / Soviet history / Stalin's 1931 & 1938 texts, American Founding documents, Lincoln & Douglass, Christian Abolition vs. Enlightenment rationalism, Tocqueville & Baldwin, American producer infrastructure (Farmers' Alliance, 1936 REA, Montgomery & Citizenship Schools), and Marx's *New-York Daily Tribune* dispatches. Queued `SRC-13..17` cleanly as Reference Dossiers pending primary-text rebuilds.
+- **Foundational Position Essays (`/wiki/foundations/`)**: Published `FND-01` (*Why Materialism?*), `FND-02` (*Why Atheism?*), `FND-03` (*Why Communism?*), and `FND-04` (*Why Americanism?*).
+- **Steelman Apologetics Expansion**: Added 7 new full entries (`AP-10` Orthodox Councils & Empire, `AP-13` Secular Textual Criticism & Canon, `AP-17` Liberal Individualism vs. Sub-Object, `AP-18` Desk Rights vs. Producer Duty, `AP-19` Orthodox Marxist Opium vs. Substrate, `AP-20` Vanguard vs. Common Sense, `AP-21` Christian Nationalism & Two Flags vs. Empire).
+- **Full-Site Quality Remediation & Permanent Gate A Lock**: Cleared all 53 findings from the 226-article site-wide audit—scrubbing 7 core-wing slips (`SRC-01`, `SRC-05`, `SRC-22`, `SRC-23`, `AP-23`, `AX-13`, `AX-14`), archiving 5 obsolete pre-incarnation AI drafts with clean `WIKI_ALIAS_MAP` redirects (`AX-01`, `SC-01`, `AX-07`, `TH-08`, `/start-here/`), repairing 7 reference-archive keepers (including two corrupted KJV quotations), completing all 29 truncated YAML summaries, and widening `scripts/cathedral_audit.py` Gate A across every non-book wing.
+
 ## [2026-12-24] - Waves A1–A6 Book-Anchored Alignment, Scripture 12/12 & Historical Grounding
 ### Added & Completed (Published Graph Nodes: 55 → 58 / 91 | Core Axioms 23/23 | Theology 15/15 | Scripture 12/12)
 - **Scripture Workbench 12/12 Complete (`SC-01`–`SC-12`)**: Upgraded `SC-03` (`Exodus 5`) to full 4-Wall OSHB/SBLGNT format and published `SC-10` (`John 1:1–14 — Logos Became Flesh`), `SC-11` (`Romans 6–8 — Slavery, Law & Creation Groaning`), and `SC-12` (`Philippians 3:13–14 — Pressing Toward the Skopos`).

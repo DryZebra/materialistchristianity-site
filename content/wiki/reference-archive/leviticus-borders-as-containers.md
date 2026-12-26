@@ -23,8 +23,8 @@ Every tradesman knows a vessel without walls holds nothing. In the Mosaic covena
 As *Materialist Christianity* Volume II Chapter 14 (§14.1) documents, Israel's covenant wrote material limits on extraction directly into law:
 
 - **Gleaning Borders (`Lev 19:9–10`):** Field edges were legally cordoned off from maximum-yield harvesting so widows, landless laborers, and strangers could gather real grain with their own hands instead of begging at a rich man's gate.
-- **The Jubilee Reset (`Lev 25:10`):** The Hebrew word for liberty here is **דְּרוֹר (*deror*, H1865)**—free flowing release. Every fifty years, debts canceled, indentured workers walked free, and enclosed family plots returned to their households (*achuzzah*, H272) so no banking house could accumulate permanent monopoly over the soil.
-- **Unmovable Landmarks (`Deut 19:14`):** Shifting a neighbor's boundary stone in the dark was theft of his family's subsistence—cursed publicly in `Deut 27:17` and indicted by the prophets (`Isa 5:8`, [[SC-04|Amos 5]]).
+- **The Jubilee Reset (`Lev 25:10`):** The Hebrew word for liberty here names a free-flowing release. Every fifty years, debts canceled, indentured workers walked free, and enclosed family plots returned to their ancestral households so no banking house could accumulate permanent monopoly over the soil.
+- **Unmovable Landmarks (`Deut 19:14`):** Shifting a neighbor's boundary stone in the dark was theft of his family's subsistence—cursed publicly in Deuteronomy 27:17 and indicted by Isaiah 5:8 alongside [[SC-04|Amos 5's judgment on rigged weights]].
 
 ## 2. American Working-Class Parallels
 

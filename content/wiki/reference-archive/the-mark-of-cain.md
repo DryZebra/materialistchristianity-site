@@ -1,7 +1,7 @@
 ---
 title: "The Mark of Cain: The Rule of Protection"
 category: "reference-archive"
-summary: "The Mark of Cain is not a supernatural curse or a moral judgment; it is a straightforward rule. It is the first recorded instance of a community recognizing that unchecked reven..."
+summary: "Reads the mark of Cain in Genesis 4 as an early covenant boundary restraining endless blood-feud vengeance so human settlement can endure."
 target_node: "TH-04"
 ---
 

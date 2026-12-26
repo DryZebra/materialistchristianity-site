@@ -7,7 +7,7 @@ import { SITE_CONFIG } from "@/lib/siteConfig";
 export interface DeskNode {
   id: string;
   title: string;
-  wing: "encyclopedia" | "apologetics" | "scripture" | "redneck-dictatorship";
+  wing: "encyclopedia" | "apologetics" | "scripture" | "sources" | "redneck-dictatorship";
   category: string;
   status: "stub" | "draft" | "audited" | "published";
   summary: string;
@@ -39,6 +39,7 @@ type WingFilter =
   | "theology"
   | "apologetics"
   | "scripture"
+  | "sources"
   | "redneck-dictatorship"
   | "books";
 
@@ -86,7 +87,10 @@ export default function DeskWorkbench({
         return false;
       }
       if (
-        (wing === "apologetics" || wing === "scripture" || wing === "redneck-dictatorship") &&
+        (wing === "apologetics" ||
+          wing === "scripture" ||
+          wing === "sources" ||
+          wing === "redneck-dictatorship") &&
         n.wing !== wing
       ) {
         return false;
@@ -129,6 +133,7 @@ export default function DeskWorkbench({
     { id: "theology", label: "Theology" },
     { id: "apologetics", label: "Apologetics" },
     { id: "scripture", label: "Scripture" },
+    { id: "sources", label: "Sources" },
     { id: "redneck-dictatorship", label: "Redneck Dictatorship" },
     { id: "books", label: "Book Chapters" },
   ];

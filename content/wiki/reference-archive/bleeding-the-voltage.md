@@ -1,7 +1,7 @@
 ---
 title: "Bleeding the Voltage: Handling the Hostile Neighbor"
 category: "reference-archive"
-summary: "Proverbs 15:1, Romans 12:18, and RD-07 framed through electrical trade safety: just as an electrician bleeds trapped capacitive charge safely to ground before touching copper, disciplined peacemaking discharges partisan rage so working neighbors can actually talk."
+summary: "Proverbs 15:1, Romans 12:18, and RD-07 explained through shop-floor electrical safety: bleeding off partisan anger calmly before trying to reason with a tense working neighbor."
 target_node: "RD-07"
 last_audited: "2026-12-24"
 ---
@@ -22,7 +22,7 @@ Cable-news broadcasters and social-media algorithms spend every hour pumping sta
 
 ## 2. Practical Peacemaking on the Shop Floor (`RD-07`, `Vol II Ch. 19`)
 
-Scripture gives the exact resistor bank in **Proverbs 15:1** and **Romans 12:18**: stay calm, refuse smug condescension, speak plain concrete reality about wages, bills, family, and honest work, and bleed the partisan charge down to zero before opening a hard conversation. As [[RD-07|From Patriot to Producer]] and *Materialist Christianity* Volume II Chapter 19 (*One Glad Morning*) demonstrate, once the cable-news noise drops away, ordinary working Americans discover they share the exact same ditch, the same storms, and the same hunger for unrigged scales.
+Scripture gives the exact grounding path in **Proverbs 15:1** and **Romans 12:18**: stay calm, refuse smug condescension, speak plain concrete reality about wages, bills, family, and honest work, and bleed the partisan charge down to zero before opening a hard conversation. As [[RD-07|From Patriot to Producer]] and *Materialist Christianity* Volume II Chapter 19 (*One Glad Morning*) demonstrate, once the cable-news noise drops away, ordinary working Americans discover they share the exact same ditch, the same storms, and the same hunger for unrigged scales.
 
 ---
 

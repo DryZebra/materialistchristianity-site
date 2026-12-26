@@ -49,14 +49,14 @@ A machine shop changes tool setups, cutting speeds, and coolant when switching f
 - Entropic and drifting inside zero-pressure solitude;
 - Armor-plated during public argument.
 
-This is not simple cartoon "hypocrisy" inside a unified statue—it is a **fractal structure** of self-similar slices iterated from early primary relational rules. If the **base triangle** (fear, compliance, evasion) is cut out of square, every larger iteration reproduces the warp. Trying to polish one slice on Sunday while leaving the underlying setup crooked fails every time. Aligning the whole **Master Pie** requires clamping a **dial indicator** to the spindle and truing the vise straight against an external reference ([[AX-12|Re-Uptake Calibration]]).
+This is not simple cartoon "hypocrisy" inside a unified statue—it is a **fractal structure** of self-similar slices iterated from early primary relational rules. If the **base triangle** (fear, compliance, evasion) is cut out of square, every larger iteration reproduces the warp. Trying to polish one slice on Sunday while leaving the underlying setup crooked fails every time. Aligning the whole **Master Pie** requires clamping a **dial indicator** to the spindle and truing the vise straight against an external reference through [[AX-12|re-uptake calibration]].
 
 ### 3. Non-Fitting Social Mirrors, Checked Oak Timbers & Sympathetic Resonance (Vol II, §7.3)
 Because identity is distributed, a mind left in isolation loses sharp edges and dissolves into drift. Yet ordinary social mirrors give distorted puzzle pieces: Friend 1, Friend 2, and Best Friend 3 each reflect only a shaded, cross-hatched slice filtered through their own scars and expectations—pieces that never lay flat together. Meanwhile a bathroom glass mirror shows only a two-dimensional skin container, hiding momentum, yield strength, and unpaid debt.
 
 Historic Scripture bypasses the post-hoc narrator's armor because it reads like a yard stacked with **seasoned, checked oak timbers** rather than airbrushed plastic statues. Its raw record of human betrayal, cowardice, repentance, and endurance vibrates at the exact natural frequency of real human failure. Under the acoustic law of **sympathetic resonance**—like a struck guitar string moving a tuned string across the room—*before a voice can guide you, it must first sound like you*.
 
-Bringing fractured slices into [[AX-07|one N=1 timeline]] happens through honest fellowship ([[AX-15|Proof = Our]]), [[AX-06|external calibration]], and [[AX-19|baptismal rupture (`Rom 6:4`)]]—putting divided loyalties to death while keeping real hands and debts anchored in honest restitution ([[TH-05|Forgiveness & Real Debt Reset]]).
+Bringing fractured slices into [[AX-07|one N=1 timeline]] happens through honest fellowship where [[AX-15|proof belongs to the working crew]], [[AX-06|external calibration]], and [[AX-19|baptismal rupture]] under Romans 6:4—putting divided loyalties to death while keeping real hands and debts anchored in honest restitution and [[TH-05|real debt reset]].
 
 ---
 

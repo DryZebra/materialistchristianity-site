@@ -14,7 +14,7 @@ Modern therapeutic chatter treats the self like a soft daydream you can edit ove
 ## Three Pillars of Embodied Identity
 
 1. **Forged Through Repeated Work (`Vol II, §7.1–§7.2`):** Habits, scars, neural grooves, and skilled hands accumulate from daily choices. Polishing one public slice while ignoring crooked habits underneath leaves the whole truss twisted until external truing brings the **Master Pie** back into square.
-2. **Verified in Shared Resistance (`Vol II, Ch. 8`):** You learn the true measure of your own frame by carrying load beside neighbors whose feedback cannot be bought off ([[AX-15|Proof = Our]]).
+2. **Verified in Shared Resistance (`Vol II, Ch. 8`):** You learn the true measure of your own frame by carrying load beside neighbors whose feedback cannot be bought off, where [[AX-15|proof belongs to the working crew]].
 3. **One Unbroken Worldline (`Rom 6:4`):** Covenant renewal and baptismal rupture put divided loyalties to death without ever erasing physical restitution—anchoring the whole life onto [[AX-07|Continuity as Truth (N=1)]].
 
 ---

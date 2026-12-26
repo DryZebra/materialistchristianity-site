@@ -22,6 +22,7 @@ function pyramidLayerLabel(node: GraphNode): string {
     return "Bedrock Foundation";
   }
   if (node.wing === "scripture") return "Scripture Root";
+  if (node.wing === "sources") return "Sources & Justifications";
   if (node.wing === "encyclopedia") return "Doctrine & Mechanics";
   if (node.wing === "redneck-dictatorship") return "Applied Economy";
   return "Apologetics Surface";

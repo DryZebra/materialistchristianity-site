@@ -1,7 +1,7 @@
 ---
 title: "The Reality of Work: Life as Motion"
 category: "reference-archive"
-summary: "the real world is defined not by \"ideas,\" but by Motion. A neighborhood or a family only exists to the extent that it acts to produce a result. This is the simple truth: Reality..."
+summary: "Explains why households and neighborhoods endure only through continuous, active work that reproduces life from one season to the next."
 target_node: "AX-07"
 ---
 

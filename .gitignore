@@ -8,6 +8,8 @@ node_modules/
 out/
 .vercel/
 .DS_Store
+source_dissection_waveform.json
+reference_expansion_waveform.json
 
 # Forensic Artifacts & Clutter
 *.docx

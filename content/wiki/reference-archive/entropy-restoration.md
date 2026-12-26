@@ -9,7 +9,7 @@ target_node: "TH-09"
 
 # Fixing the Broken Thing: Entropy and Restoration
 
-Entropy is the plain physical fact that anything left unattended rusts, loosens, and falls apart. Under *Volume II*, Chapter 11 ([[AX-05|The Entropic Dance]]), light is active energy poured into a room (`1 John 1:5–7`); darkness needs zero effort beyond walking away.
+Entropy is the plain physical fact that anything left unattended rusts, loosens, and falls apart. Under *Volume II*, Chapter 11 on [[AX-05|The Entropic Dance]], light is active energy poured into a room (`1 John 1:5–7`); darkness needs zero effort beyond walking away.
 
 ## Scriptural Law and Documented Working Practice
 

@@ -9,7 +9,7 @@ target_node: "TH-04"
 
 # Capitalism, Extraction, and Sin (*Hamartia*)
 
-Under the **Single Referent Law** ([[AX-01|Materialist Christianity]]), biblical confession of sin (*hamartia*—missing the plumb mark and breaking covenant faithfulness) and structural diagnosis of capitalist extraction point to the exact same unbending reality. Sin is never a private courtroom technicality divorced from real kitchens, paychecks, and soil.
+Under the **Single Referent Law** of [[AX-01|Materialist Christianity]], biblical confession of sin—missing the plumb mark and breaking covenant faithfulness—and structural diagnosis of capitalist extraction point to the exact same unbending reality. Sin is never a private courtroom technicality divorced from real kitchens, paychecks, and soil.
 
 ## Where Personal Defection Meets Systemic Extraction
 

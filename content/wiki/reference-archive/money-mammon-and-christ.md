@@ -14,7 +14,7 @@ last_audited: "2026-12-24"
 >
 > **1 Timothy 6:10 (KJV):** "For the love of money is the root of all evil: which while some coveted after, they have erred from the faith, and pierced themselves through with many sorrows."
 
-Scripture never condemns honest wages (`Luke 10:7`, `1 Tim 5:18`) or fair market scales (`Prov 11:1`, [[SC-04|Amos 5]]). Currency used as a transparent measuring tape serves real trade between working hands. What Christ indicts head-on in [[SC-08|Matthew 6:24]] is **Mammon** (*mamōnas*, G3126)—accumulated wealth promoted into an autonomous master demanding human obedience.
+Scripture never condemns honest wages (`Luke 10:7`, `1 Tim 5:18`) or the fair market scales demanded by Proverbs 11:1 and [[SC-04|Amos 5]]. Currency used as a transparent measuring tape serves real trade between working hands. What Christ indicts head-on in [[SC-08|Matthew 6:24]] is **Mammon**—accumulated wealth promoted into an autonomous master demanding human obedience.
 
 ## Parallel Histories of Capital and Trust (Volume I, Ch. 9)
 

@@ -10,6 +10,7 @@ const NAV_ITEMS = [
   { href: "/wiki/", label: "Encyclopedia" },
   { href: "/apologetics/", label: "Apologetics" },
   { href: "/scripture/", label: "Scripture" },
+  { href: "/sources/", label: "Sources" },
   { href: "/desk/", label: "Study Desk" },
   { href: "/search/", label: "Search" },
 ];

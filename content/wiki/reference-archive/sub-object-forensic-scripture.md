@@ -1,7 +1,7 @@
 ---
 title: "The Mechanics of the Sub-Object and Forensic Scripture"
 category: "reference-archive"
-summary: "The foundational axiom of Materialist Christianity asserts that matter precedes hierarchy. Within this rigidly materialist and historical paradigm, the primacy of material condi..."
+summary: "Comprehensive historical and scriptural study mapping how material conditions, living covenant traditions, and sub-objectual continuity hold human society together."
 target_node: "AX-11"
 ---
 
@@ -99,7 +99,7 @@ This algorithmic, computational process perfectly mirrors the historical dialect
 
 As the march of history progresses and the community grows, encounters new empires, and faces unknown crises, this particular survival protocol is relentlessly subjected to historical successive abstraction. The hyper-specific, localized historical details are gradually smoothed out by the grinding wheel of time. The core, underlying diagnostic of the behavior is abstracted and generalized to apply to vastly broader, universal contexts.
 
-Over centuries of historical witness, Israel and the early church learned to recognize the unbending covenantal reality that holds creation and moral consequence together—the living God who refuses bribery, exposes fraud, and sustains durable human life across collapse ([[SC-01|Genesis 1:1]], [[SC-06|Isaiah 46:10]]). In the forensic lens of [[AX-01|the Single Referent Law]], biblical speech and historical-materialist mechanics point to the exact same unyielding world: the covenant-keeping Lord whose laws govern human survival, justice, and dignity through history.
+Over centuries of historical witness, Israel and the early church learned to recognize the unbending covenantal reality that holds creation and moral consequence together—the living God of [[SC-01|Genesis 1:1]] and [[SC-06|Isaiah 46:10]] who refuses bribery, exposes fraud, and sustains durable human life across collapse. In the forensic lens of [[AX-01|the Single Referent Law]], biblical speech and historical-materialist mechanics point to the exact same unyielding world: the covenant-keeping Lord whose laws govern human survival, justice, and dignity through history.
 
 ## The Resolution of Contradiction and the Fractal Self
 
@@ -109,11 +109,11 @@ This continuous, grinding tension between the universal law and the localized re
 
 ## Christ's Proletarian Doctrine: The Hinge of Human Moral Development
 
-Having firmly established the material mechanics of the Sub-object, the forensic witness of Scripture, and the dialectical progression from particular suffering to durable moral architecture, this analysis positions the central historical figure of the faith. Within Materialist Christianity, Jesus of Nazareth stands at the concrete historical center of Scripture ([[SC-10|John 1:1–14]])—honoring the historic Christian witness without telling believers what their faith "really" means, while tracing how the Word entered flesh, carpentry, betrayal, crucifixion, and resurrection inside one real physical world.
+Having firmly established the material mechanics of the Sub-object, the forensic witness of Scripture, and the dialectical progression from particular suffering to durable moral architecture, this analysis positions the central historical figure of the faith. Within Materialist Christianity, Jesus of Nazareth stands at the concrete historical center of Scripture in [[SC-10|John 1:1–14]]—honoring the historic Christian witness without telling believers what their faith "really" means, while tracing how the Word entered flesh, carpentry, betrayal, crucifixion, and resurrection inside one real physical world.
 
 ### The Sermon on the Mount as Embodied Covenant Order
 
-Christ's teachings, most notably [[SC-07|the Sermon on the Mount]] (Matthew 5–7), carry the full load-bearing force of the covenant into working-class life under Roman occupation. Far from fragile polite advice, the Beatitudes and Christ's commands on honest speech, debt forgiveness, and refusing Mammon ([[SC-08|Matthew 6:24]]) arm ordinary laborers to maintain human dignity and mutual solidarity under extractive rule.
+Christ's teachings, most notably [[SC-07|the Sermon on the Mount]] (Matthew 5–7), carry the full load-bearing force of the covenant into working-class life under Roman occupation. Far from fragile polite advice, the Beatitudes and Christ's commands on honest speech, debt forgiveness, and [[SC-08|refusing Mammon in Matthew 6:24]] arm ordinary laborers to maintain human dignity and mutual solidarity under extractive rule.
 
 The Beatitudes must be stripped of their stained-glass aesthetic. Forensically, they function explicitly and intentionally as **advanced moral weapons**. They serve to politically, socially, and psychologically arm the absolute lowest strata of the working class. They operate as a counter-Sub-object, reminding the lowly that their fundamental ontological worth is measured entirely by their faithfulness, communal solidarity, and capacity for love, rather than by their meager wages, lack of property, or total lack of utility to the ruling elite.
 

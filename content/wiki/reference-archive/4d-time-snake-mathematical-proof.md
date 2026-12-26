@@ -62,7 +62,7 @@ Steering a massive trajectory within physical necessity obeys Newtonian dynamics
 3. **Cyclic Fatigue & Structural Shear:**
    Hidden voids in concrete or **hydrogen embrittlement** in structural steel shrink effective cross-sectional area under cyclic loading until stress concentration exceeds yield strength and snaps the joint—the physical analogue of concealed deception collapsing inside [[AX-18|the Dirty Cone]].
 4. **Complex-Dynamics Attractor States:**
-   A fixed target coordinate (*skopos* / *atzati* under [[AX-04|Reverse Destiny]]) operates as a stable **attractor state**: pushing an economy away from mutual provision drives negative feedback loops (soil loss, debt, social fracture) toward a hard bifurcation collapse.
+   A fixed target coordinate under [[AX-04|Reverse Destiny]] operates as a stable **attractor state**: pushing an economy away from mutual provision drives negative feedback loops (soil loss, debt, social fracture) toward a hard bifurcation collapse.
 
 ---
 

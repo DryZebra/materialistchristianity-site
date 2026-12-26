@@ -28,7 +28,7 @@ last_audited: "2026-12-24"
 
 A seasoned sailor walks onto the dock, checks the dropping barometric needle, watches dark cloud shelves stacking low on the horizon, feels the swell turn heavy from the northeast, and tells the harbor master a gale hits before midnight. Nobody calls him a parlor fortune-teller; he reads pressure gradients and weather mechanics cleanly.
 
-Biblical prophecy operates with that exact structural clarity on the moral and historical plane. Under Volume II Chapter 12 (*Continuity as Truth*), time converges onto a single `N=1` timeline where contradictory paths cancel out under load. Prophets stand inside [[TH-01|God's unbending sovereignty]] and [[AX-04|Reverse Destiny]] (*atzati*, [[SC-06|Isaiah 46:10]]), naming straight out loud where rigged scales, unpaid wages, and bloodguilt must shear apart.
+Biblical prophecy operates with that exact structural clarity on the moral and historical plane. Under Volume II Chapter 12 (*Continuity as Truth*), time converges onto a single `N=1` timeline where contradictory paths cancel out under load. Prophets stand inside [[TH-01|God's unbending sovereignty]] and [[AX-04|Reverse Destiny]]—anchored in God's settled counsel in [[SC-06|Isaiah 46:10]]—naming straight out loud where rigged scales, unpaid wages, and bloodguilt must shear apart.
 
 ---
 

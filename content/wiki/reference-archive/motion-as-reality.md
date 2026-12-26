@@ -1,7 +1,7 @@
 ---
 title: "Action is Real: What You Do is the Truth"
 category: "reference-archive"
-summary: "reality is defined by Action. A thing is \"Real\" only as long as it is moving or causing something to happen in the real world. Empty traditions, dead habits, and fancy corporate..."
+summary: "Defines real institutional life by sustained physical action and measurable fruit in the world rather than empty titles or branding."
 target_node: "AX-07"
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Total Breakdown: When Things Fall Apart"
 category: "reference-archive"
-summary: "A Total Breakdown (technically called a Rupture) is the sudden, physical failure of a system or a group that has been taken over by others. It is the moment when all the fancy w..."
+summary: "Analyzes institutional breakdown as the decisive moment when hollowed-out organizations lose credibility and hidden contradictions break into open view."
 target_node: "TH-04"
 ---
 

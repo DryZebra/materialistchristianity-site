@@ -1,7 +1,7 @@
 ---
 title: "Genesis 12 — 25: The Sovereign Guarantee"
 category: "reference-archive"
-summary: "The Abrahamic Cycle documents the transition from Nomadic Reaction to Anchored Sovereignty. It is the manual for establishing a persistent lineage in a landscape of shifting pol..."
+summary: "Reads Genesis 12 through 25 as the formation of covenant stewardship, tracking how Abraham secures wells, land, and generational continuity."
 target_node: "SC-06"
 ---
 

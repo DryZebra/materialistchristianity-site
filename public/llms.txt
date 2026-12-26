@@ -7,9 +7,10 @@ Materialist Christianity is a public reference library, original-language Script
 
 ## Primary Sections
 - /start-here/ — Orientation: What is real, motion over static forms, triadic ontology, and Jesus Christ at the center of history.
-- /wiki/ — Encyclopedia: 23/23 Core Axioms and 15/15 Core Theology entries cross-linked into a unified dependency graph.
+- /wiki/ — Encyclopedia: 4 Foundational Position Essays (Why Materialism, Why Atheism, Why Communism, Why Americanism), 23/23 Core Axioms, 15/15 Core Theology entries, and audited Reference Archive cross-linked into a unified dependency graph.
+- /sources/ — Primary-Source Dissections: 15 published historical and linguistic audits (KJV methodology, Russian Orthodox Church & Soviet history, American Founding, Lincoln/Douglass, Christian Abolition, Tocqueville/Baldwin, Producer Infrastructure, Marx & Early GOP Tribune) plus queued Reference Dossiers.
 - /scripture/ — 4-Wall Scripture Workbench: 12/12 studies pairing KJV baseline text with Hebrew (OSHB) and Greek (SBLGNT/MorphGNT) morphology tables.
-- /apologetics/ — Steelman Apologetics Matrix across 11 traditions, plus /apologetics/six-hard-questions/.
+- /apologetics/ — Steelman Apologetics Matrix across Catholic, Eastern Orthodox, Reformed/Protestant, Hard Atheist, Secular Academic, Liberal, Orthodox Marxist, and Christian Nationalist fronts, plus /apologetics/six-hard-questions/.
 - /redneck-dictatorship/ — Producer sovereignty, honest weights, and local planning grounded in Scripture.
 - /desk/ — Live filterable study index and citation workbench.
 - /books/ — Protected online reading room for Volumes I & II (chapter routes are noindex to preserve manuscript copyright).

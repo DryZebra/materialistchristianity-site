@@ -15,7 +15,7 @@ In `Matthew 6:24`, Christ draws an unbending structural line: *"Ye cannot serve 
 
 1. **Machinery and Seed Patent Lockouts (`RD-03`):** In the early twentieth century, agricultural machinery cartels such as International Harvester and John Deere cut off replacement parts to independent rural cooperative repair shops and enforced exclusive franchised dealership monopolies through patent litigation. Decades later, utility patents on genetically modified seed lines legally barred American farmers from saving their own harvest seed, liquidating generations-old regional seed-saving exchanges.
 2. **Enclosure of Rural Credit and Commons (`1877–1890s`):** When post-Civil War crop-lien merchants and eastern rail monopolies locked Southern and Plains farmers into compounding interest cycles, the Texas Farmers' Alliance (founded in Lampasas County, 1877) and the Patrons of Husbandry (the Grange, 1867) fought directly to keep grain storage, purchasing, and credit from turning farm families into permanent sharecroppers.
-3. **Digital Attention Metering:** Modern ad-driven platforms run the same enclosure playbook on human conversation and spare time—harvesting attention and local grievance for corporate revenue while draining real neighborhood cohesion ([[systemic_extraction|Systemic Extraction]]).
+3. **Digital Attention Metering:** Modern ad-driven platforms run the same enclosure playbook on human conversation and spare time—harvesting attention and local grievance for corporate revenue while draining real neighborhood cohesion through [[systemic_extraction|systemic extraction]].
 
 ---
 

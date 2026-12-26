@@ -1,7 +1,7 @@
 ---
 title: "Lot’s Wife: The Danger of Idealistic Drift"
 category: "reference-archive"
-summary: "Lot’s Wife is the forensic archetype of the Capture of the Metapon. She identifies the materialist danger of \"looking back\" at the hollowed-out city (The Ghost-Structure) and co..."
+summary: "Uses the warning of Lot's wife in Genesis 19 to show how clinging to dying comfort and hollowed-out cities paralyzes necessary movement."
 target_node: "RD-02"
 ---
 

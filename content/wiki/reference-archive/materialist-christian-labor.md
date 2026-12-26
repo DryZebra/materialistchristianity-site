@@ -15,7 +15,7 @@ Under *Volume I*, Chapter 4 (*Morality as Labor Value*), **moral labor does not 
 
 Decay starts the moment **preservation of outward form** replaces **active maintenance of living function**:
 - **Living Maintenance:** Returning regularly to the structure as a worker—repairing what broke, clearing what stalled, and reinforcing what carries real load (`Matt 25:14–30`).
-- **Premature Structure:** Locking an adaptive practice into rigid ceremony that hides failure behind polished appearances while trust quietly drains away ([[AX-13|Gmorknicity & Spiralism]]).
+- **Premature Structure:** Locking an adaptive practice into rigid ceremony that hides failure behind polished appearances while trust quietly drains away into [[AX-13|Gmorknicity and hollow spiralism]].
 
 ## 2. Sabbath Rest and Embodied Sacrifice
 

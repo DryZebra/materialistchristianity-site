@@ -16,7 +16,7 @@ Before absentee retail monopolies stripped rural America's main streets down to 
 
 ## 1. Face-to-Face Credit and Cooperative Defense (`RD-03`, `RD-06`)
 
-When farm harvests ran late or a mill shut down for six weeks, a rooted storekeeper who worshipped in the same sanctuary and knew a family's word carried their grocery tab until the crop came in—because his own survival depended on the county staying upright. Conversely, when predatory merchant-lien systems and company scrip stores abused rural borrowers after the Civil War, American farm families answered by organizing **1867 National Grange** and **1870s–1890s Farmers' Alliance cooperative stores** and cotton yards—keeping honest balances (`Prov 11:1`, [[SC-04|Amos 5]]) directly inside member control.
+When farm harvests ran late or a mill shut down for six weeks, a rooted storekeeper who worshipped in the same sanctuary and knew a family's word carried their grocery tab until the crop came in—because his own survival depended on the county staying upright. Conversely, when predatory merchant-lien systems and company scrip stores abused rural borrowers after the Civil War, American farm families answered by organizing **1867 National Grange** and **1870s–1890s Farmers' Alliance cooperative stores** and cotton yards—keeping the honest balances demanded by Proverbs 11:1 and [[SC-04|Amos 5]] directly inside member control.
 
 ## 2. Why Rooted Accountability Matters (`AX-08`)
 

@@ -1,7 +1,7 @@
 ---
 title: "The Practical Science of Living Together"
 category: "reference-archive"
-summary: "Behavioral Vector is not a collection of \"opinions\"; it is the technical study of how human beings survive. Over the last 2000 years, the Church has functioned as the primary re..."
+summary: "Connects empirical behavioral observation to historic Christian discipline, showing how repeatable habits shape human survival and trust."
 target_node: "TH-15"
 ---
 

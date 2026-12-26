@@ -17,7 +17,7 @@ last_audited: "2026-12-24"
 Look at what the historic church refused to delete when closing the 66-book canon:
 
 - **Four Gospels instead of one smoothed harmonization**—preserving distinct eyewitness angles on Jesus's ministry, betrayal, and resurrection.
-- **Paul alongside James**—holding unmerited grace (`Rom 6:23`, [[SC-11|Romans 6–8]]) right beside active labor (`Jas 2:17`, `5:4`) without erasing the load-bearing tension.
+- **Paul alongside James**—holding unmerited grace in [[SC-11|Romans 6–8]] right beside active labor (`Jas 2:17`, `5:4`) without erasing the load-bearing tension.
 - **Job and Ecclesiastes**—stubborn, unvarnished witnesses refusing cheap religious clichés when innocent people suffer.
 - **Prophets confronting kings**—Nathan indicting David (`2 Sam 12:7`) and [[SC-04|Amos indicting rigged weights]] (`Amos 5:11, 24`).
 

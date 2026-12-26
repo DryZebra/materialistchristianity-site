@@ -49,8 +49,10 @@ Paired straight with Romans 10:9, the Resurrection declares that empire's sharpe
 
 > **KJV (Romans 6:5):** "For if we have been planted together in the likeness of his death, we shall be also in the likeness of his resurrection:"
 
-- **Greek `κενόν` (*kenon*, Strong's G2756):** Empty, hollow, devoid of structural load capacity.
-- **Greek `ἀνάστασις` (*anastasis*, Strong's G386):** Standing back up, bodily restoration to active life.
+| Greek Form | Transliteration | Reference | Mechanical Meaning |
+| :--- | :--- | :--- | :--- |
+| `κενόν` | *kenon* | `G2756` (`1 Cor 15:14`) | Empty, hollow, devoid of structural load capacity. |
+| `ἀνάστασις` | *anastasis* | `G386` | Standing back up, bodily restoration to active life. |
 
 ---
 

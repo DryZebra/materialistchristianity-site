@@ -1,7 +1,7 @@
 ---
 title: "The Test of Results: Consequence as Truth"
 category: "reference-archive"
-summary: "Truth is not a collection of nice words or symbols; it is a system of physical results. Truth is what happens when you actually put your ideas to the test in the real world. It..."
+summary: "Shows why truth is measured by durable physical consequences when claims meet lived reality rather than by untested slogans."
 target_node: "AX-07"
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Work That Matters"
 category: "reference-archive"
-summary: "Work That Matters (previously called Rituals of Consequence) is any social habit or routine that results in a real, physical outcome for the community. It rejects 'Hollow Ritual..."
+summary: "Distinguishes living covenant practices that strengthen real neighborhood survival from hollow ceremonies performed merely for display."
 target_node: "TH-06"
 ---
 

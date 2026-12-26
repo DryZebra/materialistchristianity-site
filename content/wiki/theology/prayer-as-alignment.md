@@ -34,10 +34,10 @@ In [[SC-07|the Sermon on the Mount]], Jesus teaches prayer as that exact calibra
 
 ## Calibration Mechanics (Volume II, Ch. 8–9)
 
-1. **Breaking Isolated Drift (`Proof = Our`):** An isolated mind checking itself against its own moods dissolves into entropy. Under Volume II Chapter 8's **three-plate scraping** principle—where two plates ground against each other only form matching curves until a third external datum breaks the bias—prayer brings human ego directly before God's unchanging standard (`AX-12`, [[AX-12|Optical Comparator]]).
+1. **Breaking Isolated Drift (`Proof = Our`):** An isolated mind checking itself against its own moods dissolves into entropy. Under Volume II Chapter 8's **three-plate scraping** principle—where two plates ground against each other only form matching curves until a third external datum breaks the bias—prayer brings human ego directly before God's unchanging standard like an [[AX-12|optical comparator]].
 2. **Damping Ego Oscillation (`Flyball Governor` & `Phase-Locked Loop`):** James Watt's steam governor throttles runaway speed through disciplined negative feedback; an electronic phase-locked loop (PLL) eliminates wild hunting until signal frequency locks clean. Left unchecked, enabling flattery turns into microphone screech until hardware blows. Honest daily prayer damps rage, panic, and pride back into steady alignment across [[AX-22|the Fractal Theory of Self]].
 3. **Gethsemane as Load Proof (`Luke 22:42`):** On the night before crucifixion, Christ did not bargain for an escape hatch—He submitted concrete fear straight into reality: *"nevertheless not my will, but thine, be done."* That prayer held [[TH-02|the Incarnation]] locked onto the cross without wavering.
-4. **Praying for Bread, Pardon, and Deliverance (`Matt 6:11–13`):** Notice the petitions inside the Lord's Prayer—daily bread ([[AX-02|matter precedes hierarchy]]), canceled debts ([[TH-05|forgiveness]]), and steadiness under trial. Every line faces concrete physical life head-on.
+4. **Praying for Bread, Pardon, and Deliverance (`Matt 6:11–13`):** Notice the petitions inside the Lord's Prayer—daily bread confirming [[AX-02|matter precedes hierarchy]], [[TH-05|canceled debts]], and steadiness under trial. Every line faces concrete physical life head-on.
 
 ---
 

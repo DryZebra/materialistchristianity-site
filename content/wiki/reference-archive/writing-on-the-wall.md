@@ -18,9 +18,11 @@ On the night Babylon fell, King Belshazzar threw a banquet for a thousand nobles
 
 Daniel reads the wall inscription in blunt accounting language straight off a merchant's scale:
 
-- **מְנֵא (*Mene*, H4484 / *menah* H4483):** *Numbered / counted out.* The days on the ledger have hit zero; borrowed time has run out.
-- **תְּקֵל (*Tekel*, H8625):** *Weighed in the balances and found light (*chassir*, H2627).* When real load hits the scale, the regime lacks the structural mass to hold its own promises.
-- **פְּרֵס / וּפַרְסִין (*Peres / Upharsin*, H6537):** *Divided / split apart.* An extractive house hollowed from inside breaks cleanly along its fault lines.
+| Aramaic Form (OSHB) | Transliteration | Strong's | Concrete Audit Meaning |
+| :--- | :--- | :--- | :--- |
+| `מְנֵא` | *Mene* (*menah*) | `H4484` / `H4483` | *Numbered / counted out.* The days on the ledger have hit zero; borrowed time has run out. |
+| `תְּקֵל` | *Tekel* (*chassir*) | `H8625` / `H2627` | *Weighed in the balances and found light.* When real load hits the scale, the regime lacks the structural mass to hold its own promises. |
+| `פְּרֵס` / `וּפַרְסִין` | *Peres / Upharsin* | `H6537` | *Divided / split apart.* An extractive house hollowed from inside breaks cleanly along its fault lines. |
 
 ## 2. American Speculative Panics and Shop-Floor Reality
 

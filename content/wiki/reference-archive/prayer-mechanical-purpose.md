@@ -20,7 +20,7 @@ As *Materialist Christianity* Volume II Chapter 16 (*The Book That Never Burns*)
 
 ## 2. Daily Bread and Debt Forgiveness (`Matt 6:9–13`)
 
-Look at the exact hardware inside the Lord's Prayer (`Matt 6:9–13`):
+Look at the exact concrete sequence inside the Lord's Prayer (`Matt 6:9–13`):
 
 - **"Thy kingdom come. Thy will be done in earth, as it is in heaven" (`Matt 6:10`):** Prayer pulls obedience directly into earthly history, never away from it.
 - **"Give us this day our daily bread" (`Matt 6:11`):** Material sustenance (*ton arton hēmōn ton epiousion*) is prayed for collectively (*us*, *our*)—never hoarded as private monopoly.

@@ -1,7 +1,7 @@
 ---
 title: "Survival Rhythm"
 category: "reference-archive"
-summary: "A Survival Rhythm is the mechanical coordination of a people's Material Survival across time. In the real world, this is the most primal form of the Social Synchronization Engin..."
+summary: "Explains survival rhythm as the recurring weekly and seasonal order that coordinates labor, rest, and mutual protection across time."
 target_node: "RD-12"
 ---
 

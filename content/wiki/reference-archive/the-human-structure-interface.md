@@ -13,11 +13,11 @@ Every lasting trade, parish, and town relies on portable practices connecting to
 
 ## 1. Internalizing the Master Carpenter's Eye (Vol II, §18.1)
 
-When an apprentice trains under a master carpenter, he does not merely memorize rules off a poster; through repeated cuts, corrections, and shared measurements, he builds an internalized sense of square and plumb. Before the foreman even walks over, the apprentice spots an off-angle miter and fixes it. That same **re-uptake loop** ([[AX-12|Re-Uptake Calibration]]) turns external covenant guidance into living conscience.
+When an apprentice trains under a master carpenter, he does not merely memorize rules off a poster; through repeated cuts, corrections, and shared measurements, he builds an internalized sense of square and plumb. Before the foreman even walks over, the apprentice spots an off-angle miter and fixes it. That same [[AX-12|re-uptake calibration loop]] turns external covenant guidance into living conscience.
 
 ## 2. Certified Standards Without Hollow Bureaucracy
 
-Just as a machine shop calibrates every micrometer against a certified steel gauge block ([[AX-15|Proof = Our]]), historic Christian practices keep shared moral bearings auditable across generations. Whenever institutions preserve the outward ceremony while gutting real mercy and mutual provision, the interface decays into [[AX-13|Gmorknicity]]. Keeping the well cleared ([[AX-08|The Well Water Principle]]) keeps structure serving real human flourishing.
+Just as a machine shop calibrates every micrometer against a certified steel gauge block where [[AX-15|proof belongs to the working crew]], historic Christian practices keep shared moral bearings auditable across generations. Whenever institutions preserve the outward ceremony while gutting real mercy and mutual provision, the interface decays into [[AX-13|Gmorknicity]]. Keeping the well cleared under [[AX-08|the Well Water Principle]] keeps structure serving real human flourishing.
 
 ---
 

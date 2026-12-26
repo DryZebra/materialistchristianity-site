@@ -12,7 +12,7 @@ last_audited: "2026-12-24"
 
 > **1 Corinthians 15:14 (KJV):** "And if Christ be not risen, then is our preaching vain, and your faith is also vain."
 
-In **1 Corinthians 15:14**, Paul uses the Greek adjective **κενόν (*kenon*)**—literally *empty, hollow, void of load-bearing content*. As *Materialist Christianity* Volume II Chapter 6 (§6.4, *The Second Cognitive Reversal*) explains, *kenon* works exactly like air trapped inside a hydraulic brake line: the pedal looks solid until heavy braking hits, and then the line compresses straight to the floor with zero stopping power.
+In **1 Corinthians 15:14**, the Greek adjective KJV renders as *vain* literally means *empty, hollow, void of load-bearing content*. As *Materialist Christianity* Volume II Chapter 6 (§6.4, *The Second Cognitive Reversal*) explains, that emptiness works exactly like air trapped inside a hydraulic brake line: the pedal looks solid until heavy braking hits, and then the line compresses straight to the floor with zero stopping power.
 
 ## 1. Sterile Cynicism and Hollowed Structures (`Vol II Ch. 6`, `AX-13`)
 

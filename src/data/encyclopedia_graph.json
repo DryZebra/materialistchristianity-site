@@ -4,7 +4,8 @@
     "encyclopedia",
     "apologetics",
     "scripture",
-    "redneck-dictatorship"
+    "redneck-dictatorship",
+    "sources"
   ],
   "nodes": [
     {
@@ -1608,7 +1609,7 @@
       "title": "Eastern Orthodox: Councils, Monasticism & Empire",
       "wing": "apologetics",
       "category": "orthodox",
-      "status": "stub",
+      "status": "published",
       "priority": 2,
       "summary": "Honoring early creedal guardrails while rejecting Byzantine state-church hierarchy and retreat from working-class labor.",
       "book_refs": [
@@ -1624,7 +1625,9 @@
       ],
       "related": [
         "AP-09",
-        "AP-21"
+        "AP-21",
+        "SRC-06",
+        "SRC-07"
       ],
       "grammatical_kind": "apologetics_position"
     },
@@ -1688,7 +1691,7 @@
       "title": "Secular Academic: Textual Criticism & Canon Stability",
       "wing": "apologetics",
       "category": "secular-academic",
-      "status": "stub",
+      "status": "published",
       "priority": 2,
       "summary": "Why documented manuscript variants in OSHB/SBLGNT confirm rather than dissolve the core theological record.",
       "book_refs": [
@@ -1704,7 +1707,9 @@
       ],
       "related": [
         "AP-02",
-        "AP-14"
+        "AP-14",
+        "SRC-01",
+        "SRC-04"
       ],
       "grammatical_kind": "apologetics_position"
     },
@@ -1789,12 +1794,12 @@
     {
       "id": "AP-17",
       "slug": "liberalism-individualism-vs-sub-object",
-      "title": "Liberal/Libertarian: Atomized Individualism vs. Sub-Object",
+      "title": "Liberalism: Atomized Individualism vs. Sub-Object Reality",
       "wing": "apologetics",
       "category": "political-economic",
-      "status": "stub",
+      "status": "published",
       "priority": 3,
-      "summary": "Why human survival depends on real relational trust fields and covenant limits rather than atomized market contracts.",
+      "summary": "Why classical and modern liberalism's ontology of isolated sovereign individuals destroys the family, parish, and shop-floor sub-objects that actually protect human dignity—handing atomized households straight to Mammon and monopoly capital.",
       "book_refs": [
         "Vol II, Ch. 08, 15",
         "Vol III, Ch. 04"
@@ -1810,19 +1815,24 @@
         "RD-04"
       ],
       "related": [
-        "AP-18"
+        "AP-18",
+        "AP-21",
+        "SRC-19",
+        "SRC-21",
+        "SRC-22"
       ],
-      "grammatical_kind": "apologetics_position"
+      "grammatical_kind": "apologetics_position",
+      "file_path": "content/apologetics/political-economic/liberalism-individualism-vs-sub-object.md"
     },
     {
       "id": "AP-18",
       "slug": "liberalism-desk-rights-vs-producer-duty",
-      "title": "Liberal/Libertarian: Desk Abstraction vs. Producer Duty",
+      "title": "Liberalism: Abstract Desk Rights vs. Producer Duty",
       "wing": "apologetics",
       "category": "political-economic",
-      "status": "stub",
+      "status": "published",
       "priority": 3,
-      "summary": "Exposing formal legal 'freedom' that leaves working families trapped under extractive rent and speed-up.",
+      "summary": "Why paper rights drafted by desk-bound institutions collapse into hollow theater whenever severed from real physical production and mutual duty—grounded in Exodus 5:8, James 5:4, and American working-class history.",
       "book_refs": [
         "Vol III, Ch. 03-06"
       ],
@@ -1837,9 +1847,13 @@
       ],
       "related": [
         "AP-17",
-        "RD-06"
+        "AP-20",
+        "FND-03",
+        "SRC-20",
+        "SRC-23"
       ],
-      "grammatical_kind": "apologetics_position"
+      "grammatical_kind": "apologetics_position",
+      "file_path": "content/apologetics/political-economic/liberalism-desk-rights-vs-producer-duty.md"
     },
     {
       "id": "AP-19",
@@ -1847,7 +1861,7 @@
       "title": "Orthodox Marxism: 'Opium of the People' vs. Substrate",
       "wing": "apologetics",
       "category": "political-economic",
-      "status": "stub",
+      "status": "published",
       "priority": 3,
       "summary": "Agreeing that empire-captured religion drugs workers while proving real Christian continuity built working-class resilience.",
       "book_refs": [
@@ -1866,7 +1880,9 @@
       ],
       "related": [
         "AP-12",
-        "AP-20"
+        "AP-20",
+        "SRC-07",
+        "SRC-08"
       ],
       "grammatical_kind": "apologetics_position"
     },
@@ -1876,7 +1892,7 @@
       "title": "Orthodox Marxism: Vanguard Jargon vs. Common Sense",
       "wing": "apologetics",
       "category": "political-economic",
-      "status": "stub",
+      "status": "published",
       "priority": 3,
       "summary": "Why working-class sovereignty speaks plain breakroom English rather than imported academic terminology.",
       "book_refs": [
@@ -1893,19 +1909,22 @@
         "AX-17"
       ],
       "related": [
-        "AP-19"
+        "AP-19",
+        "FND-03",
+        "SRC-13",
+        "SRC-15"
       ],
       "grammatical_kind": "apologetics_position"
     },
     {
       "id": "AP-21",
       "slug": "nationalist-two-flags-vs-empire",
-      "title": "Religious Nationalism: Two Flags, One Class",
+      "title": "Christian Nationalism & Right-Wing Imperialism: Two Flags vs. Empire",
       "wing": "apologetics",
       "category": "political-economic",
-      "status": "stub",
+      "status": "published",
       "priority": 3,
-      "summary": "Why producers under rival national banners share the same material struggle against extractive oligarchs.",
+      "summary": "Separating honest, humble, repentant American working-class patriotism from imperial flag-worship, racial pride, and corporate empire—anchored in Exodus 5:7, Galatians 3:28, Matthew 22:21, and Psalm 22:28.",
       "book_refs": [
         "Vol II, Ch. 15",
         "Vol III, Ch. 14"
@@ -1920,9 +1939,16 @@
         "RD-14"
       ],
       "related": [
-        "AP-22"
+        "FND-03",
+        "FND-04",
+        "SRC-19",
+        "SRC-20",
+        "SRC-22",
+        "AP-17",
+        "AP-18"
       ],
-      "grammatical_kind": "apologetics_position"
+      "grammatical_kind": "apologetics_position",
+      "file_path": "content/apologetics/political-economic/nationalist-two-flags-vs-empire.md"
     },
     {
       "id": "AP-22",
@@ -2426,6 +2452,821 @@
         "SC-12"
       ],
       "grammatical_kind": "applied_essay"
+    },
+    {
+      "id": "SRC-01",
+      "slug": "why-kjv-only-benchmark-engineering",
+      "title": "Why KJV Only: Benchmark Engineering, Copyright Enclosure & Working-Class Continuity",
+      "wing": "sources",
+      "category": "kjv-methodology",
+      "status": "published",
+      "priority": 1,
+      "summary": "Why Materialist Christianity locks to the 1611 King James Version as an invariant public-domain English benchmark paired with open Hebrew (OSHB) and Greek (SBLGNT/MorphGNT) audits—not out of stylistic nostalgia or Ruckmanite mysticism.",
+      "book_refs": [
+        "Vol I, Ch. 07",
+        "Vol I, Ch. 08",
+        "Vol II, Intro"
+      ],
+      "scripture_anchors": [
+        "John 3:7",
+        "Luke 22:31-32",
+        "Col 2:8",
+        "Col 2:14",
+        "Matt 6:24"
+      ],
+      "prerequisites": [
+        "AX-09",
+        "AX-10"
+      ],
+      "related": [
+        "SRC-02",
+        "SRC-03",
+        "SRC-04",
+        "SRC-05",
+        "AP-13",
+        "SC-01"
+      ],
+      "grammatical_kind": "source_justification"
+    },
+    {
+      "id": "SRC-02",
+      "slug": "kjv-nineteen-passage-morphology-audit",
+      "title": "19 Controlled Hebrew & Greek Audits: Where KJV Holds Physical Load (OSHB & SBLGNT)",
+      "wing": "sources",
+      "category": "kjv-methodology",
+      "status": "published",
+      "priority": 1,
+      "summary": "Live-verified Hebrew (OSHB) and Greek (SBLGNT/MorphGNT) morphological breakdowns across 19 Volume II passages documenting concrete economic, agricultural, legal, and mechanical fidelity in the 1611 KJV baseline.",
+      "book_refs": [
+        "Vol II, Ch. 03",
+        "Vol II, Ch. 12",
+        "Vol II, Ch. 14",
+        "Vol II, Ch. 15",
+        "Vol II, Ch. 17"
+      ],
+      "scripture_anchors": [
+        "Amos 5:11",
+        "Isa 5:8",
+        "Isa 46:10",
+        "2 Sam 12:7",
+        "1 Cor 3:10-15",
+        "Rom 11:17-18"
+      ],
+      "prerequisites": [
+        "SRC-01"
+      ],
+      "related": [
+        "SRC-03",
+        "SRC-04",
+        "SC-04",
+        "SC-06",
+        "SC-10",
+        "SC-12"
+      ],
+      "grammatical_kind": "source_justification"
+    },
+    {
+      "id": "SRC-03",
+      "slug": "kjv-vs-modern-editions-drift-experiments",
+      "title": "KJV vs. NKJV, NIV, ESV & Paraphrases: Controlled Translation Drift Experiments",
+      "wing": "sources",
+      "category": "kjv-methodology",
+      "status": "published",
+      "priority": 1,
+      "summary": "Side-by-side empirical comparisons verified against raw SBLGNT/MorphGNT Greek documenting how modern copyrighted editions collapse singular/plural pronouns, soften concrete plunder and debt vocabulary, and cushion anti-Mammon friction.",
+      "book_refs": [
+        "Vol I, Ch. 07",
+        "Vol II, Ch. 05",
+        "Vol II, Ch. 15"
+      ],
+      "scripture_anchors": [
+        "John 3:7",
+        "Luke 22:31-32",
+        "Col 2:8",
+        "Col 2:14",
+        "1 Tim 6:10",
+        "Rom 12:2"
+      ],
+      "prerequisites": [
+        "SRC-01"
+      ],
+      "related": [
+        "SRC-02",
+        "SRC-04",
+        "SRC-05",
+        "SC-08"
+      ],
+      "grammatical_kind": "source_justification"
+    },
+    {
+      "id": "SRC-04",
+      "slug": "kjv-honest-seams-and-departure-audits",
+      "title": "Honest Seams: Where We Audit KJV Departures Against Hebrew & Greek (Anti-Ruckmanism)",
+      "wing": "sources",
+      "category": "kjv-methodology",
+      "status": "published",
+      "priority": 1,
+      "summary": "Nine documented passages where KJV flattens Greek or Hebrew distinctions, reflects 1611 English drift, or follows a later Byzantine variant—audited openly against OSHB and SBLGNT to separate benchmark discipline from KJV-Only cultism.",
+      "book_refs": [
+        "Vol II, Ch. 05",
+        "Vol II, Ch. 08",
+        "Vol II, Ch. 10",
+        "Vol II, Ch. 13"
+      ],
+      "scripture_anchors": [
+        "John 4:11-14",
+        "Gen 1:28",
+        "Gen 1:1",
+        "Matt 18:19",
+        "Jas 3:4",
+        "Rev 19:8",
+        "Eccl 9:10",
+        "Prov 16:1",
+        "1 Tim 3:16"
+      ],
+      "prerequisites": [
+        "SRC-01",
+        "SRC-02"
+      ],
+      "related": [
+        "SRC-03",
+        "SRC-05",
+        "AP-13",
+        "AX-08"
+      ],
+      "grammatical_kind": "source_justification"
+    },
+    {
+      "id": "SRC-05",
+      "slug": "three-step-structural-translation-experiment",
+      "title": "The Three-Step Structural Translation Experiment (Greek → Hebrew Pattern → English)",
+      "wing": "sources",
+      "category": "kjv-methodology",
+      "status": "published",
+      "priority": 1,
+      "summary": "Documenting our cross-testament Greek-to-Hebrew structural translation tests on Matthew 13:33 and Revelation 1:1-3—and why empirical safety led us to keep KJV untouched with open morphology audits beneath it rather than inventing a partisan Bible.",
+      "book_refs": [
+        "Vol II, Ch. 16",
+        "Vol II, Ch. 19"
+      ],
+      "scripture_anchors": [
+        "Matt 13:33",
+        "Rev 1:1-3",
+        "Gen 18:6",
+        "Dan 2:22",
+        "Isa 8:2"
+      ],
+      "prerequisites": [
+        "SRC-01",
+        "AX-10"
+      ],
+      "related": [
+        "SRC-02",
+        "SRC-04",
+        "AP-13",
+        "SC-09"
+      ],
+      "grammatical_kind": "source_justification"
+    },
+    {
+      "id": "SRC-06",
+      "slug": "russian-orthodox-church-tsars-and-soviets",
+      "title": "The Russian Orthodox Church Under Tsars and Soviets (1721–1991): Primary-Text Study",
+      "wing": "sources",
+      "category": "soviet-and-marxist-audit",
+      "status": "published",
+      "priority": 1,
+      "summary": "Peter the Great's 1721 Spiritual Regulation, Chief Procurator Konstantin Pobedonostsev's 1898 Reflections, the 1905 Bloody Sunday Workers' Petition, the 1917 Decree on Land (242 peasant mandates), the 1918 Separation Decree, Lenin's 1922 Shuia letter, Metropolitan Sergius's 1927 Declaration, Stalin's 1943 Kremlin record, and James Madison's 1785 Memorial—weighing both Pharisaic state-church landlordism and Soviet state coercion against Scripture.",
+      "book_refs": [
+        "Vol I, Ch. 01",
+        "Vol I, Ch. 10",
+        "Vol II, Ch. 01",
+        "Vol II, Ch. 14"
+      ],
+      "scripture_anchors": [
+        "Acts 5:29",
+        "Matt 22:21",
+        "Matt 20:25"
+      ],
+      "prerequisites": [
+        "AX-09",
+        "AX-10"
+      ],
+      "related": [
+        "SRC-07",
+        "SRC-08",
+        "SRC-09",
+        "AP-10",
+        "AP-19"
+      ],
+      "grammatical_kind": "source_justification"
+    },
+    {
+      "id": "SRC-07",
+      "slug": "why-state-atheism-failed-gnostic-inversion",
+      "title": "Why Soviet State Atheism Failed: Primary-Text Study (1844–1991)",
+      "wing": "sources",
+      "category": "soviet-and-marxist-audit",
+      "status": "published",
+      "priority": 1,
+      "summary": "How Tsarist clerical landlordism (1898 Pobedonostsev, 1905 Bloody Sunday Petition, 1917 Decree on Land) drove anti-clerical reform alongside Karl Marx's 1844 Critique of Hegel's Philosophy of Right, Lenin's 1905 Socialism and Religion, Article 124 of the 1936 USSR Constitution, and Stalin's September 4, 1943 wartime reversal—separating real material critique of clerical landlordism from the structural collapse of state atheism.",
+      "book_refs": [
+        "Vol I, Ch. 10",
+        "Vol II, Ch. 01",
+        "Vol II, Ch. 14",
+        "Vol II, Ch. 15"
+      ],
+      "scripture_anchors": [
+        "Rom 11:18",
+        "Matt 7:24",
+        "Acts 2:44"
+      ],
+      "prerequisites": [
+        "SRC-06",
+        "AX-09"
+      ],
+      "related": [
+        "SRC-08",
+        "SRC-09",
+        "AP-19",
+        "AX-07"
+      ],
+      "grammatical_kind": "source_justification"
+    },
+    {
+      "id": "SRC-08",
+      "slug": "stalin-in-volumes-1-and-2-method-vs-regime",
+      "title": "Joseph Stalin (1931, 1938): Mastering Technique, Industrial Compression & Dialectical Method",
+      "wing": "sources",
+      "category": "soviet-and-marxist-audit",
+      "status": "published",
+      "priority": 1,
+      "summary": "Joseph Stalin's February 4, 1931 address ('The Tasks of Business Executives') and September 1938 treatise (Dialectical and Historical Materialism): desk-bound 'paper management' versus shop-floor technical mastery, the ten-year industrial clock before 1941, geographical determinism, the organizing force of new social ideas, and the omission of Engels's 'negation of the negation' (sublation).",
+      "book_refs": [
+        "Vol I, Ch. 03",
+        "Vol II, Ch. 01",
+        "Vol II, Ch. 14"
+      ],
+      "scripture_anchors": [
+        "Isa 5:8",
+        "Amos 5:11",
+        "Matt 22:21"
+      ],
+      "prerequisites": [
+        "SRC-06",
+        "SRC-07"
+      ],
+      "related": [
+        "SRC-09",
+        "AP-19",
+        "AX-17",
+        "SC-04"
+      ],
+      "grammatical_kind": "source_justification"
+    },
+    {
+      "id": "SRC-09",
+      "slug": "cold-war-martyrdom-espionage-and-honest-history",
+      "title": "Cold War Martyrdom, Espionage & Honest History: Romania, KGB & Church Committee",
+      "wing": "sources",
+      "category": "soviet-and-marxist-audit",
+      "status": "published",
+      "priority": 1,
+      "summary": "Pastor Richard Wurmbrand's May 6, 1966 U.S. Senate testimony on prison torture and Securitate blackmail in Romania, the 1991–1992 Russian Supreme Soviet Yakunin–Ponomarev Commission record on KGB Fifth Directorate oversight, and the April 26, 1976 U.S. Senate Church Committee Final Report (Book I) on CIA operational use of American clergy—holding both Cold War intelligence apparatuses to equal biblical scales.",
+      "book_refs": [
+        "Vol II, Ch. 01",
+        "Vol II, Ch. 15"
+      ],
+      "scripture_anchors": [
+        "Acts 5:29",
+        "Matt 10:16",
+        "1 Cor 3:13"
+      ],
+      "prerequisites": [
+        "SRC-06",
+        "SRC-07"
+      ],
+      "related": [
+        "SRC-08",
+        "AP-10",
+        "AP-19",
+        "AX-15"
+      ],
+      "grammatical_kind": "source_justification"
+    },
+    {
+      "id": "FND-01",
+      "slug": "why-materialism",
+      "title": "Why Materialism? — Singular Reality, Embodied Scripture & Rejecting Idealism",
+      "wing": "encyclopedia",
+      "category": "foundations",
+      "status": "published",
+      "priority": 1,
+      "summary": "Why Materialist Christianity rejects supernaturalist idealism in favor of a singular physical reality—showing from Genesis 2:7, Romans 8:9-11, Luke 22:42, and 1 John 4:2-3 that 'the Spirit dwelling in you' means concrete submission to objective reality outside self-interest.",
+      "book_refs": [
+        "Vol I, Ch. 01",
+        "Vol I, Ch. 02",
+        "Vol II, Ch. 04",
+        "Vol II, Ch. 12"
+      ],
+      "scripture_anchors": [
+        "Gen 2:7",
+        "Rom 8:9-11",
+        "Luke 22:42",
+        "1 John 4:2-3"
+      ],
+      "prerequisites": [
+        "AX-01",
+        "AX-02",
+        "AX-07"
+      ],
+      "related": [
+        "FND-02",
+        "FND-03",
+        "TH-02",
+        "TH-13",
+        "SC-10"
+      ],
+      "grammatical_kind": "source_justification",
+      "file_path": "content/wiki/foundations/why-materialism.md"
+    },
+    {
+      "id": "FND-02",
+      "slug": "why-atheism",
+      "title": "Why Atheism? — Methodological Construction Constraints, the Second Reversal & Early Christian 'Atheism'",
+      "wing": "encyclopedia",
+      "category": "foundations",
+      "status": "published",
+      "priority": 1,
+      "summary": "Why Materialist Christianity distinguishes methodological atheism as an engineering construction constraint from Soviet state atheism—tracing Proverbs 25:2, Genesis 1:14-18, Matthew 21:28-31, Mark 9:38-41, and why pagan Rome charged early Christians as 'atheists.'",
+      "book_refs": [
+        "Vol II, Intro",
+        "Vol II, Ch. 01",
+        "Vol II, Ch. 06",
+        "Vol II, Ch. 15",
+        "Vol II, Ch. 19"
+      ],
+      "scripture_anchors": [
+        "Prov 25:2",
+        "Matt 21:28-31",
+        "Mark 9:38-41",
+        "Gen 1:14-18"
+      ],
+      "prerequisites": [
+        "FND-01",
+        "AX-10",
+        "AX-14"
+      ],
+      "related": [
+        "SRC-07",
+        "FND-03",
+        "AP-12",
+        "AP-14"
+      ],
+      "grammatical_kind": "source_justification",
+      "file_path": "content/wiki/foundations/why-atheism.md"
+    },
+    {
+      "id": "FND-03",
+      "slug": "why-communism",
+      "title": "Why Communism? — Living Science, 2 Thessalonians 3:6–16, Domestic Production & E Pluribus Unum",
+      "wing": "encyclopedia",
+      "category": "foundations",
+      "status": "published",
+      "priority": 1,
+      "summary": "Observing structural resonance—not sneaking ideology into church—between scientific social reproduction, 2 Thessalonians 3:6-16 with grace and mercy under Christ, the National Question, domestic-serving capital (old America, China, Russia), and American revolutionary republicanism.",
+      "book_refs": [
+        "Vol I, Ch. 11",
+        "Vol II, Ch. 01",
+        "Vol II, Ch. 14",
+        "Vol II, Ch. 15"
+      ],
+      "scripture_anchors": [
+        "2 Thess 3:6-16",
+        "Ps 22:28",
+        "Acts 17:26",
+        "Lev 19:33-34",
+        "Matt 6:24",
+        "Rom 13:4"
+      ],
+      "prerequisites": [
+        "FND-01",
+        "FND-02",
+        "SRC-06",
+        "SRC-07"
+      ],
+      "related": [
+        "SRC-13",
+        "SRC-14",
+        "SRC-15",
+        "AP-19",
+        "AP-20",
+        "AX-21",
+        "FND-04"
+      ],
+      "grammatical_kind": "source_justification",
+      "file_path": "content/wiki/foundations/why-communism.md"
+    },
+    {
+      "id": "SRC-13",
+      "slug": "marx-and-engels-in-volumes-1-and-2",
+      "title": "Karl Marx & Friedrich Engels in Volumes I & II: Dead Labor, Historical Constraint & Surplus Value",
+      "wing": "sources",
+      "category": "soviet-and-marxist-audit",
+      "status": "stub",
+      "priority": 1,
+      "summary": "Primary-source verification of every Karl Marx and Friedrich Engels citation across Volumes I & II (Capital Vol. 1, The Eighteenth Brumaire, The German Ideology, Communist Manifesto)—separating verifiable labor-value mechanics from 19th-century secular assumptions.",
+      "book_refs": [
+        "Vol I, Ch. 03",
+        "Vol I, Ch. 06",
+        "Vol I, Ch. 09",
+        "Vol I, Ch. 11",
+        "Vol II, Ch. 01"
+      ],
+      "scripture_anchors": [
+        "Jas 5:4",
+        "Amos 5:11",
+        "Gal 6:7"
+      ],
+      "prerequisites": [
+        "FND-01",
+        "FND-03"
+      ],
+      "related": [
+        "SRC-14",
+        "AP-19",
+        "AX-17",
+        "AX-21",
+        "SRC-24"
+      ],
+      "grammatical_kind": "source_justification"
+    },
+    {
+      "id": "SRC-14",
+      "slug": "lenin-in-volumes-1-and-2",
+      "title": "Vladimir Lenin in Volumes I & II: State Machinery, Objective Reality & the 1922 Church Record",
+      "wing": "sources",
+      "category": "soviet-and-marxist-audit",
+      "status": "stub",
+      "priority": 1,
+      "summary": "Primary-source audit of Lenin's The State and Revolution (1917, quoting Marx's Eighteenth Brumaire) and Materialism and Empirio-criticism (1909), paired candidly with Lenin's March 1922 Shuia letter and our distinction between police coercion and true vanguard leadership by example.",
+      "book_refs": [
+        "Vol I, Ch. 04",
+        "Vol II, Ch. 01",
+        "Vol II, Ch. 15"
+      ],
+      "scripture_anchors": [
+        "Matt 20:25",
+        "Acts 5:29",
+        "Matt 22:21"
+      ],
+      "prerequisites": [
+        "SRC-06",
+        "FND-03",
+        "SRC-13"
+      ],
+      "related": [
+        "SRC-08",
+        "SRC-15",
+        "AP-20",
+        "AX-17"
+      ],
+      "grammatical_kind": "source_justification"
+    },
+    {
+      "id": "SRC-15",
+      "slug": "mao-dialectical-method-and-christianity-in-china",
+      "title": "Mao Zedong's Dialectical Method (On Practice, On Contradiction, Mass Line) & Christianity in China",
+      "wing": "sources",
+      "category": "soviet-and-marxist-audit",
+      "status": "stub",
+      "priority": 1,
+      "summary": "Separating Mao's 1937–1943 analytical essays (On Practice, On Contradiction, Mass Line) from Cultural Revolution persecution—alongside an honest history of Chinese Christianity from the 1842 Unequal Treaties through the Three-Self Movement and resilient house churches.",
+      "book_refs": [
+        "Vol I, Ch. 02",
+        "Vol I, Ch. 07",
+        "Vol II, Ch. 01"
+      ],
+      "scripture_anchors": [
+        "Jas 2:17",
+        "Matt 13:33",
+        "Acts 5:29"
+      ],
+      "prerequisites": [
+        "SRC-07",
+        "FND-03"
+      ],
+      "related": [
+        "SRC-14",
+        "AP-20",
+        "AX-17",
+        "RD-08"
+      ],
+      "grammatical_kind": "source_justification"
+    },
+    {
+      "id": "SRC-16",
+      "slug": "vietnam-trust-collapse-and-america-centered-grounding",
+      "title": "Vietnam, Institutional Trust Collapse & America-Centered Grounding",
+      "wing": "sources",
+      "category": "soviet-and-marxist-audit",
+      "status": "stub",
+      "priority": 1,
+      "summary": "Contextualizing Volume I Chapters 5 & 10 on how the 1964 Gulf of Tonkin manipulation and 1971 Pentagon Papers shattered American institutional trust, how Vietnam's 1986 Doi Moi pivoted back to domestic producer reality, and why Materialist Christianity builds on American soil.",
+      "book_refs": [
+        "Vol I, Ch. 05",
+        "Vol I, Ch. 10"
+      ],
+      "scripture_anchors": [
+        "Prov 11:1",
+        "Isa 5:8",
+        "Matt 5:37"
+      ],
+      "prerequisites": [
+        "FND-03",
+        "AX-07"
+      ],
+      "related": [
+        "SRC-15",
+        "SRC-17",
+        "RD-00",
+        "RD-03"
+      ],
+      "grammatical_kind": "source_justification"
+    },
+    {
+      "id": "SRC-17",
+      "slug": "hurricane-helene-acp-and-non-partisan-solidarity",
+      "title": "Hurricane Helene, the ACP & Non-Partisan Producer Solidarity (Volume I, Chapter 11 Context)",
+      "wing": "sources",
+      "category": "soviet-and-marxist-audit",
+      "status": "stub",
+      "priority": 1,
+      "summary": "Explaining Volume I Chapter 11's firsthand observations of September 2024 Hurricane Helene disaster relief alongside churches in Western North Carolina and Georgia—honoring concrete mutual aid while keeping Materialist Christianity permanently independent of any party line.",
+      "book_refs": [
+        "Vol I, Ch. 03",
+        "Vol I, Ch. 09",
+        "Vol I, Ch. 11",
+        "Vol II, Ch. 17"
+      ],
+      "scripture_anchors": [
+        "Mark 9:38-41",
+        "Jas 2:15-16",
+        "1 John 3:18"
+      ],
+      "prerequisites": [
+        "FND-03",
+        "AX-15"
+      ],
+      "related": [
+        "SRC-16",
+        "AP-20",
+        "RD-00",
+        "RD-02"
+      ],
+      "grammatical_kind": "source_justification"
+    },
+    {
+      "id": "FND-04",
+      "slug": "why-americanism",
+      "title": "Why Americanism? — Patriotic Internationalism, Anti-Historical Nihilism & National Repentance",
+      "wing": "encyclopedia",
+      "category": "foundations",
+      "status": "published",
+      "priority": 1,
+      "file_path": "content/wiki/foundations/why-americanism.md",
+      "summary": "Answering with our full chest whether a Communist can be both an internationalist and a patriot—applying Xi Jinping's anti-historical nihilism to American history, openly confessing slavery and the legalized killing of unborn children, and standing as a humbled Christian Vanguard.",
+      "book_refs": [
+        "Vol I, Ch. 03",
+        "Vol I, Ch. 04",
+        "Vol I, Ch. 09",
+        "Vol I, Ch. 11",
+        "Vol II, Ch. 14"
+      ],
+      "scripture_anchors": [
+        "Exod 19:6",
+        "1Pet 2:9",
+        "Matt 5:14",
+        "Ps 22:28",
+        "2Chr 7:14",
+        "Prov 6:17",
+        "Ps 139:13",
+        "Deut 19:10"
+      ],
+      "prerequisites": [
+        "FND-01",
+        "FND-02",
+        "FND-03"
+      ],
+      "related": [
+        "SRC-19",
+        "SRC-20",
+        "SRC-21",
+        "AP-21",
+        "AX-03",
+        "AX-09"
+      ]
+    },
+    {
+      "id": "SRC-19",
+      "slug": "american-founding-documents-as-sub-objects",
+      "title": "Thomas Paine, the Declaration, U.S. Constitution & Bill of Rights: Primary-Text Study",
+      "wing": "sources",
+      "category": "american-documents",
+      "status": "published",
+      "priority": 1,
+      "file_path": "content/sources/american-founding-documents-as-sub-objects.md",
+      "summary": "Thomas Paine's Common Sense (1776), The American Crisis No. 1 (1776), and Rights of Man (1791) alongside the Declaration of Independence (including Jefferson's struck slave-trade clause), the 1787 Constitution's slavery clauses, and the 1791 Bill of Rights, examined against Scripture and American constitutional history.",
+      "book_refs": [
+        "Vol I, Ch. 03",
+        "Vol I, Ch. 04",
+        "Vol I, Ch. 06",
+        "Vol I, Ch. 11"
+      ],
+      "scripture_anchors": [
+        "1Sam 8:11-18",
+        "Gal 5:1",
+        "Matt 20:25"
+      ],
+      "prerequisites": [
+        "FND-04",
+        "AX-11"
+      ],
+      "related": [
+        "SRC-20",
+        "SRC-21",
+        "AP-17",
+        "AP-18",
+        "AP-21"
+      ]
+    },
+    {
+      "id": "SRC-20",
+      "slug": "lincoln-douglass-and-emancipation-lineage",
+      "title": "Abraham Lincoln (1861, 1865) and Frederick Douglass (1845, 1857): Primary-Text Study",
+      "wing": "sources",
+      "category": "american-documents",
+      "status": "published",
+      "priority": 1,
+      "file_path": "content/sources/lincoln-douglass-and-emancipation-lineage.md",
+      "summary": "Abraham Lincoln's December 3, 1861 First Annual Message and March 4, 1865 Second Inaugural alongside Frederick Douglass's August 3, 1857 Canandaigua address and 1845 Narrative Appendix, examined in light of Scripture and American industrial history.",
+      "book_refs": [
+        "Vol I, Ch. 01",
+        "Vol I, Ch. 04",
+        "Vol I, Ch. 09",
+        "Vol I, Ch. 11"
+      ],
+      "scripture_anchors": [
+        "Jas 2:17",
+        "Jas 5:4",
+        "Isa 58:6"
+      ],
+      "prerequisites": [
+        "FND-04",
+        "SRC-19"
+      ],
+      "related": [
+        "SRC-13",
+        "SRC-21",
+        "SRC-23",
+        "AP-18",
+        "AX-21",
+        "SRC-24"
+      ]
+    },
+    {
+      "id": "SRC-21",
+      "slug": "christian-abolitionism-vs-enlightenment-rationalism",
+      "title": "Christian Abolitionism vs. Enlightenment Rationalism: Primary-Text Study",
+      "wing": "sources",
+      "category": "american-documents",
+      "status": "published",
+      "priority": 1,
+      "file_path": "content/sources/christian-abolitionism-vs-enlightenment-rationalism.md",
+      "summary": "The 1669 Fundamental Constitutions of Carolina (Articles 107–110), John Locke's Two Treatises (1689), Immanuel Kant's racial essays (1775–1788) and Perpetual Peace (1795), and Thomas Jefferson's Notes on the State of Virginia (1785) alongside the 1688 Germantown Quaker Petition, John Woolman (1754), Olaudah Equiano and William Wilberforce (1789), William Lloyd Garrison (1831), and John Brown (1859), measured against Scripture and Atlantic history.",
+      "book_refs": [
+        "Vol II, Ch. 14"
+      ],
+      "scripture_anchors": [
+        "Gal 3:28",
+        "Phlm 1:16",
+        "Matt 7:12"
+      ],
+      "prerequisites": [
+        "FND-04",
+        "AX-09"
+      ],
+      "related": [
+        "SRC-19",
+        "SRC-20",
+        "SRC-22",
+        "AP-12",
+        "AP-17"
+      ]
+    },
+    {
+      "id": "SRC-22",
+      "slug": "tocqueville-and-baldwin-on-christian-substrate",
+      "title": "Alexis de Tocqueville (1835, 1840) and James Baldwin (1963): Primary-Text Study",
+      "wing": "sources",
+      "category": "american-documents",
+      "status": "published",
+      "priority": 1,
+      "file_path": "content/sources/tocqueville-and-baldwin-on-christian-substrate.md",
+      "summary": "Alexis de Tocqueville's Democracy in America (Vol. I Part 2 Ch. 9–10 and Vol. II Part 2 Ch. 2, Henry Reeve translation) paired with James Baldwin's The Fire Next Time (1963), examining American disestablishment, civic restraint, and racial hypocrisy in light of Scripture and American social history.",
+      "book_refs": [
+        "Vol I, Preface",
+        "Vol II, Ch. 02"
+      ],
+      "scripture_anchors": [
+        "2Cor 3:17",
+        "Rom 11:18"
+      ],
+      "prerequisites": [
+        "FND-04",
+        "AX-09"
+      ],
+      "related": [
+        "SRC-19",
+        "SRC-21",
+        "SRC-23",
+        "AP-17",
+        "AP-21"
+      ]
+    },
+    {
+      "id": "SRC-23",
+      "slug": "american-producer-infrastructure-lineage",
+      "title": "American Producer Infrastructure: Grange, Farmers' Alliance, 1936 REA & Citizenship Schools",
+      "wing": "sources",
+      "category": "american-documents",
+      "status": "published",
+      "priority": 1,
+      "file_path": "content/sources/american-producer-infrastructure-lineage.md",
+      "summary": "The 1874 National Grange Declaration of Purposes, the 1886 Cleburne and 1890 Ocala Farmers' Alliance Demands, the 1892 Omaha Platform, the 1933 TVA Act, the 1936 Rural Electrification Act (7 U.S.C. 904), the 1955 Montgomery Improvement Association resolutions, and the 1957–1961 Southern Citizenship Schools, examined against Scripture and American labor history.",
+      "book_refs": [
+        "Vol I, Ch. 04",
+        "Vol I, Ch. 07",
+        "Vol I, Ch. 09",
+        "Vol I, Ch. 11",
+        "Vol II, Ch. 14",
+        "Vol II, Ch. 17"
+      ],
+      "scripture_anchors": [
+        "Exod 5:8",
+        "Jas 5:4",
+        "2Thess 3:10"
+      ],
+      "prerequisites": [
+        "FND-03",
+        "FND-04"
+      ],
+      "related": [
+        "SRC-17",
+        "SRC-19",
+        "SRC-20",
+        "AP-18",
+        "RD-02",
+        "RD-03"
+      ]
+    },
+    {
+      "id": "SRC-24",
+      "slug": "new-york-tribune-marx-and-early-republican-party",
+      "title": "The New-York Daily Tribune and the Early Republican Party: Karl Marx's Dispatches (1853–1865)",
+      "wing": "sources",
+      "category": "american-documents",
+      "status": "published",
+      "priority": 1,
+      "file_path": "content/sources/new-york-tribune-marx-and-early-republican-party.md",
+      "summary": "Three Karl Marx dispatches in Horace Greeley's flagship Republican newspaper (June 1853, October 1861, February 1862), the 1864 IWMA Address to Lincoln, and Ambassador Charles Francis Adams's January 1865 reply, tested against Scripture and American historical outcomes.",
+      "book_refs": [
+        "Vol I, Ch. 04",
+        "Vol I, Ch. 09",
+        "Vol I, Ch. 11",
+        "Vol II, Ch. 14"
+      ],
+      "scripture_anchors": [
+        "Jer 6:16",
+        "Prov 22:28",
+        "Luke 10:7"
+      ],
+      "prerequisites": [
+        "FND-03",
+        "SRC-13",
+        "FND-04",
+        "SRC-20"
+      ],
+      "related": [
+        "SRC-17",
+        "SRC-19",
+        "SRC-21",
+        "SRC-23",
+        "AP-21",
+        "AX-21"
+      ]
     }
-  ]
+  ],
+  "published_nodes": 84,
+  "total_nodes": 115
 }

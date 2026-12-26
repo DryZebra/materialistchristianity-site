@@ -14,7 +14,7 @@ Drive through Piedmont North Carolina textile towns after the mill closures of t
 ## How Extraction Hollows a County (Scripture & American Record)
 
 1. **Tribute Without Return (`Amos 5:11`; `Vol I, Ch. 9`):** Just as Jeroboam II's elites drained peasant grain into dead hewn-stone estates until Assyria walked through an empty country, absentee corporate extraction hollowed American working counties—from Hoke County poultry lines run without sick leave to Durham bus drivers praised as heroes while paid food-stamp wages.
-2. **Enclosure and Isolation (`Isaiah 5:8`):** When land, credit, and local halls are consolidated until no shared coordinate remains (*ad ephes maqom*), working households lose direct face-to-face calibration ([[AX-15|15-Man Shop Breakroom Standard]]) and face monopoly pricing alone ([[the_commodity_form|The Commodity Form]]).
+2. **Enclosure and Isolation (`Isaiah 5:8`):** When land, credit, and local halls are consolidated until no shared room remains, working households lose the direct face-to-face calibration of [[AX-15|the 15-man shop breakroom standard]] and face monopoly pricing alone under [[the_commodity_form|the commodity form]].
 3. **Documented Counter-Load (`Vol I, Ch. 9–11`):** American counties pushed back only where real institutions carried real weight—such as farmer-owned electric cooperatives organized under the 1936 Rural Electrification Administration, parish credit unions like St. Mary's Bank (1908), shuttered Asheboro union halls reopened by shift workers, and eastern North Carolina church basement kitchens feeding families directly.
 
 ---

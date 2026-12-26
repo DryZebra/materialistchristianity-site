@@ -1,7 +1,7 @@
 ---
 title: "Christ in Daily Labor"
 category: "reference-archive"
-summary: "Christ is not a \"Ghost-Figure\" you think about on Sunday; he is the Forensic Signal of the Kingdom within the job-site. He is the physical and social infrastructure of the Labor..."
+summary: "Traces how the Body of Christ operates directly inside ordinary workplaces, households, and neighborhoods through concrete care and honest trade."
 target_node: "TH-02"
 ---
 

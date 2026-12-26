@@ -17,13 +17,13 @@ target_node: "AX-03"
 
 Factory punch clocks, billable hours, and therapeutic reinvention slogans cut human duration into isolated bins so yesterday feels erasable. In physical spacetime, an embodied person is never a stack of detached 3D snapshots. A human life is one unbroken four-dimensional trajectory—**the 4D Time Snake** (`[t0 .. tN]`)—where biological cells, scars, debts, skills, and broken or kept promises form hard trailing mass behind the active present head.
 
-Attempting to sever present standing from past actions fails just like a taped butt splice on a timber beam or frayed copper strands inside an electrical lug (`P = I² · R_contact`). Real repair requires **drawbored half-lap integration**: bearing the honest weight of past history while steering forward with disciplined restitution ([[TH-05|Forgiveness & Real Debt Reset]]).
+Attempting to sever present standing from past actions fails just like a taped butt splice on a timber beam or frayed copper strands inside an electrical lug (`P = I² · R_contact`). Real repair requires **drawbored half-lap integration**: bearing the honest weight of past history while steering forward with disciplined restitution and [[TH-05|real debt reset]].
 
 ---
 
 ## 2. Pedalion Steering Within Necessity (`James 3:3–4`)
 
-Human agency sits outside the false choice between magical unconstrained willpower and passive fatalism. Like a driver bringing a thirty-ton rig down a wet mountain pass using engine compression braking and calm two-degree corrections—or a helmsman turning a storm-driven ship through a tiny rudder (*pēdalion*, `Jas 3:4`)—present free will exerts small, steady torque within inherited physical momentum ([[TH-12|Free Will as Pedalion Steering]]).
+Human agency sits outside the false choice between magical unconstrained willpower and passive fatalism. Like a driver bringing a thirty-ton rig down a wet mountain pass using engine compression braking and calm two-degree corrections—or a helmsman turning a storm-driven ship through a tiny rudder in James 3:4—present [[TH-12|free will operates as rudder steering]], exerting small, steady torque within inherited physical momentum.
 
 Two practical levers stabilize that steering:
 - **Voluntary Burden-Bearing:** Locking the leading head onto real family, union, and parish obligations uses weight to resist drift.
@@ -33,7 +33,7 @@ Two practical levers stabilize that steering:
 
 ## 3. Single-Lane Collapse and Baptismal Continuity (`Romans 6:4`)
 
-Reality does not branch into comforting parallel universes where mistakes are refunded elsewhere. As established in *Volume II*, Chapter 12 ([[AX-07|Continuity as Truth]]), mutually exclusive preparations exist embodied in real bodies and plans until convergence forces one outcome onto the ground ([[AX-20|Two Football Teams Parable]]).
+Reality does not branch into comforting parallel universes where mistakes are refunded elsewhere. As established in *Volume II*, Chapter 12 on [[AX-07|continuity as truth]], mutually exclusive preparations exist embodied in real bodies and plans until convergence forces one outcome onto the ground—the exact collision modeled in [[AX-20|the two football teams parable]].
 
 That same single-lane law governs Christian rebirth (`Rom 6:4`). Baptismal rupture breaks divided ego loyalties without ever erasing physical continuity or manufacturing a fake clean tail. The same hands, neighborhood ties, and unpaid obligations walk forward into concrete restitution and newness of life.
 

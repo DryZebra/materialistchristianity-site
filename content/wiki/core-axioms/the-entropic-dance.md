@@ -100,7 +100,7 @@ A spectator cosmology watches energy cycle from the sidelines; Materialist Chris
 | 15 | ἐνέργειαν | ἐνέργεια | *energeia* — *"effectual working / active energy expenditure"* | Noun Acc Sg Fem |
 | 27 | οἰκοδομὴν | οἰκοδομή | *oikodomē* — *"edifying / structural building up"* | Noun Acc Sg Fem |
 
-See also **Genesis 1:2** (active Spirit brooding over passive *tohu wabohu* under [[SC-01|Creation Environmental Standardization]]) and **Romans 8:20** (creation subjected to decay *mataiotēs* in active forward hope).
+See also **Genesis 1:2**, where the active Spirit broods over unformed waste under [[SC-01|creation environmental standardization]], and **Romans 8:20**, where creation is subjected to decay in active forward hope.
 
 ---
 

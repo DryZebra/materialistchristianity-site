@@ -7,10 +7,13 @@ export const metadata = {
 };
 
 export default function WikiIndexPage() {
+  const foundations = ALL_NODES.filter((n) => n.wing === "encyclopedia" && n.category === "foundations");
   const axioms = ALL_NODES.filter((n) => n.wing === "encyclopedia" && n.category === "core-axioms");
   const theology = ALL_NODES.filter((n) => n.wing === "encyclopedia" && n.category === "theology");
   const allWiki = readMarkdownInDir(["wiki"]);
-  const coreEssays = allWiki.filter((a) => a.category !== "reference-archive");
+  const coreEssays = allWiki.filter(
+    (a) => a.category !== "reference-archive" && a.category !== "foundations"
+  );
   const archiveEssays = allWiki.filter((a) => a.category === "reference-archive");
 
   return (
@@ -24,6 +27,35 @@ export default function WikiIndexPage() {
           Core axioms, theological doctrine, and plain-English mechanics indexed by dependency order.
         </p>
       </header>
+
+      {foundations.length > 0 && (
+        <section className="space-y-4">
+          <div className="space-y-1">
+            <h2 className="text-xl font-bold">
+              Foundational Position Essays: The Four Hard Questions ({foundations.length})
+            </h2>
+            <p className="text-sm" style={{ color: "var(--text-muted)" }}>
+              Direct synthesis essays answering why we use Materialism, methodological Atheism, scientific Communism, and humble Americanism—paired with primary-text historical studies in the{" "}
+              <Link href="/sources/" className="underline">
+                Sources
+              </Link>{" "}
+              wing.
+            </p>
+          </div>
+          <div className="grid sm:grid-cols-2 gap-3">
+            {foundations.map((n) => (
+              <Link key={n.id} href={getNodeUrl(n)} className="ref-card p-4 hover:border-current transition-colors block">
+                <div className="flex items-center justify-between text-xs font-mono mb-1" style={{ color: "var(--accent)" }}>
+                  <span>{n.id}</span>
+                  <span>FOUNDATIONAL ESSAY</span>
+                </div>
+                <h3 className="font-semibold text-sm">{n.title}</h3>
+                <p className="text-xs mt-1 line-clamp-2" style={{ color: "var(--text-muted)" }}>{n.summary}</p>
+              </Link>
+            ))}
+          </div>
+        </section>
+      )}
 
       <section className="space-y-4">
         <h2 className="text-xl font-bold">Core Axioms &amp; Mechanics ({axioms.length})</h2>

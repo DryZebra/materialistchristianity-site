@@ -9,7 +9,7 @@ target_node: "AX-22"
 
 # Book of Fractals: Distributed Dispositions & Base-Triangle Alignment
 
-Under *Volume II*, Chapter 7 ([[AX-22|The Fractal Theory of Self]]), a human life is never a rigid marble statue moving untouched from room to room. Just as a machinist swaps tooling, feed speed, and coolant when moving from soft aluminum to hardened steel, a person reorganizes behavioral patterns as social gravity shifts between the shop floor, the family kitchen, private solitude, and heated dispute.
+Under *Volume II*, Chapter 7 on [[AX-22|the fractal theory of self]], a human life is never a rigid marble statue moving untouched from room to room. Just as a machinist swaps tooling, feed speed, and coolant when moving from soft aluminum to hardened steel, a person reorganizes behavioral patterns as social gravity shifts between the shop floor, the family kitchen, private solitude, and heated dispute.
 
 ## 1. Self-Similar Slices and the Base Triangle
 
@@ -17,7 +17,7 @@ Early habits of fear, evasion, or honest endurance form a **base triangle** repe
 
 ## 2. Truing the Vise Against External Gauges
 
-You cannot square a milling vise by squinting at it from memory; you mount a **dial indicator** against a true spindle and tap the frame until the needle holds zero across the travel. Bringing fragmented sub-selves into one **Master Pie** requires honest relational mirrors ([[structural_reflection|Structural Reflection]]), plain breakroom accountability ([[AX-15|Proof = Our]]), and decisive covenant alignment under [[AX-07|Continuity as Truth (N=1)]].
+You cannot square a milling vise by squinting at it from memory; you mount a **dial indicator** against a true spindle and tap the frame until the needle holds zero across the travel. Bringing fragmented sub-selves into one **Master Pie** requires honest relational mirrors through [[structural_reflection|structural reflection]], plain breakroom accountability where [[AX-15|proof belongs to the working crew]], and decisive covenant alignment under [[AX-07|Continuity as Truth (N=1)]].
 
 ---
 

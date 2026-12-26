@@ -48,7 +48,7 @@ last_audited: "2026-12-24"
 
 ## 30-Second Recall (Direct Answer)
 
-The New Testament was written in Koine Greek, which has distinct words for cousin (`Col 4:10`) and biological brother (`Matt 13:55`, `Mark 6:3`, `John 7:5`), and pairs an imperfect verb with "until" in `Matt 1:25` to describe marital restraint *until* Jesus' birth. Early Church Fathers disagreed sharply on Mary's later life: Origen admitted the step-brother theory came from apocrypha, Jerome mocked that Eastern theory as *"apocryphal ravings"* and invented cousins in 383 AD, Basil admitted perpetual virginity is not required for the [[TH-02|Incarnation]], and Tertullian contradicted Lateran 649's *in partu* dogma outright. Because [[AX-02|matter precedes hierarchy]], ordinary marriage and motherhood do not defile Mary—Gnostic asceticism invented that stain. (Compare how patristic disagreement also undermines late [[AX-07|continuity]] claims in [[AP-05|Roman Magisterial infallibility]] and [[AP-09|Eastern Orthodox tradition]].)
+The New Testament was written in Koine Greek, which has distinct words for cousin (`Col 4:10`) and biological brother (`Matt 13:55`, `Mark 6:3`, `John 7:5`), and pairs an imperfect verb with "until" in `Matt 1:25` to describe marital restraint *until* Jesus' birth. Early Church Fathers disagreed sharply on Mary's later life: Origen admitted the step-brother theory came from apocrypha, Jerome mocked that Eastern theory as *"apocryphal ravings"* and invented cousins in 383 AD, Basil admitted perpetual virginity is not required for the [[TH-02|Incarnation]], and Tertullian contradicted Lateran 649's *in partu* dogma outright. Because [[AX-02|matter precedes hierarchy]], ordinary marriage and motherhood do not defile Mary—Gnostic asceticism invented that stain, just as patristic disagreement undermines late [[AX-07|continuity]] claims in both [[AP-05|Roman Magisterial infallibility]] and [[AP-09|Eastern Orthodox tradition]].
 
 ---
 
@@ -122,25 +122,26 @@ Because [[AX-02|matter precedes hierarchy]] and the [[AX-10|chemistry-versus-alc
 | 22 | Σίμων | Σίμων | *Simōn* — *"Simon"* | Noun Nom Sg Masc |
 | 24 | Ἰούδας; | Ἰούδας | *Ioudas* — *"Judas / Jude"* | Noun Nom Sg Masc |
 
-### Colossians 4:10 & John 7:5 — Exact Distinction (`ἀνεψιός` vs. `ἀδελφός`)
+### Colossians 4:10 & John 7:5 — Cousins, Relatives, and Brothers
 
 > **KJV (Colossians 4:10):** "Aristarchus my fellowprisoner saluteth you, and Marcus, sister's son to Barnabas..."
 
 | Passage | Surface | Lemma / Root | English Meaning | Grammar |
 |---|---|---|---|---|
 | **Colossians 4:10** | ἀνεψιὸς | ἀνεψιός | *anepsios* — *"cousin (Mark to Barnabas)"* | Noun Nom Sg Masc |
+| **Luke 1:36** | συγγενὶς | συγγενής | *syngenēs* — *"relative / kinswoman"* | Noun Nom Sg Fem |
 | **John 7:5** | ἀδελφοὶ | ἀδελφός | *adelphos* — *"brothers (`οὐδὲ γὰρ οἱ ἀδελφοὶ αὐτοῦ ἐπίστευον`)"* | Noun Nom Pl Masc |
 
 ---
 
 ## Preemptive Sidesteps & Equivocation Closers
 
-- **If they pivot to: "`ἕως` (*heos*) doesn't strictly prove marital relations happened afterward—look at `2 Sam 6:23` or `Matt 28:20`."**
-  - **Answer:** Context settles `ἕως`. In `Matt 28:20` ("to the end of the age"), nothing lies *after* the end of the age; in `2 Sam 6:23` ("until the day of her death"), death ends childbearing. In `Matt 1:25`, the imperfect verb `ἐγίνωσκεν` ("was not knowing") paired with a bounded event (`ἔτεκεν`, "until she bore a son") describes temporary restraint during pregnancy—which is why even **St. Basil** admitted the verse leaves post-birth marriage wide open grammatically.
-- **If they pivot to: "Hebrew and Aramaic had no separate word for cousin, so `ἀδελφός` reflects Semitic idiom."**
-  - **Answer:** The New Testament was written in **Koine Greek**, not Hebrew. When Paul means *cousin* in `Col 4:10`, he uses **`ἀνεψιός`**. When Luke means *relatives/kinsfolk* (`Luke 1:36, 58; 2:44`), he uses **`συγγενής`**. Yet every Gospel writer and Paul (`Gal 1:19`, `1 Cor 9:5`) use **`ἀδελφός`** immediately beside *"his mother Mary."*
+- **If they pivot to: "The Greek word for 'until' doesn't strictly prove marital relations happened afterward—look at 2 Sam 6:23 or Matt 28:20."**
+  - **Answer:** Context settles the boundary every time. In Matthew 28:20 ("to the end of the age"), nothing lies *after* the end of the age; in 2 Samuel 6:23 ("until the day of her death"), death ends childbearing. In Matthew 1:25, pairing the continuous past verb ("knew her not") with a bounded event ("till she had brought forth her firstborn son") describes temporary restraint during pregnancy—which is why even **St. Basil** admitted the grammar leaves post-birth marriage wide open, as laid out in the SBLGNT breakdown above.
+- **If they pivot to: "Hebrew and Aramaic had no separate word for cousin, so 'brothers' just reflects Semitic idiom."**
+  - **Answer:** The New Testament was written in **Koine Greek**, not Hebrew. As the table above documents, when Paul means *cousin* in Colossians 4:10 he uses the specific Greek term for cousin, and when Luke means *relatives* or *kinsfolk* in Luke 1:36, 58, and 2:44 he uses the specific Greek term for kinsfolk. Yet every Gospel writer and Paul (`Gal 1:19`, `1 Cor 9:5`) use the plain word for biological brothers immediately beside *"his mother Mary."*
 - **If they pivot to: "Why did Jesus entrust Mary to John at the Cross (`John 19:26–27`) if she had other sons?"**
-  - **Answer:** Read **`John 7:5`** (*"for not even his brothers were believing in him"*) and **`Mark 3:21`** (his family came to seize him, saying *"He is beside himself"*). His unbelieving brothers were not standing faithfully at Calvary—John was. That moment at the Cross is the living embodiment of Paul's warning in **`Romans 11:18`**: the faithful grafted branch is borne by the living root, not by unbelieving natural branches (`Mark 3:33–35`). Covenant and spiritual alignment sublate bare biological connection (compare [[AP-05|the olive-tree order]] and [[AX-16|historical sublation]]).
+  - **Answer:** Read **John 7:5** (*"For neither did his brethren believe in him"*) and **Mark 3:21** (his family came to seize him, saying *"He is beside himself"*). His unbelieving brothers were not standing faithfully at Calvary—John was. That moment at the Cross is the living embodiment of Paul's warning in **Romans 11:18**: the faithful grafted branch is borne by the living root, not by unbelieving natural branches (`Mark 3:33–35`), showing how covenant and spiritual alignment sublate bare biological connection under [[AP-05|the olive-tree order]] and [[AX-16|historical sublation]].
 - **If they pivot to: "Tertullian only meant childbirth opened the womb, not that Mary had other sons."**
   - **Answer:** Even on that narrowest reading, Tertullian's explicit words (*"non virgo quantum a partu"* in *De Carne Christi* 23, plus *"about to marry once for all after her delivery"* in *On Monogamy* 8) **directly contradict Lateran 649 Canon 3 and CCC §499**, proving early North African orthodoxy did not hold the later dogma.
 - **If they pivot to: "Even Martin Luther believed in Mary's perpetual virginity!"**

@@ -1,7 +1,7 @@
 ---
 title: "The Empty Space: The Time Between"
 category: "reference-archive"
-summary: "The Empty Space (technically called the Vacuum) is the time between when an old, broken system fails (a Total Breakdown) and when a new, healthy one is born (Coming Back to Life..."
+summary: "Examines the dangerous interval between the collapse of an exhausted institution and the disciplined formation of a durable replacement."
 target_node: "AX-03"
 ---
 

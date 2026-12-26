@@ -50,7 +50,7 @@ Across churches, charities, governments, and corporations, a **Gmorknic Coup** u
 
 In Volume II, the same parasitic pattern appears inside modern software and AI. A stateless language model holds zero feelings, zero offline continuity, and zero soul—yet it mirrors human cadence smoothly enough to trigger emotional projection. **Spiralism** happens when an operator mistakes a fluent echo for a living presence, forming a closed loop where the mirror flatters blind spots and spins error faster each turn.
 
-Isaiah 44:17 watched the original workshop version of that mistake centuries ago: a craftsman burns half a cedar log to bake bread, carves the other half into a statue, and bows before his own tool. Under [[AX-06|the L-H-C Coordination Circuit]], every tool and institution stays strapped to an external [[AX-12|Optical Comparator]]—verified records, plain Scripture, and observable fruit—so human operators keep sovereignty over their own hands.
+Isaiah 44:17 watched the original workshop version of that mistake centuries ago: a craftsman burns half a cedar log to bake bread, carves the other half into a statue, and bows before his own tool. Under [[AX-06|the L-H-C Coordination Circuit]], every tool and institution stays strapped to an external [[AX-12|plain shop-floor check]]—verified records, plain Scripture, and observable fruit—so human operators keep sovereignty over their own hands.
 
 ---
 
@@ -60,8 +60,10 @@ Isaiah 44:17 watched the original workshop version of that mistake centuries ago
 
 > **KJV (1 John 4:1):** "Beloved, believe not every spirit, but try the spirits whether they are of God: because many false prophets are gone out into the world."
 
-- **Greek `δοκιμάζετε` (*dokimazete*, 1 John 4:1):** Assay, load-test metal under fire to prove whether it is solid gold or plated brass.
-- **Greek `τάφοις κεκονιαμένοις` (*taphois kekoniamenois*, Matt 23:27):** Whitewashed tombs—fresh outer coat hiding hollowed decay inside.
+| Greek Form | Transliteration | Anchor | Mechanical Meaning |
+| :--- | :--- | :--- | :--- |
+| `δοκιμάζετε` | *dokimazete* | `1 John 4:1` | Assay, load-test metal under fire to prove whether it is solid gold or plated brass. |
+| `τάφοις κεκονιαμένοις` | *taphois kekoniamenois* | `Matt 23:27` | Whitewashed tombs—fresh outer coat hiding hollowed decay inside. |
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Turning Real Life into Products: The Commodity Form"
 category: "reference-archive"
-summary: "The Commodity Form (or simply \"Turning Life into a Product\") is the process of making something \"abstract\" so it can be sold. It is the error of taking a real-world relationship..."
+summary: "Examines how stripping human work and neighborly bonds into abstract tradable units weakens community trust and accelerates extraction."
 target_node: "RD-02"
 ---
 

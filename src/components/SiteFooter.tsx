@@ -30,6 +30,7 @@ export default function SiteFooter() {
           <Link href="/wiki/" className="hover:underline">Encyclopedia</Link>
           <Link href="/apologetics/" className="hover:underline">Apologetics</Link>
           <Link href="/scripture/" className="hover:underline">Scripture</Link>
+          <Link href="/sources/" className="hover:underline">Sources</Link>
           <Link href="/redneck-dictatorship/" className="hover:underline">Redneck Dictatorship</Link>
           <Link href="/desk/" className="hover:underline">Study Desk</Link>
           <Link href="/search/" className="hover:underline">Search</Link>

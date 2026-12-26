@@ -68,7 +68,7 @@ Israel's prophets ran the same material diagnostics on extractive economies:
 ### 5. No Elsewhere, Single Speech & Bodily Continuity (Vol II, §12.5)
 Standing in an intellectual "corridor of comparison" treating live moral structures as shelf items is an illusion—there is no elsewhere. A machinist turning an alloy-steel shaft to `1.500" ± 0.001"` on a lathe cannot philosophically evaluate 600 RPM alongside 1,200 RPM while the carriage is engaged: once carbide touches steel, chips fly and unchosen cuts cease to exist.
 
-This same `N=1` law grounds public [[TH-03|Resurrection witness]] against [[AP-02|textual-corruption claims]], sustains [[AX-08|shared aquifer trust]] and [[AX-09|the Christian substrate]], exposes institutional gaps after [[AX-19|historical rupture]] (such as [[AP-05|monopoly magisterial claims]]), and governs **baptismal rebirth (`Rom 6:4`)**. Paired with [[AX-22|the fractal theory of self]], rebirth breaks fractured ego loyalties without ever erasing physical history: the same hands, debts, and neighborhood relationships walk forward in real restitution.
+This same `N=1` law grounds public [[TH-03|Resurrection witness]] against [[AP-02|textual-corruption claims]], sustains [[AX-08|shared aquifer trust]] and [[AX-09|the Christian substrate]], exposes institutional gaps after [[AX-19|historical rupture]]—including [[AP-05|monopoly magisterial claims]]—and governs **baptismal rebirth (`Rom 6:4`)**. Paired with [[AX-22|the fractal theory of self]], rebirth breaks fractured ego loyalties without ever erasing physical history: the same hands, debts, and neighborhood relationships walk forward in real restitution.
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Genesis 24 — 27: Protocol Inheritance"
 category: "reference-archive"
-summary: "This cycle documents the Maintenance Phase of the Abrahamic Protocol. It defines the survival requirement of protecting the \"Software\" (The Blessing) from the entropic pull of i..."
+summary: "Examines Genesis 24 through 27 on household succession, showing how birthright and covenant blessing endure or fracture under short-term appetite."
 target_node: "AX-08"
 ---
 

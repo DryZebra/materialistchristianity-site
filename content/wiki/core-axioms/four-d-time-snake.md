@@ -46,7 +46,7 @@ Human character breaks the exact same way:
 - **Momentum of Consequence:** A wall built stays standing; a faulty breaker installed in a house connects the worker's hand to the fire five years later regardless of how much personal growth the worker claims in the meantime. Splicing excuses away from past betrayal violates [[AX-07|continuity as truth]] and guarantees thermal failure under load.
 
 ### 2. Steering the Head: Free Will Within Necessity (Vol II, §10.2)
-Materialist mechanics rejects both radical idealist free will (the myth that the mind can jump physical rails at will) and passive fatalism (the excuse of [[AP-03|hard determinism]] that a worker is merely a passenger). Agency is **directional steering within necessity**.
+Materialist mechanics rejects both radical idealist free will—the myth that the mind can jump physical rails at will—and passive fatalism, the excuse of [[AP-03|hard determinism]] that a worker is merely a passenger. Agency is **directional steering within necessity**.
 
 Picture hauling a thirty-ton semi-truck down a wet, winding mountain grade. Gravity pulls the rig downhill (`F_g = m · g · sin(θ)`), carrying massive momentum (`p = m · v`). Locking the brakes drops the tires from static friction (`μ_s`) into a kinetic skid (`μ_k`). Riding the service brakes heats the cast-iron drums until they expand away from the shoes and vaporize the pad resins into a lubricating gas—catastrophic **brake fade**. The driver survives by downshifting at proper RPM, running the **Jake brake** (opening exhaust valves near top dead center to turn the diesel engine into an air compressor), and making calm two-degree corrections at the wheel. Over ten miles, those small, disciplined inputs separate a safe arrival from a fireball.
 
