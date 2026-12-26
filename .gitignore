@@ -10,6 +10,11 @@ out/
 .DS_Store
 source_dissection_waveform.json
 reference_expansion_waveform.json
+alignment_waveform.json
+cathedral_time_snake.json
+*_waveform.json
+WILLIAM_BOOT.md
+tsconfig.tsbuildinfo
 
 # Forensic Artifacts & Clutter
 *.docx

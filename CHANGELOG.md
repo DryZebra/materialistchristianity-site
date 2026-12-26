@@ -10,7 +10,7 @@
 ## [2026-12-24] - Waves A1–A6 Book-Anchored Alignment, Scripture 12/12 & Historical Grounding
 ### Added & Completed (Published Graph Nodes: 55 → 58 / 91 | Core Axioms 23/23 | Theology 15/15 | Scripture 12/12)
 - **Scripture Workbench 12/12 Complete (`SC-01`–`SC-12`)**: Upgraded `SC-03` (`Exodus 5`) to full 4-Wall OSHB/SBLGNT format and published `SC-10` (`John 1:1–14 — Logos Became Flesh`), `SC-11` (`Romans 6–8 — Slavery, Law & Creation Groaning`), and `SC-12` (`Philippians 3:13–14 — Pressing Toward the Skopos`).
-- **Second-Pass Alignment Waveform (`A1`–`A6` Complete)**: Re-ingested exact Volume I & II book chapters ahead of every wave (`alignment_waveform.json`) and aligned core axioms, Scripture workbench, Catholic apologetics (`AP-05`, `AP-23`), Redneck Dictatorship (`RD-00`–`RD-03`), and the entire extended reference archive.
+- **Second-Pass Alignment (`A1`–`A6` Complete)**: Re-ingested exact Volume I & II book chapters ahead of every wave and aligned core axioms, Scripture workbench, Catholic apologetics (`AP-05`, `AP-23`), Redneck Dictatorship (`RD-00`–`RD-03`), and the entire extended reference archive.
 - **Historical & Scriptural Grounding Standard**: Rebalanced online living editions (including Volume I & II online chapters) toward documented peaceful American working-class, Christian, agrarian, cooperative, and labor history alongside Scripture, eliminating ungrounded prescriptive lists and legacy `"globalist"` / reductionist filler.
 - **Reference Archive Triage & Redirects**: Retired redundant/thin duplicate stubs and legacy `vanguard-*` drafts with preserved alias redirects in `src/lib/markdown.ts`, repaired all legacy raw `/wiki/` links into resolved `[[wikilinks]]`, and elevated high-link archive keepers (`122` reference-archive files; `0` unresolved wikilinks; `0` broken hrefs).
 
@@ -22,7 +22,7 @@
 
 ## [2026-12-24] - Privacy & Local-Path Scrub
 ### Cleaned
-- Scrubbed all local machine paths, OS usernames, and internal workstation references from `README.md`, `WILLIAM_BOOT.md`, `CHANGELOG.md`, and `public/llms.txt`.
+- Scrubbed all local machine paths, OS usernames, and internal workstation references from `README.md`, `CHANGELOG.md`, and `public/llms.txt`.
 - Hardened the local pre-push audit script to block local machine paths, OS usernames, raw email addresses, phone numbers, and street addresses across all git-tracked files.
 
 ## [2026-12-24] - Cathedral Waves 0–7 (Full Volume I & II Ingestion)
