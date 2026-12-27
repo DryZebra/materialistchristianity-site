@@ -16,9 +16,11 @@
       "category": "core-axioms",
       "status": "published",
       "priority": 1,
-      "summary": "Christianity grounded in physical survival, embodied labor, and unbroken historical continuity inside one consequential world.",
+      "summary": "Christianity analyzed as an objective system of physical survival, embodied labor, and unbroken historical continuity inside one consequential reality.",
       "book_refs": [
-        "Vol I, Ch. 1",
+        "Vol I, Preface",
+        "Vol I, Ch. 01",
+        "Vol I, Ch. 02",
         "Vol II, Ch. 01-02"
       ],
       "scripture_anchors": [
@@ -30,7 +32,10 @@
       "related": [
         "AX-02",
         "AX-10",
-        "TH-01"
+        "AX-11",
+        "TH-01",
+        "SRC-13",
+        "SRC-14"
       ],
       "grammatical_kind": "framework_noun"
     },
@@ -42,9 +47,10 @@
       "category": "core-axioms",
       "status": "published",
       "priority": 1,
-      "summary": "Physical production, bread, and survival load come before titles, desks, or institutional rank.",
+      "summary": "Physical production, thermodynamic motion, and biological survival exist prior to institutional titles, administrative decrees, and social rank.",
       "book_refs": [
-        "Vol I, Ch. 2",
+        "Vol I, Ch. 02",
+        "Vol I, Ch. 04",
         "Vol II, Ch. 02"
       ],
       "scripture_anchors": [
@@ -57,8 +63,11 @@
         "AX-01"
       ],
       "related": [
+        "AX-11",
+        "AX-17",
         "RD-01",
-        "SC-01"
+        "SC-01",
+        "SRC-13"
       ],
       "grammatical_kind": "clause_maxim"
     },
@@ -124,20 +133,34 @@
       "category": "core-axioms",
       "status": "published",
       "priority": 1,
-      "summary": "Living order is maintained only by continuous thermodynamic work against decay, never by static preservation.",
+      "summary": "The early thermodynamic framework mapping asymmetric light against entropic decay, subsequently refined out of solitary heroic imagery into collective physical labor and conscious structural maintenance.",
       "book_refs": [
+        "Vol I, Ch. 02",
+        "Vol I, Ch. 04",
         "Vol II, Ch. 11"
       ],
       "scripture_anchors": [
         "Gen 1:2",
-        "Rom 8:20"
+        "Rom 8:20",
+        "1 John 1:5-7",
+        "Eph 4:16",
+        "Matt 25:25",
+        "2 Thess 3:10"
       ],
       "prerequisites": [
         "AX-02"
       ],
       "related": [
+        "AX-03",
+        "AX-09",
         "AX-14",
-        "TH-14"
+        "AX-18",
+        "AX-23",
+        "TH-14",
+        "SC-01",
+        "SC-05",
+        "SRC-15",
+        "SRC-17"
       ],
       "grammatical_kind": "mechanism_noun"
     },
@@ -282,8 +305,11 @@
       "category": "core-axioms",
       "status": "published",
       "priority": 2,
-      "summary": "Reality comprises physical Objects, biological Subjects, and real relational Sub-Objects (covenants, shop trust, social gravity).",
+      "summary": "Triadic classification of concrete reality into physical Objects, biological Subjects, and relational Sub-Objects—accounting for money, law, constitutions, covenants, institutional decay, and structural maintenance.",
       "book_refs": [
+        "Vol I, Ch. 01",
+        "Vol I, Ch. 03",
+        "Vol I, Ch. 06",
         "Vol II, Ch. 08-09"
       ],
       "scripture_anchors": [
@@ -297,6 +323,9 @@
       ],
       "related": [
         "AP-17",
+        "SRC-13",
+        "SRC-14",
+        "SRC-19",
         "TH-15"
       ],
       "grammatical_kind": "mechanism_noun"
@@ -334,12 +363,16 @@
       "category": "core-axioms",
       "status": "published",
       "priority": 1,
-      "summary": "Why stateless mirrors counterfeit presence when unchecked, and how human grounding prevents instrumental capture.",
+      "summary": "How repeated sacrifice charges physical forms with Sub-Object Resonance, how the four-part taxonomy distinguishes durable fault-line symbols from perishable branding, how Gmorknicity hijacks hollowed vessels, and how anti-animism blocks mirror capture in software.",
       "book_refs": [
-        "Vol II, Ch. 04, 18"
+        "Vol I, Ch. 06",
+        "Vol II, Ch. 04",
+        "Vol II, Ch. 18"
       ],
       "scripture_anchors": [
         "Isa 44:17",
+        "Matt 23:27",
+        "Luke 9:60",
         "1John 4:1"
       ],
       "prerequisites": [
@@ -347,8 +380,17 @@
         "AX-12"
       ],
       "related": [
+        "AX-02",
+        "AX-07",
+        "AX-09",
+        "AX-11",
+        "AX-14",
+        "TH-04",
         "TH-09",
-        "TH-13"
+        "TH-13",
+        "SRC-13",
+        "SRC-15",
+        "SRC-17"
       ],
       "grammatical_kind": "mechanism_noun"
     },
@@ -386,22 +428,31 @@
       "category": "core-axioms",
       "status": "published",
       "priority": 2,
-      "summary": "Every claim must survive plain-spoken inspection by working tradesmen without boardroom jargon or academic fog.",
+      "summary": "Empirical verification occurs collectively through shared contact with physical resistance (\"Proof = Our\"), requiring every doctrinal or political proposition to survive plain-spoken inspection among working witnesses.",
       "book_refs": [
-        "Vol II, Ch. 01",
-        "Vol III, Ch. 16"
+        "Vol I, Ch. 04",
+        "Vol II, Ch. 08",
+        "Vol II, Ch. 09"
       ],
       "scripture_anchors": [
+        "Deut 19:15",
         "Hab 2:2",
-        "Matt 11:25",
+        "Matt 18:16",
+        "Matt 18:19-20",
         "1Cor 14:9"
       ],
       "prerequisites": [
         "AX-02"
       ],
       "related": [
+        "AX-06",
+        "AX-07",
+        "AX-08",
+        "AX-22",
         "RD-09",
-        "RD-16"
+        "RD-16",
+        "SRC-15",
+        "SRC-17"
       ],
       "grammatical_kind": "mechanism_noun"
     },
@@ -584,10 +635,12 @@
       "category": "core-axioms",
       "grammatical_kind": "mechanism_noun",
       "status": "published",
-      "summary": "Contextual primary quotes from Marx, Engels, Lenin, and Mao unpacked through Materialist Christianity as objective shop-floor and social coordination mechanics.",
+      "summary": "Contextual primary quotes from Marx, Mao, and Lenin showing why physical production constrains legal and religious institutions—and why Materialist Christianity corrects secular Marxism's blind spot.",
       "book_refs": [
         "Vol I, Ch. 03",
-        "Vol III, Ch. 01-03"
+        "Vol I, Ch. 04",
+        "Vol I, Ch. 05",
+        "Vol I, Ch. 09"
       ],
       "scripture_anchors": [
         "Exod 5:7",
@@ -602,7 +655,11 @@
         "AX-16",
         "AP-19",
         "AP-20",
-        "RD-00"
+        "RD-00",
+        "SRC-08",
+        "SRC-13",
+        "SRC-14",
+        "SRC-24"
       ]
     },
     {
@@ -613,18 +670,20 @@
       "category": "core-axioms",
       "grammatical_kind": "mechanism_noun",
       "status": "published",
-      "summary": "Primary-source breakdown of sublation and the negation of the negation (Hegel, Engels, Lenin alongside Christ fulfilling the Law and Paul's olive tree) as an objective historical mechanism.",
+      "summary": "Historical fulfillment does not erase its origin—like a barley seed dying into a tenfold stalk or an oak sublating its sapling, it cancels partial forms while preserving their living matter.",
       "book_refs": [
+        "Vol I, Ch. 10",
+        "Vol I, Ch. 11",
         "Vol II, Ch. 12"
       ],
       "scripture_anchors": [
         "Isa 55:10",
         "Matt 5:17",
-        "John 12:24",
-        "Rom 11:18",
         "Matt 13:8",
         "Matt 13:13",
-        "Matt 13:15"
+        "Matt 13:15",
+        "John 12:24",
+        "Rom 11:18"
       ],
       "prerequisites": [
         "AX-01",
@@ -634,7 +693,11 @@
       "related": [
         "AP-05",
         "AP-19",
-        "AX-17"
+        "AX-17",
+        "AX-19",
+        "SRC-08",
+        "SRC-13",
+        "SRC-14"
       ]
     },
     {
@@ -645,22 +708,32 @@
       "category": "theology",
       "status": "published",
       "priority": 1,
-      "summary": "Sovereignty grounded in the real source and ruler of the physical timeline rather than arbitrary caprice.",
+      "summary": "Divine sovereignty analyzed as invariant lawful order governing physical continuity and historical consequence—distinct from pagan caprice, pantheistic Christian Materialism, and mere verbal assent.",
       "book_refs": [
-        "Vol I, Ch. 2",
+        "Vol I, Ch. 02",
+        "Vol II, Ch. 01",
+        "Vol II, Ch. 14",
         "Vol II, Ch. 17"
       ],
       "scripture_anchors": [
         "Gen 1:1",
-        "Isa 46:10"
+        "Prov 25:2",
+        "Isa 46:10",
+        "Jas 2:19"
       ],
       "prerequisites": [
         "AX-01",
         "AX-04"
       ],
       "related": [
+        "AX-02",
+        "AX-10",
+        "SC-01",
+        "SC-06",
+        "TH-02",
         "AP-01",
-        "AP-03"
+        "AP-03",
+        "SRC-08"
       ],
       "grammatical_kind": "doctrine_noun"
     },
@@ -727,12 +800,14 @@
       "category": "theology",
       "status": "published",
       "priority": 1,
-      "summary": "Hamartia means missing the physical mark—causing structural breakdown, debt, and relational rupture.",
+      "summary": "Structural analysis of sin as measurable deviation from survival-preserving labor—tracing how premature institutional freezing, hollowed capture, and ritualized obedience compound downstream into material collapse.",
       "book_refs": [
-        "Vol I, Ch. 3",
+        "Vol I, Ch. 03",
+        "Vol I, Ch. 04",
         "Vol II, Ch. 10"
       ],
       "scripture_anchors": [
+        "Gen 4:7",
         "Rom 3:23",
         "Jas 1:15"
       ],
@@ -741,8 +816,14 @@
         "AX-04"
       ],
       "related": [
+        "AX-02",
+        "AX-07",
+        "AX-13",
         "TH-05",
-        "AP-15"
+        "TH-06",
+        "AP-15",
+        "RD-02",
+        "SRC-13"
       ],
       "grammatical_kind": "doctrine_noun"
     },
@@ -754,12 +835,14 @@
       "category": "theology",
       "status": "published",
       "priority": 2,
-      "summary": "Pardon that cancels extractive debt loops while demanding honest continuity and behavioral repair.",
+      "summary": "Structural analysis of trust as deferred-motion infrastructure, the distinction between betrayal and theft, counterfeit versus real trust under contradiction, and biblical debt cancellation that restores coordination without erasing history.",
       "book_refs": [
-        "Vol I, Ch. 6",
+        "Vol I, Ch. 05",
+        "Vol I, Ch. 06",
         "Vol II, Ch. 12"
       ],
       "scripture_anchors": [
+        "Lev 25:10",
         "Matt 6:12",
         "Matt 18:27"
       ],
@@ -768,8 +851,14 @@
         "AX-07"
       ],
       "related": [
+        "AX-03",
+        "AX-09",
+        "AX-11",
+        "AX-13",
         "TH-06",
-        "AP-04"
+        "TH-07",
+        "AP-04",
+        "SRC-17"
       ],
       "grammatical_kind": "doctrine_noun"
     },
@@ -1041,12 +1130,16 @@
       "category": "old-testament",
       "status": "published",
       "priority": 1,
-      "summary": "Creation narrated as disciplined ordering of land, boundaries, work rhythm, and rest.",
+      "summary": "Genesis 1:1–2:3 analyzed as physical environmental standardization—establishing bounded habitats, lawful self-reproducing cycles, and a mandatory 14% weekly labor-extraction limit before any throne or bureaucracy exists.",
       "book_refs": [
-        "Vol II, Ch. 04"
+        "Vol I, Ch. 01",
+        "Vol I, Ch. 02",
+        "Vol II, Ch. 04",
+        "Vol II, Ch. 14"
       ],
       "scripture_anchors": [
         "Gen 1:1",
+        "Gen 1:11",
         "Gen 2:2",
         "Matt 19:4"
       ],
@@ -1055,7 +1148,10 @@
       ],
       "related": [
         "AX-02",
-        "TH-13",
+        "SC-02",
+        "SC-06",
+        "TH-01",
+        "TH-09",
         "AP-14"
       ],
       "grammatical_kind": "scripture_passage"
@@ -1068,12 +1164,15 @@
       "category": "old-testament",
       "status": "published",
       "priority": 2,
-      "summary": "Rupture of trust, survival toil, first bloodshed, and centralized tower monopoly.",
+      "summary": "Structural analysis of Genesis 3–11 showing how broken trust converts ordered labor into high-friction toil, generates unconcealable historical violence, and culminates in centralized Babel tower monopoly.",
       "book_refs": [
+        "Vol I, Ch. 03",
+        "Vol I, Ch. 04",
         "Vol II, Ch. 15"
       ],
       "scripture_anchors": [
         "Gen 3:19",
+        "Gen 4:10",
         "Gen 11:4"
       ],
       "prerequisites": [
@@ -1081,7 +1180,12 @@
         "AX-02"
       ],
       "related": [
+        "AX-03",
+        "AX-07",
         "TH-04",
+        "TH-13",
+        "TH-15",
+        "SC-04",
         "RD-01"
       ],
       "grammatical_kind": "scripture_passage"
@@ -1094,22 +1198,38 @@
       "category": "old-testament",
       "status": "published",
       "priority": 1,
-      "summary": "Cutting straw while demanding identical brick quotas exposes the timeless mechanics of imperial labor extraction.",
+      "summary": "Pharaoh cutting straw supplies while keeping daily brick quotas fixed is humanity's oldest documented industrial speed-up—separating command from material inputs and branding exhausted workers idle.",
       "book_refs": [
-        "Vol I, Ch. 3",
-        "Vol II, Ch. 15"
+        "Vol I, Ch. 03",
+        "Vol I, Ch. 07",
+        "Vol I, Ch. 08",
+        "Vol II, Ch. 14",
+        "Vol II, Ch. 15",
+        "Vol II, Ch. 16"
       ],
       "scripture_anchors": [
         "Exod 5:7",
         "Exod 5:8",
+        "Exod 5:18",
         "Jas 5:4"
       ],
       "prerequisites": [
         "AX-02"
       ],
       "related": [
+        "AX-09",
+        "AX-17",
+        "AX-19",
+        "AX-21",
+        "TH-08",
+        "SC-04",
+        "SC-08",
         "RD-01",
-        "AP-21"
+        "RD-02",
+        "AP-19",
+        "AP-21",
+        "SRC-01",
+        "SRC-13"
       ],
       "grammatical_kind": "scripture_passage"
     },
@@ -1121,21 +1241,39 @@
       "category": "old-testament",
       "status": "published",
       "priority": 2,
-      "summary": "God rejects temple song when landlords trample grain-producers and rig balances.",
+      "summary": "Structural analysis of Amos 5: prophetic rejection of elaborate temple ritual paired with grain-rent exaction, bribed courts at the city gate, and seasonal spectacle replacing continuous institutional justice.",
       "book_refs": [
-        "Vol I, Ch. 4",
-        "Vol III, Ch. 01"
+        "Vol I, Ch. 04",
+        "Vol I, Ch. 07",
+        "Vol I, Ch. 09"
       ],
       "scripture_anchors": [
         "Amos 5:11",
+        "Amos 5:12",
+        "Amos 5:21",
+        "Amos 5:23",
         "Amos 5:24"
       ],
       "prerequisites": [
         "TH-10"
       ],
       "related": [
+        "AX-02",
+        "AX-03",
+        "AX-07",
+        "AX-09",
+        "AX-13",
+        "TH-04",
+        "TH-07",
+        "TH-11",
+        "SC-03",
+        "SC-05",
+        "SC-08",
         "AP-17",
-        "RD-01"
+        "RD-01",
+        "RD-02",
+        "SRC-13",
+        "SRC-15"
       ],
       "grammatical_kind": "scripture_passage"
     },
@@ -1863,14 +2001,15 @@
       "category": "political-economic",
       "status": "published",
       "priority": 3,
-      "summary": "Agreeing that empire-captured religion drugs workers while proving real Christian continuity built working-class resilience.",
+      "summary": "Primary-source assessment concurring with Karl Marx's 1844 critique of empire-captured religion while demonstrating from Soviet collapse and American labor history that unredacted Christian covenant sustains producer resistance rather than sedation.",
       "book_refs": [
-        "Vol II, Ch. 14-15",
-        "Vol III, Ch. 02"
+        "Vol II, Ch. 14",
+        "Vol II, Ch. 15"
       ],
       "scripture_anchors": [
         "Matt 7:24",
-        "Acts 2:44"
+        "Acts 2:44",
+        "Jas 5:4"
       ],
       "prerequisites": [
         "AX-09",
@@ -1881,8 +2020,12 @@
       "related": [
         "AP-12",
         "AP-20",
+        "SRC-06",
         "SRC-07",
-        "SRC-08"
+        "SRC-08",
+        "SRC-09",
+        "SRC-13",
+        "SRC-14"
       ],
       "grammatical_kind": "apologetics_position"
     },
@@ -2701,16 +2844,18 @@
       "category": "soviet-and-marxist-audit",
       "status": "published",
       "priority": 1,
-      "summary": "Joseph Stalin's February 4, 1931 address ('The Tasks of Business Executives') and September 1938 treatise (Dialectical and Historical Materialism): desk-bound 'paper management' versus shop-floor technical mastery, the ten-year industrial clock before 1941, geographical determinism, the organizing force of new social ideas, and the omission of Engels's 'negation of the negation' (sublation).",
+      "summary": "Primary-source analysis of Joseph Stalin's February 4, 1931 address ('The Tasks of Business Executives') and September 1938 treatise (Dialectical and Historical Materialism)—examining desk-bound paper management, compressed industrialization prior to 1941, the organizing force of new social ideas, the 1932–1938 domestic failure ledger, and the excision of Engels's negation of the negation.",
       "book_refs": [
         "Vol I, Ch. 03",
         "Vol II, Ch. 01",
         "Vol II, Ch. 14"
       ],
       "scripture_anchors": [
-        "Isa 5:8",
-        "Amos 5:11",
-        "Matt 22:21"
+        "1Thess 5:21",
+        "Prov 16:11",
+        "Matt 7:16",
+        "Rom 11:18",
+        "Hab 2:12"
       ],
       "prerequisites": [
         "SRC-06",
@@ -2718,9 +2863,13 @@
       ],
       "related": [
         "SRC-09",
+        "SRC-13",
+        "SRC-14",
         "AP-19",
-        "AX-17",
-        "SC-04"
+        "AX-09",
+        "AX-11",
+        "AX-16",
+        "AX-17"
       ],
       "grammatical_kind": "source_justification"
     },
@@ -2762,7 +2911,7 @@
       "category": "foundations",
       "status": "published",
       "priority": 1,
-      "summary": "Why Materialist Christianity rejects supernaturalist idealism in favor of a singular physical reality—showing from Genesis 2:7, Romans 8:9-11, Luke 22:42, and 1 John 4:2-3 that 'the Spirit dwelling in you' means concrete submission to objective reality outside self-interest.",
+      "summary": "Why Materialist Christianity rejects supernaturalist idealism in favor of a singular physical reality—showing from Genesis 2:7, Romans 8:9–11, Luke 22:42, and 1 John 4:2–3 that 'the Spirit dwelling in you' means concrete submission to objective reality outside self-interest.",
       "book_refs": [
         "Vol I, Ch. 01",
         "Vol I, Ch. 02",
@@ -2783,6 +2932,8 @@
       "related": [
         "FND-02",
         "FND-03",
+        "SRC-13",
+        "SRC-14",
         "TH-02",
         "TH-13",
         "SC-10"
@@ -2834,7 +2985,7 @@
       "category": "foundations",
       "status": "published",
       "priority": 1,
-      "summary": "Observing structural resonance—not sneaking ideology into church—between scientific social reproduction, 2 Thessalonians 3:6-16 with grace and mercy under Christ, the National Question, domestic-serving capital (old America, China, Russia), and American revolutionary republicanism.",
+      "summary": "Structural analysis of objective convergence between Marxism as a living science of social reproduction, 2 Thessalonians 3:6–16 bound by grace and mercy under Christ, the National Question, domestic-serving capital (early America, China, Russia), and American revolutionary republicanism.",
       "book_refs": [
         "Vol I, Ch. 11",
         "Vol II, Ch. 01",
@@ -2856,13 +3007,13 @@
         "SRC-07"
       ],
       "related": [
+        "FND-04",
         "SRC-13",
         "SRC-14",
         "SRC-15",
         "AP-19",
         "AP-20",
-        "AX-21",
-        "FND-04"
+        "AX-21"
       ],
       "grammatical_kind": "source_justification",
       "file_path": "content/wiki/foundations/why-communism.md"
@@ -2870,46 +3021,52 @@
     {
       "id": "SRC-13",
       "slug": "marx-and-engels-in-volumes-1-and-2",
-      "title": "Karl Marx & Friedrich Engels in Volumes I & II: Dead Labor, Historical Constraint & Surplus Value",
+      "title": "Karl Marx & Friedrich Engels (1844–1867): Dead Labor, Historical Constraint, and the Opium Context",
       "wing": "sources",
       "category": "soviet-and-marxist-audit",
-      "status": "stub",
+      "status": "published",
       "priority": 1,
-      "summary": "Primary-source verification of every Karl Marx and Friedrich Engels citation across Volumes I & II (Capital Vol. 1, The Eighteenth Brumaire, The German Ideology, Communist Manifesto)—separating verifiable labor-value mechanics from 19th-century secular assumptions.",
+      "summary": "Forensic primary-text audit of Karl Marx and Friedrich Engels across Materialist Christianity Volumes I and II—examining the 1844 Hegel critique, The Eighteenth Brumaire (1852), the 1859 Preface, Capital Volume I (1867), and Lincoln's 1861 congressional message to separate verified labor-value mechanics from nineteenth-century secularization forecasts.",
       "book_refs": [
         "Vol I, Ch. 03",
+        "Vol I, Ch. 04",
         "Vol I, Ch. 06",
         "Vol I, Ch. 09",
         "Vol I, Ch. 11",
-        "Vol II, Ch. 01"
+        "Vol II, Ch. 01",
+        "Vol II, Ch. 02"
       ],
       "scripture_anchors": [
         "Jas 5:4",
         "Amos 5:11",
-        "Gal 6:7"
+        "Gal 6:7",
+        "Rom 11:18"
       ],
       "prerequisites": [
         "FND-01",
         "FND-03"
       ],
       "related": [
+        "SRC-07",
+        "SRC-08",
         "SRC-14",
+        "SRC-24",
         "AP-19",
+        "AX-16",
         "AX-17",
-        "AX-21",
-        "SRC-24"
+        "AX-21"
       ],
       "grammatical_kind": "source_justification"
     },
     {
       "id": "SRC-14",
       "slug": "lenin-in-volumes-1-and-2",
-      "title": "Vladimir Lenin in Volumes I & II: State Machinery, Objective Reality & the 1922 Church Record",
+      "title": "Vladimir Lenin (1905–1922): State Machinery, Objective Reality, and the Shuia Record",
       "wing": "sources",
       "category": "soviet-and-marxist-audit",
-      "status": "stub",
+      "status": "published",
       "priority": 1,
-      "summary": "Primary-source audit of Lenin's The State and Revolution (1917, quoting Marx's Eighteenth Brumaire) and Materialism and Empirio-criticism (1909), paired candidly with Lenin's March 1922 Shuia letter and our distinction between police coercion and true vanguard leadership by example.",
+      "summary": "Forensic primary-text audit of Vladimir Lenin across Materialist Christianity Volumes I and II—examining Socialism and Religion (1905), Materialism and Empirio-criticism (1909), The State and Revolution (1917), the March 19, 1922 Shuia Politburo directive, and American constitutional brakes.",
       "book_refs": [
         "Vol I, Ch. 04",
         "Vol II, Ch. 01",
@@ -2917,19 +3074,24 @@
       ],
       "scripture_anchors": [
         "Matt 20:25",
+        "Matt 22:21",
         "Acts 5:29",
-        "Matt 22:21"
+        "Exod 19:6",
+        "1Pet 2:9"
       ],
       "prerequisites": [
         "SRC-06",
-        "FND-03",
-        "SRC-13"
+        "SRC-13",
+        "FND-03"
       ],
       "related": [
+        "SRC-07",
         "SRC-08",
         "SRC-15",
+        "SRC-19",
         "AP-20",
-        "AX-17"
+        "AX-17",
+        "FND-01"
       ],
       "grammatical_kind": "source_justification"
     },
@@ -2939,13 +3101,15 @@
       "title": "Mao Zedong's Dialectical Method (On Practice, On Contradiction, Mass Line) & Christianity in China",
       "wing": "sources",
       "category": "soviet-and-marxist-audit",
-      "status": "stub",
+      "status": "published",
       "priority": 1,
-      "summary": "Separating Mao's 1937–1943 analytical essays (On Practice, On Contradiction, Mass Line) from Cultural Revolution persecution—alongside an honest history of Chinese Christianity from the 1842 Unequal Treaties through the Three-Self Movement and resilient house churches.",
+      "summary": "Primary-text forensic study of Mao Zedong's 1937–1943 dialectical texts (On Practice, On Contradiction, and the Mass Line), the 1858 Treaty of Tientsin Toleration Clauses, indigenous Chinese Christianity, and independent American producer parallels in the 1886 Cleburne Demands and 1957 Southern Citizenship Schools.",
       "book_refs": [
         "Vol I, Ch. 02",
+        "Vol I, Ch. 04",
         "Vol I, Ch. 07",
-        "Vol II, Ch. 01"
+        "Vol II, Ch. 01",
+        "Vol II, Ch. 08"
       ],
       "scripture_anchors": [
         "Jas 2:17",
@@ -2953,14 +3117,19 @@
         "Acts 5:29"
       ],
       "prerequisites": [
-        "SRC-07",
+        "FND-01",
         "FND-03"
       ],
       "related": [
+        "SRC-07",
+        "SRC-08",
+        "SRC-09",
+        "SRC-13",
         "SRC-14",
-        "AP-20",
+        "SRC-17",
+        "AX-15",
         "AX-17",
-        "RD-08"
+        "AP-19"
       ],
       "grammatical_kind": "source_justification"
     },
@@ -3000,14 +3169,15 @@
       "title": "Hurricane Helene, the ACP & Non-Partisan Producer Solidarity (Volume I, Chapter 11 Context)",
       "wing": "sources",
       "category": "soviet-and-marxist-audit",
-      "status": "stub",
+      "status": "published",
       "priority": 1,
-      "summary": "Explaining Volume I Chapter 11's firsthand observations of September 2024 Hurricane Helene disaster relief alongside churches in Western North Carolina and Georgia—honoring concrete mutual aid while keeping Materialist Christianity permanently independent of any party line.",
+      "summary": "Primary-text forensic study of the September 2024 Hurricane Helene disaster-relief observations cited in Materialist Christianity Volume I (Chapters 3 and 11), cross-examined against NOAA/NHC meteorological records, the 1874 National Grange Declaration of Purposes, strict non-partisan boundaries, and New Testament labor standards.",
       "book_refs": [
         "Vol I, Ch. 03",
-        "Vol I, Ch. 09",
-        "Vol I, Ch. 11",
-        "Vol II, Ch. 17"
+        "Vol I, Ch. 04",
+        "Vol I, Ch. 05",
+        "Vol I, Ch. 06",
+        "Vol I, Ch. 11"
       ],
       "scripture_anchors": [
         "Mark 9:38-41",
@@ -3016,13 +3186,17 @@
       ],
       "prerequisites": [
         "FND-03",
-        "AX-15"
+        "AX-11"
       ],
       "related": [
-        "SRC-16",
-        "AP-20",
-        "RD-00",
-        "RD-02"
+        "SRC-08",
+        "SRC-13",
+        "SRC-14",
+        "SRC-15",
+        "AX-13",
+        "AX-15",
+        "AX-17",
+        "AP-19"
       ],
       "grammatical_kind": "source_justification"
     },
