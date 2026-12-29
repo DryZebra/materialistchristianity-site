@@ -574,16 +574,24 @@
       "category": "core-axioms",
       "grammatical_kind": "mechanism_noun",
       "status": "published",
-      "summary": "Why historic Christianity operates as a conscious demand for cooperative communism pressing backward from the future?encoded in Jubilee debt release, anti-usury law, and Paul's producer discipline.",
+      "summary": "Why ancient Christian covenant laws (banning biting usury, blowing the Jubilee reset, pooling shared survival, and pairing work obligation with brotherly restoration) operate as the practical alchemy whose underlying laws of surplus extraction, trust, and cooperative reproduction were later formalized by scientific socialism.",
       "book_refs": [
+        "Vol I, Ch. 04",
+        "Vol I, Ch. 05",
+        "Vol I, Ch. 09",
+        "Vol I, Ch. 11",
+        "Vol II, Ch. 06",
         "Vol II, Ch. 11",
-        "Vol III, Ch. 01-03"
+        "Vol II, Ch. 14",
+        "Vol II, Ch. 15"
       ],
       "scripture_anchors": [
-        "Lev 25:10",
         "Exod 22:24",
+        "Lev 25:10",
+        "Acts 4:34-35",
         "2Thess 3:10",
-        "2Thess 3:15"
+        "2Thess 3:15",
+        "Rom 11:18"
       ],
       "prerequisites": [
         "AX-02",
@@ -592,10 +600,20 @@
         "AX-17"
       ],
       "related": [
+        "FND-03",
+        "AX-16",
         "RD-00",
         "RD-01",
         "RD-02",
-        "AP-19"
+        "AP-19",
+        "AP-20",
+        "SRC-07",
+        "SRC-13",
+        "SRC-14",
+        "SRC-23",
+        "SC-03",
+        "SC-04",
+        "SC-08"
       ]
     },
     {
