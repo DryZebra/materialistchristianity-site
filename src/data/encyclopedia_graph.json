@@ -16,17 +16,25 @@
       "category": "core-axioms",
       "status": "published",
       "priority": 1,
-      "summary": "Christianity analyzed as an objective system of physical survival, embodied labor, and unbroken historical continuity inside one consequential reality.",
+      "summary": "Materialist Christianity inspects historic Christianity as an objective, historically tested survival system—measuring reality by physical consequence in motion, mapping the mechanics underneath faith without prescribing belief, and verifying every claim against primary Scripture and one irreversible timeline.",
       "book_refs": [
         "Vol I, Preface",
         "Vol I, Ch. 01",
         "Vol I, Ch. 02",
-        "Vol II, Ch. 01-02"
+        "Vol I, Ch. 03",
+        "Vol II, Ch. 01-03",
+        "Vol II, Ch. 06",
+        "Vol II, Ch. 14",
+        "Vol II, Ch. 19"
       ],
       "scripture_anchors": [
         "Gen 1:1",
-        "Matt 7:24",
-        "John 1:14"
+        "Gen 1:11",
+        "Gen 1:14",
+        "Matt 7:24-27",
+        "John 1:14",
+        "Jas 2:17-19",
+        "1Cor 3:10-13"
       ],
       "prerequisites": [],
       "related": [
@@ -34,6 +42,10 @@
         "AX-10",
         "AX-11",
         "TH-01",
+        "SC-01",
+        "SC-03",
+        "SC-07",
+        "SC-10",
         "SRC-13",
         "SRC-14"
       ],
