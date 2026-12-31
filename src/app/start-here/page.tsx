@@ -1,211 +1,147 @@
 import Link from "next/link";
 
 export const metadata = {
-  title: "Start Here — The Architecture of Materialist Christianity",
+  title: "Start Here — Two Doorways Into Materialist Christianity",
   description:
-    "Enter the living architecture of Materialist Christianity: what is real, why motion precedes frozen things, how sub-objects carry weight, and why Jesus Christ stands at the center of concrete history.",
+    "A bridge for serious Christians and serious atheists or communists: pointing at the same unbending reality from two different historical languages.",
 };
 
 export default function StartHerePage() {
   return (
-    <div className="max-w-4xl mx-auto px-4 sm:px-6 py-10 space-y-14">
-      {/* Sovereign Ambassador Header */}
+    <div className="max-w-4xl mx-auto px-4 sm:px-6 py-10 space-y-12">
+      {/* Bridge Header */}
       <header className="space-y-4 border-b pb-8" style={{ borderColor: "var(--border-hairline)" }}>
         <p className="text-xs font-mono uppercase tracking-[0.18em]" style={{ color: "var(--accent)" }}>
-          Orientation · Entering the Architecture
+          Orientation · The Bridge
         </p>
         <h1 className="text-3xl sm:text-4xl font-bold tracking-tight leading-tight">
-          Reality Moves. Scripture Maps the Load.
+          Two Words Most People Cut Apart. One Reality Underneath.
         </h1>
         <p className="text-base sm:text-lg leading-relaxed font-reading" style={{ color: "var(--text-muted)" }}>
-          Materialist Christianity begins with one plain observation: the living God of Scripture
-          governs one concrete world of bread, timber, blood, trust, and consequence. Walk through
-          the four load-bearing pillars below, and follow any branch straight into the deeper
-          library.
+          Materialist Christianity is not telling Christians what their faith is—two millennia of
+          working congregations define that. It shows serious atheists and communists that carrying
+          material reality all the way down, without shortcuts or cynicism, points straight to the
+          same unbending ground Scripture has tracked all along. Christians and materialists are not
+          using the same words for different things; we are pointing at the same reality using
+          different historical languages.
         </p>
+        <div className="pt-2">
+          <Link
+            href="/wiki/core-axioms/materialist-christianity-definition/"
+            className="inline-block px-5 py-2.5 rounded-md text-sm font-semibold transition-opacity hover:opacity-90"
+            style={{ backgroundColor: "var(--accent)", color: "#ffffff" }}
+          >
+            Read the Core Definition (AX-01) →
+          </Link>
+        </div>
       </header>
 
-      {/* Pillar I: What Is Real? */}
-      <section className="space-y-4">
-        <p className="text-xs font-mono uppercase tracking-wider" style={{ color: "var(--accent)" }}>
-          I · The Ground Beneath Our Feet
-        </p>
-        <h2 className="text-2xl font-bold tracking-tight">What Is Real?</h2>
-        <div className="prose-ref font-reading space-y-4">
-          <p>
-            A stop sign is only painted aluminum, yet a four-thousand-pound truck brakes before it.
-            A paycheck is inked cotton or digits on a ledger, yet it moves millions of hands before
-            sunrise. On a graveyard shift with nobody watching, a disciplined tradesman still logs
-            an honest measurement because the standard exerts weight even in an empty room.
+      {/* Two Focused Doorways */}
+      <section className="space-y-5">
+        <div className="space-y-1">
+          <p className="text-xs font-mono uppercase tracking-wider" style={{ color: "var(--accent)" }}>
+            Start From Where You Stand
           </p>
-          <p>
-            In{" "}
-            <Link href="/wiki/core-axioms/materialist-christianity-definition/">
-              Materialist Christianity
-            </Link>
-            , <strong>real</strong> means <em>consequential</em>—whatever exerts force, redirects
-            labor, shapes human loyalty, and leaves measurable tracks in history. Physical survival,
-            honest scales, shelter, and daily bread always come first:{" "}
-            <Link href="/wiki/core-axioms/matter-precedes-hierarchy/">
-              matter precedes hierarchy
-            </Link>
-            . Every institution stands only while it serves the embodied lives underneath it.
-          </p>
+          <h2 className="text-2xl font-bold tracking-tight">Two Doorways Into the Library</h2>
         </div>
-      </section>
 
-      {/* Pillar II: Motion, Not Frozen Statues */}
-      <section className="space-y-4">
-        <p className="text-xs font-mono uppercase tracking-wider" style={{ color: "var(--accent)" }}>
-          II · Consequence in Time
-        </p>
-        <h2 className="text-2xl font-bold tracking-tight">Motion Is Real, Not Frozen Things</h2>
-        <div className="prose-ref font-reading space-y-4">
-          <p>
-            A hammer sitting in a toolbox builds nothing; the <em>swing</em> drives the nail.
-            Stacked oak warms nobody until it burns. Even a granite boulder or a frozen river is
-            force held in temporary balance. Reality is never a museum shelf of disconnected
-            statues—it is a continuous sequence of consequences unfolding along a single unbroken
-            worldline, tracked as{" "}
-            <Link href="/wiki/core-axioms/four-d-time-snake/">the 4D Time Snake</Link>.
-          </p>
-          <p>
-            From the opening line of{" "}
-            <Link href="/scripture/genesis-1-to-2-creation-standard/">Genesis 1</Link>, creation
-            moves in lawful, seed-bearing cycles—wheat carrying its own seed inside itself, dying
-            into soil, and yielding harvest after its kind. In{" "}
-            <Link href="/scripture/isaiah-46-10-atzati-reverse-destiny/">Isaiah 46:10</Link>, the
-            living God sets His settled blueprint (<em>atzati</em>) squarely against dead wooden
-            idols that must be hauled out of collapsing cities on ox carts.{" "}
-            <Link href="/wiki/theology/god-and-sovereignty/">God&rsquo;s sovereignty</Link> stands
-            because reality bends to no ruler&rsquo;s appetite.
-          </p>
-        </div>
-      </section>
-
-      {/* Pillar III: Object, Subject, Sub-Object */}
-      <section className="space-y-4">
-        <p className="text-xs font-mono uppercase tracking-wider" style={{ color: "var(--accent)" }}>
-          III · How Invisible Order Moves Real Hands
-        </p>
-        <h2 className="text-2xl font-bold tracking-tight">Object, Subject, and Sub-Object</h2>
-        <div className="prose-ref font-reading space-y-4">
-          <p>
-            Most modern arguments trap themselves in a false split between dead physical matter and
-            private mental opinion.{" "}
-            <Link href="/wiki/core-axioms/triadic-ontology-sub-object/">Triadic ontology</Link>{" "}
-            restores the missing middle term that governs everyday human life:
-          </p>
-        </div>
-        <div className="grid md:grid-cols-3 gap-4">
-          <div className="ref-card p-5 space-y-1.5">
-            <p className="text-xs font-mono" style={{ color: "var(--accent)" }}>1 · OBJECT</p>
-            <h3 className="font-bold text-base">Physical Mass</h3>
-            <p className="text-sm leading-relaxed" style={{ color: "var(--text-muted)" }}>
-              Timber, copper wire, bread, soil, and stone—things with weight and inertia that exist
-              independently of anyone&rsquo;s opinion.
-            </p>
+        <div className="grid md:grid-cols-2 gap-6">
+          {/* Doorway 1: Serious Christians */}
+          <div className="ref-card p-6 space-y-4 flex flex-col justify-between">
+            <div className="space-y-3">
+              <p className="text-xs font-mono uppercase tracking-wider" style={{ color: "var(--accent)" }}>
+                DOORWAY 1 · FOR SERIOUS CHRISTIANS
+              </p>
+              <h3 className="text-xl font-bold tracking-tight leading-snug">
+                &ldquo;Are you hollowing out the Bible or inventing a counterfeit gospel?&rdquo;
+              </h3>
+              <p className="text-sm leading-relaxed font-reading" style={{ color: "var(--text-muted)" }}>
+                No. Mapping how the water cycle works neither kills God nor shrinks Him into a gap,
+                and understanding chemistry never shatters the glassmaker&rsquo;s furnace. Follow this
+                path to inspect how material analysis honors historic faith without prescribing
+                belief or flattening Scripture into sociology.
+              </p>
+            </div>
+            <ol className="space-y-2 border-t pt-4 text-sm" style={{ borderColor: "var(--border-hairline)" }}>
+              <li>
+                <span className="font-mono text-xs mr-2" style={{ color: "var(--accent)" }}>01</span>
+                <Link href="/wiki/core-axioms/materialist-christianity-definition/" className="font-medium hover:underline">
+                  Materialist Christianity: Positive Definition (AX-01)
+                </Link>
+              </li>
+              <li>
+                <span className="font-mono text-xs mr-2" style={{ color: "var(--accent)" }}>02</span>
+                <Link href="/wiki/core-axioms/chemistry-vs-alchemy/" className="font-medium hover:underline">
+                  Chemistry vs. Alchemy: The Non-Prescriptive Rule (AX-10)
+                </Link>
+              </li>
+              <li>
+                <span className="font-mono text-xs mr-2" style={{ color: "var(--accent)" }}>03</span>
+                <Link href="/wiki/theology/god-and-sovereignty/" className="font-medium hover:underline">
+                  God &amp; Physical Sovereignty (TH-01)
+                </Link>
+              </li>
+              <li>
+                <span className="font-mono text-xs mr-2" style={{ color: "var(--accent)" }}>04</span>
+                <Link href="/apologetics/six-hard-questions/" className="font-medium hover:underline">
+                  Six Foundational Questions (Plain Doctrine)
+                </Link>
+              </li>
+            </ol>
           </div>
-          <div className="ref-card p-5 space-y-1.5">
-            <p className="text-xs font-mono" style={{ color: "var(--accent)" }}>2 · SUBJECT</p>
-            <h3 className="font-bold text-base">Embodied Operator</h3>
-            <p className="text-sm leading-relaxed" style={{ color: "var(--text-muted)" }}>
-              A living person who perceives, chooses, bears risk, works with real hands, and answers
-              for consequences across time.
-            </p>
+
+          {/* Doorway 2: Serious Atheists & Communists */}
+          <div className="ref-card p-6 space-y-4 flex flex-col justify-between">
+            <div className="space-y-3">
+              <p className="text-xs font-mono uppercase tracking-wider" style={{ color: "var(--accent)" }}>
+                DOORWAY 2 · FOR SERIOUS ATHEISTS &amp; COMMUNISTS
+              </p>
+              <h3 className="text-xl font-bold tracking-tight leading-snug">
+                &ldquo;Why isn&rsquo;t this just fairy tales, idealism, or opium of the people?&rdquo;
+              </h3>
+              <p className="text-sm leading-relaxed font-reading" style={{ color: "var(--text-muted)" }}>
+                Because every materialist critique of religion still stands on a buried moral
+                operating floor it did not build—and state attempts to burn that floor out by decree
+                backfired inside real history. Follow this path from consequence in motion through
+                the primary historical record.
+              </p>
+            </div>
+            <ol className="space-y-2 border-t pt-4 text-sm" style={{ borderColor: "var(--border-hairline)" }}>
+              <li>
+                <span className="font-mono text-xs mr-2" style={{ color: "var(--accent)" }}>01</span>
+                <Link href="/wiki/core-axioms/materialist-christianity-definition/" className="font-medium hover:underline">
+                  Materialist Christianity: Positive Definition (AX-01)
+                </Link>
+              </li>
+              <li>
+                <span className="font-mono text-xs mr-2" style={{ color: "var(--accent)" }}>02</span>
+                <Link href="/wiki/core-axioms/christian-substrate-thesis/" className="font-medium hover:underline">
+                  The Christian Substrate Thesis (AX-09)
+                </Link>
+              </li>
+              <li>
+                <span className="font-mono text-xs mr-2" style={{ color: "var(--accent)" }}>03</span>
+                <Link href="/wiki/foundations/why-atheism/" className="font-medium hover:underline">
+                  Why Atheism? Early Christians, Rome &amp; Method (FND-02)
+                </Link>
+              </li>
+              <li>
+                <span className="font-mono text-xs mr-2" style={{ color: "var(--accent)" }}>04</span>
+                <Link href="/sources/why-state-atheism-failed-gnostic-inversion/" className="font-medium hover:underline">
+                  Why Soviet State Atheism Failed: Primary-Text Study (SRC-07)
+                </Link>
+              </li>
+            </ol>
           </div>
-          <div className="ref-card p-5 space-y-1.5">
-            <p className="text-xs font-mono" style={{ color: "var(--accent)" }}>3 · SUB-OBJECT</p>
-            <h3 className="font-bold text-base">Relational Gravity</h3>
-            <p className="text-sm leading-relaxed" style={{ color: "var(--text-muted)" }}>
-              Trust, covenant, law, money, honor, shame, and grace—real patterns between people
-              stabilized by repetition and shared sacrifice.
-            </p>
-          </div>
-        </div>
-        <div className="prose-ref font-reading">
-          <p>
-            A sub-object has no lungs of its own, yet it bends entire cities around its orbit.
-            When aligned with truth and mercy, relational gravity builds multi-generational trust (
-            <Link href="/wiki/core-axioms/christian-substrate-thesis/">
-              the Christian Substrate Thesis
-            </Link>
-            ). When twisted toward hollow mimicry, it spirals into capture (
-            <Link href="/wiki/core-axioms/gmorknicity-and-spiralism/">
-              Gmorknicity &amp; Spiralism
-            </Link>
-            ).
-          </p>
         </div>
       </section>
 
-      {/* Pillar IV: Christ at the Center */}
-      <section className="space-y-4">
-        <p className="text-xs font-mono uppercase tracking-wider" style={{ color: "var(--accent)" }}>
-          IV · The Word Made Flesh
-        </p>
-        <h2 className="text-2xl font-bold tracking-tight">Why Jesus Christ Stands at the Center</h2>
-        <div className="prose-ref font-reading space-y-4">
-          <p>
-            Written laws sitting on a shelf never cure a hardened heart; people turn parchment rules
-            into loopholes. In{" "}
-            <Link href="/wiki/theology/christ-and-incarnation/">the Incarnation</Link> (John 1:14),
-            truth entered concrete history in flesh and carpentry—enduring betrayal, false trial,
-            and Roman crucifixion without surrendering to lies or retaliation.
-          </p>
-          <p>
-            Through{" "}
-            <Link href="/wiki/theology/resurrection-as-structural-law/">the Resurrection</Link> (1
-            Corinthians 15:14), empire&rsquo;s sharpest weapon failed to extinguish continuity. At
-            Pentecost, external command became living conviction inside an embodied community
-            feeding widows, releasing crushing debts (
-            <Link href="/wiki/theology/forgiveness-and-debt-reset/">
-              forgiveness as debt reset
-            </Link>
-            ), and proving{" "}
-            <Link href="/wiki/theology/faith-and-works-unity/">faith through active hands</Link>.
-            As{" "}
-            <Link href="/scripture/matthew-5-to-7-sermon-on-the-mount/">
-              the Sermon on the Mount
-            </Link>{" "}
-            declares, hearing and doing Christ&rsquo;s words sets the footing onto bedrock before
-            the floodwaters rise.
-          </p>
-          <p>
-            Christian thinkers over the centuries often used Greek philosophical language to
-            describe what they witnessed—like bolting feathers onto a jet fuselage because feathers
-            were how their age pictured flight. Moving past Greek substance-ontology leaves the jet
-            engine running at full thrust. Through{" "}
-            <Link href="/wiki/core-axioms/first-and-second-cognitive-reversals/">
-              the First and Second Cognitive Reversals
-            </Link>
-            , seeing the real pistons underneath deepens reverence rather than burning down the
-            house—honoring the 2,026-year Church under{" "}
-            <Link href="/wiki/core-axioms/chemistry-vs-alchemy/">
-              chemistry without alchemy
-            </Link>
-            .
-          </p>
-          <p>
-            Hands carry coordination long before the head diagrams the math. A master mason driving
-            a steel bar into foundation dirt knows bearing load by feel—that is the knack. Putting
-            load, shear, and stone-arch lines of thrust onto paper turns private skill into a public
-            blueprint any crew can verify against{" "}
-            <Link href="/wiki/core-axioms/re-uptake-injection/">
-              an external optical comparator
-            </Link>
-            . Every page in this library exists so ordinary households and working crews can read
-            that blueprint straight from Scripture and build plumb.
-          </p>
-        </div>
-      </section>
-
-      {/* Pillar V: Walk Deeper Into the Forest */}
+      {/* Explore the Wings */}
       <section className="space-y-4 border-t pt-8" style={{ borderColor: "var(--border-hairline)" }}>
         <p className="text-xs font-mono uppercase tracking-wider" style={{ color: "var(--accent)" }}>
-          V · Explore the Forest
+          Library Map
         </p>
-        <h2 className="text-xl font-bold tracking-tight">Follow Any Thread Deeper</h2>
+        <h2 className="text-xl font-bold tracking-tight">Follow Any Wing Deeper</h2>
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
           <Link href="/wiki/" className="ref-card p-5 hover:border-current transition-colors block space-y-1.5">
             <p className="text-xs font-mono" style={{ color: "var(--accent)" }}>ENCYCLOPEDIA</p>
@@ -215,27 +151,27 @@ export default function StartHerePage() {
             </p>
           </Link>
           <Link href="/scripture/" className="ref-card p-5 hover:border-current transition-colors block space-y-1.5">
-            <p className="text-xs font-mono" style={{ color: "var(--accent)" }}>4-WALL SCRIPTURE</p>
-            <h3 className="font-bold text-sm">KJV, Hebrew &amp; Greek Workbench</h3>
+            <p className="text-xs font-mono" style={{ color: "var(--accent)" }}>SCRIPTURE WORKBENCH</p>
+            <h3 className="font-bold text-sm">KJV, Hebrew &amp; Greek Verification</h3>
             <p className="text-xs leading-relaxed" style={{ color: "var(--text-muted)" }}>
-              Read passages forward and backward across KJV cadence, OSHB/SBLGNT roots, and lived
-              obedience.
+              Inspect primary passages directly alongside OSHB Hebrew, SBLGNT Greek, and concrete
+              consequence.
             </p>
           </Link>
-          <Link href="/apologetics/six-hard-questions/" className="ref-card p-5 hover:border-current transition-colors block space-y-1.5">
-            <p className="text-xs font-mono" style={{ color: "var(--accent)" }}>DIRECT OBJECTIONS</p>
-            <h3 className="font-bold text-sm">Six Foundational Questions</h3>
+          <Link href="/sources/" className="ref-card p-5 hover:border-current transition-colors block space-y-1.5">
+            <p className="text-xs font-mono" style={{ color: "var(--accent)" }}>PRIMARY SOURCES</p>
+            <h3 className="font-bold text-sm">Sources &amp; Historical Audits</h3>
             <p className="text-xs leading-relaxed" style={{ color: "var(--text-muted)" }}>
-              Straight Scripture-grounded answers on God, salvation, Incarnation, creation,
-              Athenagoras, and ethics.
+              Primary-source dossiers on KJV translation audits, Soviet history, Marx, Lenin,
+              Stalin, Mao, and American producer institutions.
             </p>
           </Link>
           <Link href="/apologetics/" className="ref-card p-5 hover:border-current transition-colors block space-y-1.5">
             <p className="text-xs font-mono" style={{ color: "var(--accent)" }}>APOLOGETICS MATRIX</p>
             <h3 className="font-bold text-sm">Eleven Traditions Steelmanned</h3>
             <p className="text-xs leading-relaxed" style={{ color: "var(--text-muted)" }}>
-              Primary-source engagement with Catholic, Reformed, Orthodox, Islamic, Secular, and
-              Hard Atheist arguments.
+              Primary-source engagement with Catholic, Reformed, Orthodox, Islamic, Marxist,
+              Secular, and Hard Atheist arguments.
             </p>
           </Link>
           <Link href="/books/" className="ref-card p-5 hover:border-current transition-colors block space-y-1.5">

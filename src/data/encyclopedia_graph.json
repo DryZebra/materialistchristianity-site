@@ -2842,17 +2842,23 @@
       "category": "soviet-and-marxist-audit",
       "status": "published",
       "priority": 1,
-      "summary": "How Tsarist clerical landlordism (1898 Pobedonostsev, 1905 Bloody Sunday Petition, 1917 Decree on Land) drove anti-clerical reform alongside Karl Marx's 1844 Critique of Hegel's Philosophy of Right, Lenin's 1905 Socialism and Religion, Article 124 of the 1936 USSR Constitution, and Stalin's September 4, 1943 wartime reversal—separating real material critique of clerical landlordism from the structural collapse of state atheism.",
+      "summary": "A Materialist Christian audit of Soviet state atheism built strictly on internal Soviet records (1905–1991)—crediting real Soviet working-class gains, addressing Grover Furr's role beside American founding historiography, dissecting Lenin's 1913 national-culture warning and the 1961 Moral Code's unacknowledged Christian substrate, and tracing the post-1991 negation of the negation in both China and Russia.",
       "book_refs": [
+        "Vol I, Ch. 01",
         "Vol I, Ch. 10",
         "Vol II, Ch. 01",
         "Vol II, Ch. 14",
         "Vol II, Ch. 15"
       ],
       "scripture_anchors": [
+        "Matt 21:12-13",
+        "Matt 23:4",
+        "2Thess 3:10",
         "Rom 11:18",
-        "Matt 7:24",
-        "Acts 2:44"
+        "Matt 7:24-25",
+        "Acts 2:44-45",
+        "Ps 127:1",
+        "1Cor 3:11"
       ],
       "prerequisites": [
         "SRC-06",
@@ -2861,8 +2867,15 @@
       "related": [
         "SRC-08",
         "SRC-09",
+        "SRC-13",
+        "SRC-14",
+        "SRC-15",
+        "SRC-23",
+        "SC-07",
+        "AP-12",
         "AP-19",
-        "AX-07"
+        "AX-07",
+        "AX-16"
       ],
       "grammatical_kind": "source_justification"
     },
