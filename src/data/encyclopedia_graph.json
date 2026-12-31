@@ -3246,13 +3246,13 @@
     {
       "id": "FND-04",
       "slug": "why-americanism",
-      "title": "Why Americanism? — Patriotic Internationalism, Anti-Historical Nihilism & National Repentance",
+      "title": "Why Americanism? — Patriotic Internationalism, Two-Party Decay & National Repentance",
       "wing": "encyclopedia",
       "category": "foundations",
       "status": "published",
       "priority": 1,
       "file_path": "content/wiki/foundations/why-americanism.md",
-      "summary": "Answering with our full chest whether a Communist can be both an internationalist and a patriot—applying Xi Jinping's anti-historical nihilism to American history, openly confessing slavery and the legalized killing of unborn children, and standing as a humbled Christian Vanguard.",
+      "summary": "Primary-record examination of American working-class self-determination: patriotic internationalism (Mao 1938; Adams 1865), historical birthmarks without moralism (13th Amendment prison labor, BLM-to-body-camera capture, Irish and Chinese railroad builders, Marx 1875), Democratic consumer nihilism, campus 'incest communism' (Parenti 1986 vs. Chomsky 1988; DSA war and rail-strike votes; NSM-4), Republican hypocrisy exposed by Abolitionists Rising and post-Dobbs data, Washington's 1796 Farewell Address, Stalin's 1952 core-vs.-periphery irony, and corporate national repentance.",
       "book_refs": [
         "Vol I, Ch. 03",
         "Vol I, Ch. 04",
@@ -3262,13 +3262,16 @@
       ],
       "scripture_anchors": [
         "Exod 19:6",
-        "1Pet 2:9",
-        "Matt 5:14",
-        "Ps 22:28",
+        "Deut 19:10",
         "2Chr 7:14",
-        "Prov 6:17",
+        "Ps 22:28",
         "Ps 139:13",
-        "Deut 19:10"
+        "Prov 6:17",
+        "Matt 5:14",
+        "Matt 6:24",
+        "Matt 23:27-28",
+        "Rom 11:17-18",
+        "1Pet 2:9"
       ],
       "prerequisites": [
         "FND-01",
@@ -3276,12 +3279,20 @@
         "FND-03"
       ],
       "related": [
+        "SRC-07",
         "SRC-19",
         "SRC-20",
         "SRC-21",
+        "SRC-23",
+        "SRC-24",
+        "AP-20",
         "AP-21",
         "AX-03",
-        "AX-09"
+        "AX-09",
+        "AX-13",
+        "RD-01",
+        "SC-07",
+        "SC-08"
       ]
     },
     {
