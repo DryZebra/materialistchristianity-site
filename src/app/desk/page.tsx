@@ -10,12 +10,14 @@ import {
   getFrontUrlSlug,
   getNodeUrl,
 } from "@/lib/encyclopedia";
+import { buildHubMetadata } from "@/lib/seo";
 
-export const metadata = {
+export const metadata = buildHubMetadata({
   title: "Operator's Study Desk",
   description:
     "Fast live lookup, one-click citations, apologetics battlegrounds, and traffic telemetry for Materialist Christianity.",
-};
+  path: "/desk/",
+});
 
 export default function StudyDeskPage() {
   const nodes: DeskNode[] = ALL_NODES.map((n) => ({

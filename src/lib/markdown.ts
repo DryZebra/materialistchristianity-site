@@ -62,7 +62,7 @@ const WIKI_ALIAS_MAP: Record<string, string> = {
   "vanguard-secular-humanism": "/apologetics/secular-academic/secular-myth-vs-survival-engineering/",
   "vanguard-unitarian-universalist": "/apologetics/",
   "forensic-audit-method": "/wiki/core-axioms/continuity-as-truth/",
-  "gen-1-rhythm": "/scripture/genesis-1-to-11-creation-and-collapse/",
+  "gen-1-rhythm": "/scripture/genesis-1-to-2-creation-standard/",
   "hebrews-11-reality-requirement": "/wiki/core-axioms/well-water-principle/",
   "honesty-with-hardware": "/wiki/theology/prayer-as-alignment/",
   "materialist-christianity-research-outline": "/start-here/",

@@ -6,6 +6,14 @@ import {
   getAllFrontRouteSlugs,
   getFrontUrlSlug,
 } from "@/lib/encyclopedia";
+import { buildHubMetadata } from "@/lib/seo";
+
+export const metadata = buildHubMetadata({
+  absoluteTitle: "Materialist Christianity — Encyclopedia, Books & Apologetics",
+  description:
+    "Plain-spoken Cathedral guide, protected Volume I & II online reader, original-language scripture workbench, and primary-source apologetics library for Materialist Christianity.",
+  path: "/",
+});
 
 export default function HomePage() {
   const fullCount = ALL_NODES.filter((n) => n.status === "published").length;

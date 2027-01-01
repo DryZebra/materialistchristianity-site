@@ -1,20 +1,30 @@
 import Link from "next/link";
 import { ALL_NODES, getNodeUrl, readMarkdownInDir } from "@/lib/encyclopedia";
+import { buildHubMetadata } from "@/lib/seo";
 
-export const metadata = {
+export const metadata = buildHubMetadata({
   title: "Encyclopedia",
-  description: "Core axioms, theology, definitions, and structural mechanics of Materialist Christianity.",
-};
+  description:
+    "Core axioms, theology, definitions, and structural mechanics of Materialist Christianity.",
+  path: "/wiki/",
+});
 
 export default function WikiIndexPage() {
   const foundations = ALL_NODES.filter((n) => n.wing === "encyclopedia" && n.category === "foundations");
   const axioms = ALL_NODES.filter((n) => n.wing === "encyclopedia" && n.category === "core-axioms");
   const theology = ALL_NODES.filter((n) => n.wing === "encyclopedia" && n.category === "theology");
+  const listedKeys = new Set(
+    [...foundations, ...axioms, ...theology].map((n) => `${n.category}/${n.slug}`)
+  );
   const allWiki = readMarkdownInDir(["wiki"]);
   const coreEssays = allWiki.filter(
-    (a) => a.category !== "reference-archive" && a.category !== "foundations"
+    (a) =>
+      a.category !== "reference-archive" &&
+      !listedKeys.has(`${a.category}/${a.slug}`)
   );
-  const archiveEssays = allWiki.filter((a) => a.category === "reference-archive");
+  const archiveEssays = allWiki
+    .filter((a) => a.category === "reference-archive")
+    .sort((a, b) => a.title.localeCompare(b.title));
 
   return (
     <div className="max-w-5xl mx-auto px-4 sm:px-6 py-10 space-y-10">
@@ -91,7 +101,7 @@ export default function WikiIndexPage() {
 
       {coreEssays.length > 0 && (
         <section className="space-y-3">
-          <h2 className="text-lg font-bold">Foundational Reference Essays ({coreEssays.length})</h2>
+          <h2 className="text-lg font-bold">Additional Reference Essays ({coreEssays.length})</h2>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-2.5 text-sm">
             {coreEssays.map((a) => (
               <Link
@@ -110,28 +120,28 @@ export default function WikiIndexPage() {
       )}
 
       {archiveEssays.length > 0 && (
-        <section className="ref-card p-5 space-y-3">
-          <details>
-            <summary className="cursor-pointer font-bold text-base">
-              Extended Reference Archive ({archiveEssays.length} migrated essays &amp; research notes)
-            </summary>
-            <p className="text-xs mt-2 mb-4" style={{ color: "var(--text-muted)" }}>
-              All entries below are full-text indexed by site search and linked to canonical encyclopedia nodes.
+        <section id="reference-archive" className="ref-card p-5 space-y-4 scroll-mt-20">
+          <div className="space-y-1">
+            <h2 className="font-bold text-lg">
+              Extended Reference Archive ({archiveEssays.length} essays &amp; research notes)
+            </h2>
+            <p className="text-xs" style={{ color: "var(--text-muted)" }}>
+              All entries below are full-text indexed and cross-linked to canonical encyclopedia nodes.
             </p>
-            <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-2 text-xs">
-              {archiveEssays.map((a) => (
-                <Link
-                  key={`${a.category}/${a.slug}`}
-                  href={`/wiki/${a.category}/${a.slug}/`}
-                  className="px-2.5 py-1.5 rounded border hover:underline truncate"
-                  style={{ borderColor: "var(--border-hairline)", color: "var(--accent)" }}
-                  title={a.title}
-                >
-                  {a.title}
-                </Link>
-              ))}
-            </div>
-          </details>
+          </div>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-2 text-xs">
+            {archiveEssays.map((a) => (
+              <Link
+                key={`${a.category}/${a.slug}`}
+                href={`/wiki/${a.category}/${a.slug}/`}
+                className="px-2.5 py-1.5 rounded border hover:underline truncate"
+                style={{ borderColor: "var(--border-hairline)", color: "var(--accent)" }}
+                title={a.title}
+              >
+                {a.title}
+              </Link>
+            ))}
+          </div>
         </section>
       )}
     </div>

@@ -1,14 +1,90 @@
 import Link from "next/link";
+import { buildHubMetadata, canonicalUrl } from "@/lib/seo";
 
-export const metadata = {
+export const metadata = buildHubMetadata({
   title: "Six Foundational Questions — Apologetics",
   description:
     "Direct, Scripture-grounded answers on God, salvation, the Incarnation, ordered creation, Athenagoras and the Roman charge of atheism, and objective morality.",
+  path: "/apologetics/six-hard-questions/",
+});
+
+const SIX_QUESTIONS_SCHEMA = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "FAQPage",
+      "@id": `${canonicalUrl("/apologetics/six-hard-questions/")}#faq`,
+      url: canonicalUrl("/apologetics/six-hard-questions/"),
+      name: "Six Foundational Questions — Materialist Christianity",
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: "What is the Doctrine of God in Materialist Christianity?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Anchored in Isaiah 46:10 and James 2:19, God's counsel (atzati) stands as the unbending reality governing concrete history—revealed in Scripture as Father, Son, and Holy Spirit. Real knowledge of God is submission to His unbending law in practice, not merely holding an abstract metaphysical formula.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How does Materialist Christianity understand Salvation and Sanctification?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Anchored in Romans 10:9 and 1 Corinthians 15:14, salvation is deliverance from fracture, ego isolation, and self-destruction through surrendering pride to Christ, while sanctification is the observable rebuilding of daily habits, honesty, and mutual care inside the living body of Christ.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Why are the Incarnation and Pentecost central?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Anchored in John 1:14, the eternal Word entered concrete history in flesh among laborers, was crucified in public, and rose in real time. At Pentecost, that truth entered the corporate body of believers—feeding widows, forgiving debts, and building durable mutual care.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How does Materialist Christianity view Ordered Creation and the Supernatural?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Anchored in Genesis 1:1, 11–12 and Proverbs 25:2, Scripture builds on one unified, lawful, reproducible creation. Rejecting disconnected Greek substance-ontology leaves the living truth of Scripture and concrete historical order untouched.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Why does Materialist Christianity cite Athenagoras (177 AD) and the load test of atheism?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Second-century Rome accused early Christians of atheism for rejecting imperial idols; Athenagoras distinguished rejecting manufactured idols from mocking the sacred. Setting metaphysics to zero load-tests Scripture like a bridge—showing Christ and Scripture stand firm even without Greek metaphysical assumptions.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How is Objective Morality grounded without idealism?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Anchored in Matthew 7:24–25, moral objectivity holds because Scripture uncovers the binding laws of human reproduction, honest weights, family fidelity, and generational trust—just as gravity tests a house built on rock versus sand.",
+          },
+        },
+      ],
+    },
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: canonicalUrl("/") },
+        { "@type": "ListItem", position: 2, name: "Apologetics", item: canonicalUrl("/apologetics/") },
+        { "@type": "ListItem", position: 3, name: "Six Foundational Questions", item: canonicalUrl("/apologetics/six-hard-questions/") },
+      ],
+    },
+  ],
 };
 
 export default function SixHardQuestionsPage() {
   return (
     <div className="max-w-4xl mx-auto px-4 sm:px-6 py-10 space-y-12">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(SIX_QUESTIONS_SCHEMA) }}
+      />
       <nav className="text-xs flex flex-wrap items-center gap-2" style={{ color: "var(--text-muted)" }}>
         <Link href="/" className="hover:underline">Home</Link>
         <span>/</span>

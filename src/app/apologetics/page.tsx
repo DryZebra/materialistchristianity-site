@@ -5,11 +5,14 @@ import {
   getFrontUrlSlug,
   getNodeUrl,
 } from "@/lib/encyclopedia";
+import { buildHubMetadata } from "@/lib/seo";
 
-export const metadata = {
+export const metadata = buildHubMetadata({
   title: "Apologetics Immune System",
-  description: "Steelman-first engagement across Catholic, Orthodox, Reformed, Evangelical, Islamic, Secular, Atheist, and Political positions.",
-};
+  description:
+    "Steelman-first engagement across Catholic, Orthodox, Reformed, Evangelical, Islamic, Secular, Atheist, and Political positions.",
+  path: "/apologetics/",
+});
 
 export default function ApologeticsHubPage() {
   const apNodes = ALL_NODES.filter((n) => n.wing === "apologetics");

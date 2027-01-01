@@ -1,12 +1,15 @@
 import Link from "next/link";
 import ContinueReadingBanner from "@/components/ContinueReadingBanner";
 import { getBookChapters } from "@/lib/encyclopedia";
+import { buildHubMetadata } from "@/lib/seo";
 import { SITE_CONFIG } from "@/lib/siteConfig";
 
-export const metadata = {
+export const metadata = buildHubMetadata({
   title: "Volume II — The Collapsing Timeline",
-  description: "Chapter directory for the protected online reading edition of Materialist Christianity, Volume II.",
-};
+  description:
+    "Chapter directory for the protected online reading edition of Materialist Christianity, Volume II.",
+  path: "/books/volume-2/",
+});
 
 export default function Volume2IndexPage() {
   const chapters = getBookChapters("volume-2");
@@ -42,6 +45,7 @@ export default function Volume2IndexPage() {
               <div className="flex flex-wrap items-baseline justify-between gap-2">
                 <Link
                   href={`/books/volume-2/${ch.slug}/`}
+                  rel="nofollow"
                   className="font-semibold hover:underline"
                   style={{ color: "var(--accent)" }}
                 >

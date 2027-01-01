@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import {
@@ -7,9 +8,38 @@ import {
   getNodeById,
   getNodeUrl,
 } from "@/lib/encyclopedia";
+import { buildHubMetadata } from "@/lib/seo";
 
 export function generateStaticParams() {
   return getAllFrontRouteSlugs().map((front) => ({ front }));
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ front: string }>;
+}): Promise<Metadata> {
+  const { front } = await params;
+  const fronts = getFrontsByRouteSlug(front);
+  const title =
+    fronts.length === 1
+      ? `${fronts[0].name} — Apologetics`
+      : fronts.length > 1
+      ? `${fronts.map((f) => f.name).join(" & ")} — Apologetics`
+      : `Apologetics (${front})`;
+  const battlegrounds = fronts
+    .flatMap((f) => f.core_battlegrounds)
+    .slice(0, 3)
+    .join("; ");
+  const description = battlegrounds
+    ? `Steelman primary-source apologetics engagement covering ${fronts.map((f) => f.name).join(", ")}: ${battlegrounds}.`
+    : `Steelman primary-source apologetics engagement for ${title}.`;
+
+  return buildHubMetadata({
+    title,
+    description,
+    path: `/apologetics/${front}/`,
+  });
 }
 
 export default async function ApologeticsFrontPage({
@@ -35,12 +65,27 @@ export default async function ApologeticsFrontPage({
         <span style={{ color: "var(--text-primary)" }}>{front}</span>
       </nav>
 
+      {fronts.length > 1 && (
+        <header className="space-y-1">
+          <p className="text-xs font-mono uppercase tracking-wider" style={{ color: "var(--accent)" }}>
+            Apologetics Hub · {fronts.length} Combined Fronts
+          </p>
+          <h1 className="text-3xl font-bold tracking-tight">
+            {fronts.map((f) => f.name).join(" · ")}
+          </h1>
+        </header>
+      )}
+
       {fronts.map((f) => (
         <section key={f.front_id} className="ref-card p-6 space-y-4">
           <div className="text-xs font-mono" style={{ color: "var(--accent)" }}>
             FRONT · {f.front_id} · PRIORITY {f.priority}
           </div>
-          <h1 className="text-2xl font-bold">{f.name}</h1>
+          {fronts.length === 1 ? (
+            <h1 className="text-2xl font-bold">{f.name}</h1>
+          ) : (
+            <h2 className="text-2xl font-bold">{f.name}</h2>
+          )}
 
           <div className="grid md:grid-cols-2 gap-6 text-sm">
             <div>

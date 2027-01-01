@@ -1,9 +1,13 @@
 import QuickSearch from "@/components/QuickSearch";
+import { buildHubMetadata } from "@/lib/seo";
 
-export const metadata = {
+export const metadata = buildHubMetadata({
   title: "Search",
-  description: "Instant lookup across books, encyclopedia entries, apologetics fronts, and scripture notes.",
-};
+  description:
+    "Instant lookup across books, encyclopedia entries, apologetics fronts, and scripture notes.",
+  path: "/search/",
+  noindex: true,
+});
 
 export default function SearchPage() {
   return (

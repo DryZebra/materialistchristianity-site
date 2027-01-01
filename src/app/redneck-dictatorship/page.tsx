@@ -1,10 +1,13 @@
 import Link from "next/link";
 import { ALL_NODES, getNodeUrl } from "@/lib/encyclopedia";
+import { buildHubMetadata } from "@/lib/seo";
 
-export const metadata = {
+export const metadata = buildHubMetadata({
   title: "The Redneck Dictatorship",
-  description: "Producer political economy, desk vs. ditch, two flags / one class, and local common-sense self-rule.",
-};
+  description:
+    "Producer political economy, desk vs. ditch, two flags / one class, and local common-sense self-rule.",
+  path: "/redneck-dictatorship/",
+});
 
 const GROUPS = [
   { key: "foundations", label: "Foundations (Prologue & Ch. 1–3)" },

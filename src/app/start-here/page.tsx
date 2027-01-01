@@ -1,10 +1,12 @@
 import Link from "next/link";
+import { buildHubMetadata } from "@/lib/seo";
 
-export const metadata = {
+export const metadata = buildHubMetadata({
   title: "Start Here — Two Doorways Into Materialist Christianity",
   description:
     "A bridge for serious Christians and serious atheists or communists: pointing at the same unbending reality from two different historical languages.",
-};
+  path: "/start-here/",
+});
 
 export default function StartHerePage() {
   return (

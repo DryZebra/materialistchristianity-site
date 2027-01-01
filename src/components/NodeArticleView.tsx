@@ -1,23 +1,41 @@
 import Link from "next/link";
 import { getNodeUrl, type GraphNode, type MarkdownArticle } from "@/lib/encyclopedia";
+import { buildArticleJsonLd } from "@/lib/seo";
 import MarkdownRenderer from "./MarkdownRenderer";
 import NodeMetadataSidebar from "./NodeMetadataSidebar";
 
 export default function NodeArticleView({
   node,
   article,
+  canonicalPath,
   breadcrumbParent,
 }: {
   node?: GraphNode;
   article?: MarkdownArticle | null;
+  canonicalPath?: string;
   breadcrumbParent: { href: string; label: string };
 }) {
   const title = article?.title || node?.title || "Entry";
   const summary = article?.summary || node?.summary || "";
   const isScripture = node?.wing === "scripture";
+  const resolvedPath =
+    canonicalPath ||
+    (node ? getNodeUrl(node) : article ? `/wiki/${article.category}/${article.slug}/` : breadcrumbParent.href);
+  const jsonLd = buildArticleJsonLd({
+    title,
+    summary,
+    canonicalPath: resolvedPath,
+    breadcrumbParent,
+    article,
+    node,
+  });
 
   return (
     <div className="max-w-6xl mx-auto px-4 sm:px-6 py-8">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
       <nav className="text-xs mb-6 flex items-center gap-2" style={{ color: "var(--text-muted)" }}>
         <Link href="/" className="hover:underline">Home</Link>
         <span>/</span>
@@ -67,7 +85,7 @@ export default function NodeArticleView({
 
           {article ? (
             <div className="font-reading">
-              <MarkdownRenderer content={article.content} />
+              <MarkdownRenderer content={article.content} articleTitle={title} />
             </div>
           ) : node ? (
             <div className="space-y-6">
