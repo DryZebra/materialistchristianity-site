@@ -5,10 +5,10 @@ title: "Christian Abolitionism vs. Enlightenment Rationalism: Primary-Text Study
 wing: "sources"
 category: "american-documents"
 status: "published"
-summary: "The 1669 Fundamental Constitutions of Carolina (Articles 107–110), John Locke's Two Treatises (1689), Immanuel Kant's racial essays (1775–1788) and Perpetual Peace (1795), and Thomas Jefferson's Notes on the State of Virginia (1785) alongside the 1688 Germantown Quaker Petition, John Woolman (1754), Olaudah Equiano and William Wilberforce (1789), William Lloyd Garrison (1831), and John Brown (1859), measured against Scripture and Atlantic history."
+summary: "Forensic comparison of the 1669 Fundamental Constitutions of Carolina (Articles 107–110), John Locke's Two Treatises (1689), Immanuel Kant's racial essays (1775–1788) and Perpetual Peace (1795), and Thomas Jefferson's Notes on the State of Virginia (1785) alongside the 1688 Germantown Quaker Petition, John Woolman (1754), Olaudah Equiano and William Wilberforce (1789), William Lloyd Garrison (1831), and John Brown (1859), measured against Scripture and Atlantic history."
 primary_sources:
   - "Fundamental Constitutions of Carolina, Articles 107–110 (London, March 1, 1669)"
-  - "John Locke, Two Treatises of Government, Book I §1 & Book II Ch. IV §§22–24 (London, 1689/1690)"
+  - "John Locke, Two Treatises of Government, Book I §1 & Book II Ch. IV §§23–24 (London, 1689/1690)"
   - "Immanuel Kant, Von den verschiedenen Racen der Menschen (1775/1777, AA II 429–438), Über den Gebrauch teleologischer Principien (1788, AA VIII 174–176), & Perpetual Peace (1795, Mary Campbell Smith 1903 trans.)"
   - "Thomas Jefferson, Notes on the State of Virginia, Query XIV & Query XVIII (Paris, 1785)"
   - "1688 Germantown Quaker Petition Against Slavery (February 18, 1688)"
@@ -17,6 +17,8 @@ primary_sources:
   - "William Lloyd Garrison, The Liberator 'To the Public' (January 1, 1831) & John Brown, Address to the Virginia Court (November 2, 1859)"
   - "Exodus 21:16; Matthew 7:12; Romans 11:17–18; Galatians 3:28; Philemon 1:16; Hebrews 13:3; Matthew 26:52 (KJV / OSHB / SBLGNT / MorphGNT)"
 book_refs:
+  - "Vol I, Ch. 09"
+  - "Vol I, Ch. 11"
   - "Vol II, Ch. 14"
 scripture_anchors:
   - "Exod 21:16"
@@ -36,17 +38,17 @@ related:
   - "AP-12"
   - "AP-17"
   - "AP-18"
-version: "2.0.0"
-last_audited: "2026-12-25"
+version: "2.1.0"
+last_audited: "2026-12-28"
 ---
 
 # Christian Abolitionism vs. Enlightenment Rationalism: Primary-Text Study
 
-## 1. Context in *Materialist Christianity*
+## 1. Function Within *Materialist Christianity*
 
-In *Materialist Christianity* **Volume II, Chapter 14 (*The Christian Substrate Thesis*)**, modern secular human rights are mapped as a graphical user interface running on top of a two-thousand-year subterranean kernel—[[AX-09|the Christian substrate]]. Outside that historical footprint, classical Rome classified enslaved laborers legally as *"speaking tools"* (*instrumentum vocale*), exposed unwanted infants to die, and treated power as its own justification.
+In *Materialist Christianity* **Volume II, Chapter 14 (*The Christian Substrate Thesis*)**, modern secular human rights are mapped as a surface interface operating atop a two-thousand-year subterranean foundation—[[AX-09|The Christian Substrate Thesis]]. Outside that covenant lineage, classical Mediterranean jurisprudence classified enslaved laborers legally as speaking tools, practiced infant exposure as household discretion, and treated victorious force as self-justifying legitimacy.
 
-Chapter 14 traces the end of Atlantic chattel slavery through a concrete four-phase historical dialectic—ancient muscle-reliant regulation paired with an internal biblical contradiction (**Galatians 3:28** and **Philemon 1:16**), feudal transition toward land-bound serfdom, industrial mechanization breaking the muscle-power bottleneck, and a final confrontation driven by covenanted Christian abolitionists (**Quakers**, **William Wilberforce**, **William Lloyd Garrison**, and **John Brown**). At the center of Section 14.3 sits a sharp empirical claim against textbook secular history: flagship Enlightenment thinkers (**John Locke**, **Immanuel Kant**, and **Thomas Jefferson**) repeatedly accommodated, invested in, or racially justified chattel slavery while covenanted Christians mobilized the moral force that broke the trade. Placing the primary texts of both camps side by side on the bench tests that claim directly against ink, dates, and Scripture.
+Volume II Chapter 14—working alongside Volume I Chapters 9 and 11 on symbol capture and contested American institutions—traces the dismantlement of Atlantic chattel slavery across a four-phase historical sequence: ancient muscle-reliant economies coupled with an unstable biblical contradiction (**Galatians 3:28** and **Philemon 1:16**), medieval transition toward land-bound serfdom, industrial mechanization breaking the biological labor bottleneck, and a final Atlantic confrontation organized by covenanted Christian abolitionists (**Quakers**, **William Wilberforce**, **William Lloyd Garrison**, and **John Brown**). At the core of Section 14.3 stands an empirical claim countering conventional secular historiography: leading figures of Enlightenment rationalism (**John Locke**, **Immanuel Kant**, and **Thomas Jefferson**) repeatedly accommodated, financed, or racially classified chattel bondage while covenanted Christian organizers mobilized the sustained moral and political force that broke the slave trade. Examining the primary records of both camps verbatim tests that thesis directly against dates, institutional records, and Scripture.
 
 ---
 
@@ -62,39 +64,45 @@ Chapter 14 traces the end of Atlantic chattel slavery through a concrete four-ph
 
 ### Primary Text (*Two Treatises of Government*, 1689: Book I §1 & Book II Ch. IV §§23–24)
 
-> **Book I, §1:** Slavery is so vile and miserable an estate of man, and so directly opposite to the generous temper and courage of our nation, that it is hardly to be conceived, that an Englishman, much less a gentleman, should plead for it. And truly, I should have taken Sir Robert Filmer's Patriarcha, as any other treatise, which would persuade all men that they are slaves, and ought to be so, for such another exercise of wit as was his who writ the encomium of Nero; rather than for a serious discourse, meant in earnest...
+> **Book I, §1:** Slavery is so vile and miserable an estate of man, and so directly opposite to the generous temper and courage of our nation, that it is hardly to be conceived, that an Englishman, much less a gentleman, should plead for it. And truly, I should have taken Sir Robert Filmer's Patriarcha, as any other treatise, which would persuade all men that they are slaves, and ought to be so, for such another exercise of wit as was his who writ the encomium of Nero; rather than for a serious discourse, meant in earnest [...]
 
-> **Book II, §§23–24:** Indeed, having by his fault forfeited his own life, by some act that deserves death; he, to whom he has forfeited it, may (when he has him in his power) delay to take it, and make use of him to his own service, and he does him no injury by it: for, whenever he finds the hardship of his slavery outweigh the value of his life, it is in his power, by resisting the will of his master, to draw on himself the death he desires. This is the perfect condition of slavery, which is nothing else, but the state of war continued, between a lawful conqueror and a captive: for, if once compact enter between them, and make an agreement for a limited power on the one side, and obedience on the other, the state of war and slavery ceases, as long as the compact endures...
+> **Book II, §23:** Indeed, having by his fault forfeited his own life, by some act that deserves death; he, to whom he has forfeited it, may (when he has him in his power) delay to take it, and make use of him to his own service, and he does him no injury by it: for, whenever he finds the hardship of his slavery outweigh the value of his life, it is in his power, by resisting the will of his master, to draw on himself the death he desires.
 
-### Surrounding Text, Institutional Ledger, and Structural Seam
-Reading Articles 107 through 110 directly beside Locke's famous 1689 prose removes any temptation toward simplistic myths on either side:
+> **Book II, §24:** This is the perfect condition of slavery, which is nothing else, but the state of war continued, between a lawful conqueror and a captive: for, if once compact enter between them, and make an agreement for a limited power on the one side, and obedience on the other, the state of war and slavery ceases, as long as the compact endures [...]
 
-1. **Authorship Nuance and Undisputed Ledger:** Modern historians note accurately that Lord Ashley (the Earl of Shaftesbury) and the Lords Proprietors directed Carolina policy, so Article 110 cannot be blamed on Locke's private pen alone. Yet Locke served as Shaftesbury's secretary during the 1669 drafting and later revised the document in 1682; more decisively, Locke purchased **£600 in Royal African Company stock** (the Crown monopoly chartered in 1672 to traffic enslaved West Africans), invested in the Bahama Adventurers, and served as salaried secretary to the Council of Trade and Plantations (1673–1675) and later Commissioner of Trade (1696–1700), signing official instructions governing colonial slave labor.
-2. **Quarantining Christianity to *"Speculative Opinions"*:** Look at what **Article 107** does three sentences before **Article 110**. It grants enslaved Africans church membership while declaring that *"religion ought to alter nothing in any man's civil estate or right."* In one stroke, early liberal toleration fenced Christian brotherhood inside private conscience so baptism could never touch a planter's property deed—turning **Philemon 1:16** upside down.
-3. **Who Locke Meant in *First Treatise* §1 vs. *Second Treatise* §§23–24:** When Locke called slavery *"vile and miserable"* in 1689, the very next phrase defined his audience: *"directly opposite to the generous temper and courage of our nation... an Englishman, much less a gentleman."* He was attacking Sir Robert Filmer's defense of Stuart royal absolutism over English property holders. Twenty-three sections into the *Second Treatise*, Locke carved out an explicit legal loophole for *"the perfect condition of slavery"*—captives taken in a *"lawful war"*—and coldly added that an enslaved person whose suffering outweighs life can simply resist his master *"to draw on himself the death he desires."* Notice the line immediately following Section 24: Locke explicitly contrasts this absolute chattel bondage with **Hebrew covenant servitude**, conceding that biblical law bound masters to limited service rather than absolute power over life.
+### Institutional Ledger and Structural Analysis
+
+Placing Articles 107 through 110 beside Locke's 1689 political treatises forecloses reductive caricatures in either direction:
+
+1. **Authorship Nuance Paired with Documentary Ledger:** Historians properly observe that Lord Ashley (the Earl of Shaftesbury) and the Lords Proprietors directed Carolina colonial policy, preventing Article 110 from being assigned solely to Locke's private authorship. Nevertheless, Locke served as Shaftesbury's secretary during the 1669 drafting and later revised the charter in 1682; more decisively, Locke invested **£600 in Royal African Company stock** (the Crown monopoly chartered in 1672 to traffic enslaved West Africans), held shares in the Bahama Adventurers, and served as salaried secretary to the Council of Trade and Plantations (1673–1675) and later Commissioner of Trade (1696–1700), signing administrative instructions governing colonial slave labor.
+2. **Quarantining Christianity to "Speculative Opinions":** **Article 107** performs a crucial ideological partition three sentences ahead of **Article 110**. It grants enslaved Africans formal church membership while stipulating that "religion ought to alter nothing in any man's civil estate or right." Early liberal toleration thus fenced Christian fellowship inside interior private belief so baptism could never disturb a planter's property title—inverting **Philemon 1:16** completely.
+3. **The Audience of *First Treatise* §1 Versus the Loophole of *Second Treatise* §§23–24:** When Locke condemned slavery as "vile and miserable" in 1689, the succeeding clause defined his frame of reference: "directly opposite to the generous temper and courage of our nation... an Englishman, much less a gentleman." His target was Sir Robert Filmer's apology for Stuart royal absolutism over English property holders. Twenty-three sections into the *Second Treatise*, Locke carved out an explicit legal justification for "the perfect condition of slavery"—captives taken in a "lawful war"—and stated clinically that an enslaved laborer whose misery exceeds the worth of life can simply resist his master "to draw on himself the death he desires." Immediately following Section 24, Locke explicitly contrasted this absolute chattel status with **Hebrew covenant servitude**, acknowledging that biblical law restricted masters to bounded service rather than absolute dominion over life and death.
 
 ---
 
 ## 3. Immanuel Kant: Racial Essays (1775–1788) & *Perpetual Peace* (1795)
 
-### Primary Text (*Of the Different Human Races*, 1775/1777, AA II pp. 432, 438; *Teleological Principles*, 1788, AA VIII pp. 174n, 176 — Translated Directly from the German Academy Edition)
+### Primary Text (*Of the Different Human Races*, 1775/1777, AA II pp. 432, 438; *On the Use of Teleological Principles in Philosophy*, 1788, AA VIII pp. 174n, 176 — Translated from the German Academy Edition)
 
 > **1775/1777 (AA II, p. 432):** I believe one only needs to assume four races of humanity in order to derive from them all differences recognizable at first glance and perpetuating themselves. They are: 1) the race of the whites, 2) the Negro race, 3) the Hunnic (Mongolian or Kalmuck) race, 4) the Hindu or Hindustani race.
 
 > **1775/1777 (AA II, p. 438):** Moreover, moist heat is generally conducive to the strong growth of animals, and in short, there arises the Negro, who is well suited to his climate—namely strong, fleshy, supple, but under the abundant provision of his motherland lazy, soft, and dawdling.
 
-> **1788 (AA VIII, p. 174n & p. 176):** ...that among the many thousands of freed Negroes one meets in America and in England, he knows of no example where any one pursues a business that can properly be called labor; rather, they immediately abandon even a light trade they were formerly forced to practice as slaves as soon as they gain freedom... [p. 176] why this race [Indigenous Americans], too weak for heavy labor, too indifferent for industrious work, and incapable of all culture—though example and encouragement enough exist nearby—stands still far below the Negro himself, who nevertheless occupies the lowest of all the remaining steps we have named as racial differences.
+> **1788 (AA VIII, p. 174n):** [...] that among the many thousands of freed Negroes one meets in America and in England, he knows of no example where any one pursues a business that can properly be called labor; rather, they immediately abandon even a light trade they were formerly forced to practice as slaves as soon as they gain freedom [...]
+
+> **1788 (AA VIII, p. 176):** [...] why this race [Indigenous Americans], too weak for heavy labor, too indifferent for industrious work, and incapable of all culture—though example and encouragement enough exist nearby—stands still far below the Negro himself, who nevertheless occupies the lowest of all the remaining steps we have named as racial differences.
 
 ### Primary Text (*Perpetual Peace*, 1795, Third Definitive Article — 1903 Mary Campbell Smith Translation)
 
-> If we compare the barbarian instances of inhospitality referred to with the inhuman behaviour of the civilised, and especially the commercial, States of our continent, the injustice practiced by them even in their first contact with foreign lands and peoples fills us with horror... the Sugar Islands, that seat of the most horrible and deliberate slavery, yield no real profit, but only have their use indirectly and for no very praiseworthy object—namely, that of furnishing men to be trained as sailors for the men-of-war and thereby contributing to the carrying on of war in Europe.
+> The worst, or from the standpoint of ethical judgment the best, of all this is that no satisfaction is derived from all this violence, that all these trading companies stand on the verge of ruin, that the Sugar Islands, that seat of the most horrible and deliberate slavery, yield no real profit, but only have their use indirectly and for no very praiseworthy object—namely, that of furnishing men to be trained as sailors for the men-of-war and thereby contributing to the carrying on of war in Europe. And this has been done by nations who make a great ado about their piety, and who, while they are quite ready to commit injustice, would like, in their orthodoxy, to be considered among the elect.
 
-### Surrounding Text and Historical Occasion
-Examining Kant across his full career from 1775 to 1795 prevents both whitewashing and caricature:
+### Historical Trajectory and Chronological Ledger
 
-- **Monogenesis Combined with Rigid Hierarchy:** In 1775/1777, Kant actually defended **monogenesis**—arguing from Buffon's reproductive rule that all humans descend from a single original stem—yet immediately organized humanity into four permanent hereditary *"races"* ranked by climate, temperament, and suitability for culture.
-- **1788 Citation of Pro-Slavery Pamphleteering:** In his January–February 1788 essay in *Der Teutsche Merkur* answering naturalist Georg Forster, Kant dropped a footnote (AA VIII, p. 174) endorsing English plantation apologist **James Tobin's** 1785 pro-slavery tract (*Cursory Remarks*), claiming freed Black men abandoned honest work once emancipated. That appeared **one full century after Pennsylvania Quakers condemned chattel slavery unconditionally** and one year before Olaudah Equiano published his *Narrative* in London.
-- **Kant's Late 1795 Shift:** In *Perpetual Peace* (1795) and *The Metaphysics of Morals* (1797), Kant genuinely turned against European colonial aggression and branded the Caribbean *"Sugar Islands"* *"that seat of the most horrible and deliberate slavery."* That late philosophical correction belongs in the ledger—but chronologically it arrived **107 years behind the 1688 Germantown Quakers** and decades after Quaker and evangelical abolitionists had already built an international movement on the ground.
+Tracking Kant across the twenty-year arc from 1775 to 1795 prevents both apologetic omission and selective caricature:
+
+- **Biological Monogenesis Paired with Hereditary Hierarchy:** In his 1775/1777 lectures, Kant actually defended **monogenesis**—arguing from Buffon's interfertility criterion that all human populations descend from one biological stem—yet immediately stratified humanity into four permanent hereditary races ranked by climate, temperament, and capacity for civilization.
+- **1788 Endorsement of Planter Pamphleteering:** In his January–February 1788 essay in *Der Teutsche Merkur* answering naturalist Georg Forster, Kant inserted a footnote (AA VIII, p. 174n) citing English plantation apologist **James Tobin's** 1785 pro-slavery polemic (*Cursory Remarks*) against abolitionist James Ramsay, asserting that emancipated Black workers abandoned productive trades upon gaining freedom. That endorsement appeared **exactly one century after Pennsylvania Quakers condemned chattel slavery unconditionally** and one year before Olaudah Equiano published his *Narrative* in London.
+- **The Late 1795 Reversal:** In *Perpetual Peace* (1795) and *The Metaphysics of Morals* (1797), Kant broke sharply against European colonial violence, branding the Caribbean "Sugar Islands" "that seat of the most horrible and deliberate slavery" and indicting European powers that paired colonial plunder with claims of orthodox piety. That late cosmopolitan correction belongs explicitly in the historical ledger—yet chronologically it arrived **107 years behind the 1688 Germantown Quakers** and decades after Quaker and evangelical organizers had already constructed a mass Atlantic abolitionist movement.
 
 ---
 
@@ -102,19 +110,20 @@ Examining Kant across his full career from 1775 to 1795 prevents both whitewashi
 
 ### Primary Text (Query XIV: *Laws*, 1785)
 
-> It will probably be asked, Why not retain and incorporate the blacks into the state, and thus save the expense of supplying, by importation of white settlers, the vacancies they will leave? Deep rooted prejudices entertained by the whites; ten thousand recollections, by the blacks, of the injuries they have sustained; new provocations; the real distinctions which nature has made; and many other circumstances, will divide us into parties, and produce convulsions which will probably never end but in the extermination of the one or the other race.
+> It will probably be asked, Why not retain and incorporate the blacks into the state, and thus save the expence of supplying, by importation of white settlers, the vacancies they will leave? Deep rooted prejudices entertained by the whites; ten thousand recollections, by the blacks, of the injuries they have sustained; new provocations; the real distinctions which nature has made; and many other circumstances, will divide us into parties, and produce convulsions which will probably never end but in the extermination of the one or the other race.
 
-> I advance it therefore as a suspicion only, that the blacks, whether originally a distinct race, or made distinct by time and circumstances, are inferior to the whites in the endowments both of body and mind. It is not against experience to suppose, that different species of the same genus, or varieties of the same species, may possess different qualifications. Will not a lover of natural history then, one who views the gradations in all the races of animals with the eye of philosophy, excuse an effort to keep those in the department of man as distinct as nature has formed them? This unfortunate difference of colour, and perhaps of faculty, is a powerful obstacle to the emancipation of these people.
+> I advance it therefore as a suspicion only, that the blacks, whether originally a distinct race, or made distinct by time and circumstances, are inferior to the whites in the endowments both of body and mind. It is not against experience to suppose, that different species of the same genus, or varieties of the same species, may posses different qualifications. Will not a lover of natural history then, one who views the gradations in all the races of animals with the eye of philosophy, excuse an effort to keep those in the department of man as distinct as nature has formed them? This unfortunate difference of colour, and perhaps of faculty, is a powerful obstacle to the emancipation of these people.
 
 ### Primary Text (Query XVIII: *Manners*, 1785)
 
-> Indeed I tremble for my country when I reflect that God is just: that his justice cannot sleep for ever: that considering numbers, nature and natural means only, a revolution of the wheel of fortune, an exchange of situation, is among possible events: that it may become probable by supernatural interference! The Almighty has no attribute which can take side with us in such a contest... I think a change already perceptible, since the origin of the present revolution. The spirit of the master is abating, that of the slave rising from the dust, his condition mollifying, the way I hope preparing, under the auspices of heaven, for a total emancipation, and that this is disposed, in the order of events, to be with the consent of the masters, rather than by their extirpation.
+> Indeed I tremble for my country when I reflect that God is just: that his justice cannot sleep for ever: that considering numbers, nature and natural means only, a revolution of the wheel of fortune, an exchange of situation, is among possible events: that it may become probable by supernatural interference! The Almighty has no attribute which can take side with us in such a contest. [...] I think a change already perceptible, since the origin of the present revolution. The spirit of the master is abating, that of the slave rising from the dust, his condition mollifying, the way I hope preparing, under the auspices of heaven, for a total emancipation, and that this is disposed, in the order of events, to be with the consent of the masters, rather than by their extirpation.
 
-### Surrounding Text and Material Reality
-Putting **Query XIV** and **Query XVIII** together on the same page exposes the exact paralysis of Enlightenment rationalism untethered from repentance:
+### Structural Anatomy of Rationalist Paralysis
 
-- **Natural History Deployed Against Equality:** In Query XIV, Jefferson proposed gradual emancipation *only* on the condition that freed Black Virginians be permanently deported *"beyond the reach of mixture,"* backing that policy with lengthy *"natural history"* speculations declaring Black people inferior in mind and body. Notice his language: *"with the eye of philosophy."*
-- **Conscience Without Action:** Four queries later in Query XVIII, Jefferson wrote one of the starkest biblical warnings in American literature—*"The Almighty has no attribute which can take side with us in such a contest"*—yet waited passively for *"the consent of the masters."* Across his life, Jefferson enslaved **over six hundred people** at Monticello and his other estates, freed roughly ten (almost exclusively members of the Hemings family), and left over a hundred enslaved men, women, and children to be auctioned off in January 1827 to settle his personal debts—mirroring the founding split documented in [[SRC-19|our study of the Declaration and Constitution]].
+Reading **Query XIV** directly beside **Query XVIII** exposes the structural paralysis of Enlightenment rationalism disconnected from concrete repentance:
+
+- **Natural History Mobilized Against Equal Citizenship:** In Query XIV, Jefferson framed gradual emancipation exclusively around permanent deportation of freed Black Virginians "beyond the reach of mixture," reinforcing that exclusion with extended natural-history conjectures ranking Black intellect and physique as inferior under "the eye of philosophy."
+- **Moral Foresight Without Material Obedience:** Four queries later in Query XVIII, Jefferson issued one of the starkest biblical judgments in American letters—"The Almighty has no attribute which can take side with us in such a contest"—yet deferred liberation indefinitely to "the consent of the masters." Over his lifetime, Jefferson held **more than six hundred enslaved people** across Monticello and his other plantations, emancipated roughly ten (nearly all from the Hemings family), and left over one hundred enslaved men, women, and children to be sold at estate auction in January 1827 to satisfy his personal creditors—replicating the founding split examined in [[SRC-19|Thomas Paine, the Declaration, U.S. Constitution & Bill of Rights: Primary-Text Study]].
 
 ---
 
@@ -126,86 +135,291 @@ Putting **Query XIV** and **Query XVIII** together on the same page exposes the 
 
 > There is a saying that we shall doe to all men licke as we will be done ourselves; macking no difference of what generation, descent or Colour they are. and those who steal or robb men, and those who buy or purchase them, are they not alicke? Here is liberty of conscience wch is right and reasonable; here ought to be likewise liberty of the body, except of evildoers, wch is an other case. But to bring men hither, or to robb and sell them against their will, we stand against.
 
-Drafted nineteen years after Carolina's Article 107–110 by four German-Dutch Quakers in Germantown, Pennsylvania—**Garret Hendericks, Derick up de Graeff, Francis Daniel Pastorius, and Abraham up de Graeff**—this is the earliest surviving public protest against chattel slavery in British North America. Look directly at its governing engine: **Matthew 7:12** (*"doe to all men licke as we will be done ourselves; macking no difference of what generation, descent or Colour they are"*). Where Carolina Article 107 severed spiritual conscience from civil servitude, the Germantown signatories broke that split clean in half: *"Here is liberty of conscience wch is right and reasonable; here ought to be likewise liberty of the body."*
+Drafted nineteen years after Carolina's Articles 107–110 by four German-Dutch Quakers in Germantown, Pennsylvania—**Garret Hendericks, Derick up de Graeff, Francis Daniel Pastorius, and Abraham up de Graeff**—this document represents the earliest surviving public protest against chattel slavery in British North America. Its governing operational premise is **Matthew 7:12** ("doe to all men licke as we will be done ourselves; macking no difference of what generation, descent or Colour they are"). Where Carolina Article 107 walled off spiritual conscience from physical bondage, the Germantown signatories shattered that dualism in one sentence: "Here is liberty of conscience wch is right and reasonable; here ought to be likewise liberty of the body, except of evildoers, wch is an other case."
 
 ### Exhibit B — John Woolman (1754), Olaudah Equiano (1789) & William Wilberforce (May 12, 1789)
 
-> **John Woolman, *Some Considerations on the Keeping of Negroes* (Philadelphia, 1754):** When we remember that all nations are of one blood, that in this world we are but sojourners, that we are subject to the like afflictions and infirmities of body, the like disorders and frailties in mind, the like temptations, the same death, and the same judgment, and that the all-wise Being is Judge and Lord over us all, it seems to raise an idea of general brotherhood, and a disposition easy to be touched with a feeling of each other's afflictions...
+> **John Woolman, *Some Considerations on the Keeping of Negroes* (Philadelphia, 1754):** When we remember that all nations are of one blood, (Gen. iii. 20,) that in this world we are but sojourners, that we are subject to the like afflictions and infirmities of body, the like disorders and frailties in mind, the like temptations, the same death, and the same judgment, and that the all-wise Being is Judge and Lord over us all, it seems to raise an idea of general brotherhood, and a disposition easy to be touched with a feeling of each other's afflictions: but when we forget those things, and look chiefly at our outward circumstances, in this and some ages past, constantly retaining in our minds the distinction between us and them, with respect to our knowledge and improvement in things Divine, natural and artificial, our breasts being apt to be filled with fond notions of superiority, there is danger of erring in our conduct toward them.
 
 > **Olaudah Equiano, *The Interesting Narrative* (London, 1789):** O, ye nominal Christians! might not an African ask you, learned you this from your God, who says unto you, Do unto all men as you would men should do unto you? Is it not enough that we are torn from our country and friends to toil for your luxury and lust of gain? Must every tender feeling be likewise sacrificed to your avarice?
 
 > **William Wilberforce, House of Commons Speech (May 12, 1789):** Sir, the nature and all the circumstances of this trade are now laid open to us; we can no longer plead ignorance, we can not evade it; it is now an object placed before us, we can not pass it; we may spurn it, we may kick it out of our way, but we can not turn aside so as to avoid seeing it; for it is brought now so directly before our eyes that this House must decide, and must justify to all the world, and to their own consciences, the rectitude of the grounds and principles of their decision.
 
-These three texts trace a direct, verifiable chain of organized Christian labor across the Atlantic. Quaker tailor **John Woolman** walked thousands of miles across the colonies refusing to take free hospitality from slaveholders; his work alongside **Anthony Benezet** led the Philadelphia Yearly Meeting to ban Quaker slaveholding by **1776**. In London thirteen years later, formerly enslaved Christian writer **Olaudah Equiano** teamed with evangelical MP **William Wilberforce**, **Granville Sharp**, and **Thomas Clarkson** to turn church congregations and working-class British towns into the first mass-petition human-rights campaign in modern history—forcing Parliament to pass the **1807 Slave Trade Act** and the **1833 Slavery Abolition Act** against entrenched merchant capital.
+These three documents trace a continuous, verifiable chain of organized Christian mobilization across the Atlantic world. Quaker tailor **John Woolman** walked thousands of miles across the American colonies refusing uncompensated hospitality from slaveholding households—combining **Acts 17:26** phrasing ("of one blood") with Genesis 3:20's common human parentage—and alongside **Anthony Benezet** moved the Philadelphia Yearly Meeting to prohibit Quaker slaveholding by **1776**. In London thirteen years later, formerly enslaved Christian author **Olaudah Equiano** collaborated with evangelical parliamentarian **William Wilberforce**, **Granville Sharp**, and **Thomas Clarkson** to mobilize British congregations and working-class towns into the first mass-petition human-rights campaign in modern history, compelling Parliament to enact the **1807 Slave Trade Act** and the **1833 Slavery Abolition Act** against entrenched merchant capital.
 
 ### Exhibit C — William Lloyd Garrison (January 1, 1831) & John Brown (November 2, 1859)
 
-> **William Lloyd Garrison, *The Liberator* Vol. 1 No. 1 (Boston, January 1, 1831):** Assenting to the "self-evident truth" maintained in the American Declaration of Independence, "that all men are created equal, and endowed by their Creator with certain inalienable rights, among which are life, liberty and the pursuit of happiness," I shall strenuously contend for the immediate enfranchisement of our slave population... I will be as harsh as truth, and as uncompromising as justice. On this subject, I do not wish to think, or speak, or write, with moderation. No! no! Tell a man whose house is on fire to give a moderate alarm; tell him to moderately rescue his wife from the hands of the ravisher; tell the mother to gradually extricate her babe from the fire into which it has fallen;—but urge me not to use moderation in a cause like the present! I am in earnest—I will not equivocate—I will not excuse—I will not retreat a single inch—AND I WILL BE HEARD.
+> **William Lloyd Garrison, *The Liberator* Vol. 1 No. 1 (Boston, January 1, 1831):** Assenting to the "self-evident truth" maintained in the American Declaration of Independence, "that all men are created equal, and endowed by their Creator with certain inalienable rights, among which are life, liberty and the pursuit of happiness," I shall strenuously contend for the immediate enfranchisement of our slave population [...] I will be as harsh as truth, and as uncompromising as justice. On this subject, I do not wish to think, or speak, or write, with moderation. No! no! Tell a man whose house is on fire to give a moderate alarm; tell him to moderately rescue his wife from the hands of the ravisher; tell the mother to gradually extricate her babe from the fire into which it has fallen;—but urge me not to use moderation in a cause like the present! I am in earnest—I will not equivocate—I will not excuse—I will not retreat a single inch—AND I WILL BE HEARD.
 
-> **John Brown, Address to the Virginia Court (Charlestown, November 2, 1859):** This court acknowledges, as I suppose, the validity of the law of God. I see a book kissed here which I suppose to be the Bible, or at least the New Testament. That teaches me that all things whatsoever I would that men should do to me, I should do even so to them. It teaches me, further, to "remember them that are in bonds, as bound with them." I endeavored to act up to that instruction. I say I am yet too young to understand that God is any respecter of persons. I believe that to have interfered as I have done—as I have always freely admitted I have done—in behalf of His despised poor was not wrong, but right. Now, if it is deemed necessary that I should forfeit my life for the furtherance of the ends of justice, and mingle my blood further with the blood of my children and with the blood of millions in this slave country whose rights are disregarded by wicked, cruel, and unjust enactments—I submit; so let it be done!
+> **John Brown, Address to the Virginia Court (Charles Town, Virginia, November 2, 1859):** The court acknowledges, as I suppose, the validity of the law of God. I see a book kissed here which I suppose to be the Bible, or at least the New Testament. That teaches me that all things whatsoever I would that men should do to me, I should do even so to them. It teaches me further to "remember them that are in bonds, as bound with them." I endeavored to act up to that instruction. I say, I am too young to understand that God is any respecter of persons. I believe that to have interfered as I have done—as I have always freely admitted I have done—in behalf of His despised poor, was not wrong, but right. Now if it is deemed necessary that I should forfeit my life for the furtherance of the ends of justice, and mingle my blood further with the blood of my children and with the blood of millions in this slave country whose rights are disregarded by wicked, cruel, and unjust enactments—I submit; so let it be done!
 
-Notice both the continuity and the hard scriptural boundary here:
+These two exhibits establish both historical continuity and an unbending biblical boundary:
 
-- **Garrison's Dual Anchor:** Opening *The Liberator* in Boston after confessing his earlier compromise with gradualism at Park Street Church in 1829, Garrison welded the Declaration's *"Creator"* directly to prophetic urgency, launching the thirty-year moral pressure that joined Black Christian organizers like **Sojourner Truth**, **Harriet Tubman**, and **Frederick Douglass**, whose speeches are studied in [[SRC-20|our primary-text study of Lincoln and Douglass]].
-- **John Brown's Biblical Motive Tested Against Matthew 26:52:** Standing before the Virginia court after the October 1859 raid on Harpers Ferry, Brown cited **Matthew 7:12**, **Hebrews 13:3** (*"remember them that are in bonds, as bound with them"*), and **Acts 10:34** (*"God is no respecter of persons"*). Recording that fact honestly refutes secular rewrites that erase Christianity from radical abolitionism—yet **recording Brown's motive does not sanctify extra-legal bloodshed**. Three years before Harpers Ferry, Brown directed the May 1856 **Pottawatomie massacre** in Kansas, hacking five unarmed pro-slavery settlers to death at night; at Harpers Ferry itself, the very first casualty shot by his men was **Heyward Shepherd**, a free Black baggage master. Under **Matthew 26:52** (*"all they that take the sword shall perish with the sword"*) and **Romans 13:1–4**, private vigilante slaughter cannot be blessed as gospel obedience even when the legal order it strikes is monstrous.
+- **Garrison's Constitutional-Covenant Fusion:** Launching *The Liberator* in Boston after renouncing gradualist colonization at Park Street Church in 1829, Garrison fused the Declaration's Creator-anchored rights directly to prophetic immediacy, intensifying thirty years of national moral pressure alongside Black Christian organizers including **Sojourner Truth**, **Harriet Tubman**, and **Frederick Douglass**, examined in [[SRC-20|Abraham Lincoln (1861, 1865) and Frederick Douglass (1845, 1857): Primary-Text Study]].
+- **John Brown's Biblical Motive Measured Against Matthew 26:52:** Addressing the Virginia court following the October 1859 Harpers Ferry raid, Brown grounded his testimony explicitly in **Matthew 7:12**, **Hebrews 13:3** ("remember them that are in bonds, as bound with them"), and **Acts 10:34** ("God is no respecter of persons"). Recording that testimony accurately refutes secular histories that erase Christianity from militant abolitionism—yet **documenting Brown's scriptural motive does not legitimize extra-legal slaughter**. Three years prior to Harpers Ferry, Brown commanded the May 1856 **Pottawatomie massacre** in Kansas, killing five unarmed pro-slavery settlers at night; at Harpers Ferry itself, the first person fatally shot by his raiding party was **Heyward Shepherd**, a free Black baggage master. Under **Matthew 26:52** ("all they that take the sword shall perish with the sword") and **Romans 13:1–4**, private vigilante killing remains outside gospel obedience even when directed against a criminal legal system.
 
 ---
 
-## 6. Complicit Churches and Why the Bible Broke Slavery From Inside
+## 6. Complicit Churches and the Structural Asymmetry of Scripture
 
-An honest historical ledger never hides Christian complicity. Throughout the antebellum decades, wealthy planter-funded seminaries and Northern commercial pulpits twisted **Genesis 9:25** (Noah's curse on Canaan—which never mentioned skin color or Africa) and apostolic household codes to bless human auctions. Denominational fractures split the Methodist Episcopal Church in **1844** and created the Southern Baptist Convention in **1845** explicitly to protect slaveholding clergy and missionaries.
+An objective historical accounting never conceals ecclesiastical complicity. Across the antebellum decades, planter-financed seminaries and Northern commercial pulpits distorted **Genesis 9:25** (Noah's curse on Canaan, which mentions neither skin color nor Africa) and apostolic household instructions to sanctify slave auctions. Institutional splits divided the Methodist Episcopal Church in **1844** and founded the Southern Baptist Convention in **1845** explicitly to shield slaveholding clergy and mission boards.
 
-Yet look at the decisive structural asymmetry demonstrated across the primary texts above:
+Yet the primary texts assembled above reveal a sharp structural asymmetry between the two intellectual systems:
 
-- **Enlightenment Property Rationalism Accommodated Slavery Cleanly:** Carolina Article 107 separated private conscience from civil bondage; Locke's *"lawful war"* clause and Royal African Company shares coexisted with liberal property rights; Kant's racial taxonomy and Jefferson's natural-history *"suspicion"* offered rationalist cover for permanent hierarchy.
-- **Scripture Destabilized Pro-Slavery Theology From Its Own Pages:** Pro-slavery ministers could defend chattel auctions only by suppressing **Exodus 21:16** (which imposed the death penalty on kidnapping and selling human beings), **Matthew 7:12**, **Galatians 3:28**, and **Philemon 1:16**. The moment enslaved believers and abolitionists held the open King James Bible up beside planter sermons, slaveholding religion lost its footing—confirming Paul's load-bearing law in **Romans 11:17–18** that secular human-rights rhetoric inherited its anti-slavery verdict from a root it did not grow, an argument developed further in [[AP-12|our engagement with secular atheism]] and [[SRC-22|Tocqueville and Baldwin on America's Christian substrate]].
+- **Enlightenment Property Rationalism Integrated Slavery Without Internal Collapse:** Carolina Article 107 severed spiritual status from civil property; Locke's "lawful war" clause and Royal African Company investments operated smoothly alongside liberal contract theory; Kant's racial taxonomy (1775–1788) and Jefferson's natural-history "suspicion" (1785) supplied rationalist vocabulary for enduring caste hierarchy.
+- **Scripture Undermined Pro-Slavery Theology From Inside Its Own Canon:** Planter clergy could defend Atlantic chattel sales solely by concealing **Exodus 21:16** (imposing capital penalty on man-stealing and human sale), **Matthew 7:12**, **Galatians 3:28**, and **Philemon 1:16**. Whenever enslaved believers and abolitionist organizers opened the King James Bible beside planter apologetics, slaveholding theology lost textual stability—confirming Paul's structural law in **Romans 11:17–18** that modern secular human-rights language inherited its anti-slavery verdict from a root it did not plant, a thesis expanded across [[AP-12|Hard Atheist: Historicity of Jesus & Materialist Survival]], [[AP-18|Liberalism: Abstract Desk Rights vs. Producer Duty]], and [[SRC-22|Alexis de Tocqueville (1835, 1840) and James Baldwin (1963): Primary-Text Study]].
 
 ---
 
 ## 7. Comparative Structural Breakdown
 
-| Primary Source & Date | Verbatim Clause on the Bench | Operating Premise | Concrete Historical Action | Scriptural & Historical Verdict |
+| Primary Source & Date | Verbatim Clause | Operating Premise | Concrete Historical Action | Scriptural & Historical Verdict |
 | :--- | :--- | :--- | :--- | :--- |
-| **Carolina Constitutions Art. 107 & 110** *(1669)* | *"religion ought to alter nothing in any man's civil estate... absolute power and authority over his negro slaves"* | Privatizes Christianity as *"speculative opinions"* while locking chattel property above baptism | Enshrined absolute racial slavery in colonial charter law; Locke later invested in the Royal African Company | Direct violation of **Exodus 21:16** and **Philemon 1:16**; classic Gnostic split between soul and physical labor |
-| **Locke, *Two Treatises*** *(1689)* | *"vile and miserable... for an Englishman"* vs. *"perfect condition of slavery... lawful conqueror and a captive"* | Natural liberty for propertied English citizens paired with a *"lawful war"* slavery loophole | Underwrote liberal constitutionalism while leaving Atlantic slave-trade captives outside social contract | Partial truth against Stuart absolutism; failed the universal humanity test of **Galatians 3:28** |
-| **Kant, *Human Races* / *Teleological Principles* / *Perpetual Peace*** *(1775, 1788, 1795)* | *"lazy, soft, and dawdling"* (1777); *"lowest of all... racial differences"* (1788) vs. *"most horrible and deliberate slavery"* (1795) | Four-tier hereditary racial hierarchy (1775–1788) followed by late cosmopolitan anti-colonial critique (1795) | Built Europe's systematic philosophical race taxonomy; condemned Caribbean slavery only 107 years after Germantown | Proves abstract Enlightenment ethics lagged a full century behind covenanted Christian abolition |
-| **Jefferson, *Notes on Virginia* Q. XIV & XVIII** *(1785)* | *"inferior to the whites in the endowments both of body and mind"* vs. *"I tremble for my country when I reflect that God is just"* | Natural-history racial hierarchy blocking equal citizenship; passive wait for *"consent of the masters"* | Enslaved 600+ people at Monticello; freed ~10; estate auctioned over 100 people in 1827 | Exposes conscience paralyzed by property interest; judgment warning in Query XVIII proved prophetic in 1861 |
-| **Germantown Petition** *(1688)* & **Woolman** *(1754)* | *"liberty of conscience... ought to be likewise liberty of the body"* / *"all nations are of one blood"* | **Matthew 7:12** Golden Rule & **Acts 17:26** common human blood applied bodily without racial exception | Initiated North American abolition; drove Philadelphia Quakers to outlaw slaveholding by 1776 | Directly breaks Carolina Article 107's Gnostic quarantine and aligns faith with material liberation |
-| **Equiano & Wilberforce** *(1789)* | *"O, ye nominal Christians! learned you this from your God..."* / *"we can no longer plead ignorance"* | Prophetic exposure of nominal Christianity joined to organized parliamentary and church-petition labor | Mobilized British congregations to pass the **1807 Slave Trade Act** and **1833 Abolition Act** | Proves covenanted Christian organizing shattered imperial merchant capital where philosophy stalled |
-| **Garrison** *(1831)* & **John Brown** *(1859)* | *"I will be as harsh as truth"* / *"remember them that are in bonds, as bound with them"* | Immediate covenant abolition grounded in **Matthew 7:12**, **Hebrews 13:3**, and Declaration Creator-rights | Built radical abolitionist press; Brown's armed raid accelerated Civil War crisis | Abolitionist moral diagnosis holds under **Hebrews 13:3**; private vigilante killing fails **Matthew 26:52** |
+| **Carolina Constitutions Art. 107 & 110** *(1669)* | "religion ought to alter nothing in any man's civil estate... absolute power and authority over his negro slaves" | Privatizes Christianity as "speculative opinions" while elevating chattel title above baptism | Codified absolute racial bondage in colonial charter law; Locke later purchased Royal African Company shares | Direct breach of **Exodus 21:16** and **Philemon 1:16**; dualist severance of soul from physical labor |
+| **Locke, *Two Treatises*** *(1689)* | "vile and miserable... an Englishman" vs. "perfect condition of slavery... lawful conqueror and a captive" | Natural liberty for propertied English citizens paired with a "lawful war" slavery exemption | Grounded liberal constitutionalism while leaving Atlantic captives outside contractual protection | Sound critique of Stuart absolutism; fails universal human equality under **Galatians 3:28** |
+| **Kant, *Human Races* / *Teleological Principles* / *Perpetual Peace*** *(1775, 1788, 1795)* | "lazy, soft, and dawdling" (1777); "lowest of all... racial differences" (1788) vs. "most horrible and deliberate slavery" (1795) | Four-tier hereditary racial hierarchy (1775–1788) followed by late cosmopolitan anti-colonial indictment (1795) | Constructed systematic European philosophical race theory; condemned Caribbean slavery 107 years after Germantown | Demonstrates abstract Enlightenment ethics lagged more than a century behind covenanted Christian abolition |
+| **Jefferson, *Notes on Virginia* Q. XIV & XVIII** *(1785)* | "inferior to the whites in the endowments both of body and mind" vs. "I tremble for my country when I reflect that God is just" | Natural-history racial taxonomy blocking integrated citizenship; passive waiting for "consent of the masters" | Held 600+ enslaved people; freed ~10; estate auctioned over 100 people in January 1827 | Exposes moral foresight paralyzed by property interest; Query XVIII judgment warning materialized in 1861 |
+| **Germantown Petition** *(1688)* & **Woolman** *(1754)* | "liberty of conscience... ought to be likewise liberty of the body" / "all nations are of one blood" | **Matthew 7:12** reciprocity and common human blood applied bodily without racial exception | Initiated North American abolitionism; drove Philadelphia Yearly Meeting to ban slaveholding by 1776 | Shatters Carolina Article 107's spiritual quarantine and unifies faith with physical emancipation |
+| **Equiano & Wilberforce** *(1789)* | "O, ye nominal Christians! [...] learned you this from your God..." / "we can no longer plead ignorance" | Prophetic indictment of nominal Christianity joined to mass church-petition and parliamentary labor | Mobilized British congregations to pass the **1807 Slave Trade Act** and **1833 Abolition Act** | Proves covenanted Christian organizing broke imperial slave-trading capital where salon philosophy stalled |
+| **Garrison** *(1831)* & **John Brown** *(1859)* | "I will be as harsh as truth" / "remember them that are in bonds, as bound with them" | Immediate covenant abolition anchored in **Matthew 7:12**, **Hebrews 13:3**, and Creator-given rights | Built radical abolitionist press; Harpers Ferry accelerated national sectional crisis | Moral diagnosis holds under **Hebrews 13:3**; extra-legal vigilante killing fails **Matthew 26:52** |
 
 ---
 
 ## 8. Scriptural Alignment & Morphological Reference (OSHB & SBLGNT / MorphGNT)
 
-> **KJV (Exodus 21:16):** *"And he that stealeth a man, and selleth him, or if he be found in his hand, he shall surely be put to death."*  
-> **KJV (Matthew 7:12):** *"Therefore all things whatsoever ye would that men should do to you, do ye even so to them: for this is the law and the prophets."*  
-> **KJV (Romans 11:17–18):** *"And if some of the branches be broken off, and thou, being a wild olive tree, wert graffed in among them, and with them partakest of the root and fatness of the olive tree; Boast not against the branches. But if thou boast, thou bearest not the root, but the root thee."*  
-> **KJV (Galatians 3:28):** *"There is neither Jew nor Greek, there is neither bond nor free, there is neither male nor female: for ye are all one in Christ Jesus."*  
-> **KJV (Philemon 1:16):** *"Not now as a servant, but above a servant, a brother beloved, specially to me, but how much more unto thee, both in the flesh, and in the Lord?"*  
-> **KJV (Hebrews 13:3):** *"Remember them that are in bonds, as bound with them; and them which suffer adversity, as being yourselves also in the body."*  
+### Exodus 21:16 — Capital Penalty Against Man-Stealing and Human Sale
+
+> **KJV (Exodus 21:16):** *"And he that stealeth a man, and selleth him, or if he be found in his hand, he shall surely be put to death."*
+
+> **Hebrew (OSHB — Exodus 21:16):**
+> וְ/גֹנֵ֨ב אִ֧ישׁ וּ/מְכָר֛/וֹ וְ/נִמְצָ֥א בְ/יָד֖/וֹ מ֥וֹת יוּמָֽת
+
+| # | Surface | Lemma / Root | English Meaning | Grammar |
+|---:|---|---|---|---|
+| 1 | וְ/גֹנֵ֨ב | H1589 | and one who steals | Conj / Verb Qal Act Ptcp Masc Sg Abs (HC/Vqrmsa) |
+| 2 | אִ֧ישׁ | H376 | a man / person | Noun Masc Sg Abs (HNcmsa) |
+| 3 | וּ/מְכָר֛/וֹ | H4376 | and sells him | Conj / Verb Qal SeqPerf 3ms / 3ms Suff (HC/Vqq3ms/Sp3ms) |
+| 4 | וְ/נִמְצָ֥א | H4672 | or he is found | Conj / Verb Niphal SeqPerf 3ms (HC/VNq3ms) |
+| 5 | בְ/יָד֖/וֹ | H3027 | in his hand | Prep / Noun Both Sg Const / 3ms Suff (HR/Ncbsc/Sp3ms) |
+| 6 | מ֥וֹת | H4191 | dying / surely | Verb Qal InfAbs (HVqa) |
+| 7 | יוּמָֽת | H4191 | he shall be put to death | Verb Hophal Impf 3ms (HVHi3ms) |
+
+Exodus 21:16 imposes the maximum covenant capital statute directly upon the kidnapping and commercial sale of human beings condemned in the 1688 Germantown Petition and Equiano's 1789 *Narrative*.
+
+### Matthew 7:12 — Universal Reciprocity Without Racial Exemption
+
+> **KJV (Matthew 7:12):** *"Therefore all things whatsoever ye would that men should do to you, do ye even so to them: for this is the law and the prophets."*
+
+> **Greek (SBLGNT — Matthew 7:12):**
+> Πάντα οὖν ὅσα ἐὰν θέλητε ἵνα ποιῶσιν ὑμῖν οἱ ἄνθρωποι, οὕτως καὶ ὑμεῖς ποιεῖτε αὐτοῖς· οὗτος γάρ ἐστιν ὁ νόμος καὶ οἱ προφῆται.
+
+| # | Surface | Lemma / Root | English Meaning | Grammar |
+|---:|---|---|---|---|
+| 1 | Πάντα | πᾶς | all things | Adj Acc Pl Neut (----APN-) |
+| 2 | οὖν | οὖν | therefore | Conj (--------) |
+| 3 | ὅσα | ὅσος | as many as / whatsoever | RelPron Acc Pl Neut (----APN-) |
+| 4 | ἐὰν | ἐάν | [contingency particle] | Part (--------) |
+| 5 | θέλητε | θέλω | you wish / would | Verb Pres Act Subj 2nd Pl (2PAS-P--) |
+| 6 | ἵνα | ἵνα | that | Conj (--------) |
+| 7 | ποιῶσιν | ποιέω | they should do | Verb Pres Act Subj 3rd Pl (3PAS-P--) |
+| 8 | ὑμῖν | σύ | to you | PersPron Dat Pl (----DP--) |
+| 9 | οἱ | ὁ | the | Art Nom Pl Masc (----NPM-) |
+| 10 | ἄνθρωποι, | ἄνθρωπος | people / men | Noun Nom Pl Masc (----NPM-) |
+| 11 | οὕτως | οὕτω(ς) | thus / so | Adv (--------) |
+| 12 | καὶ | καί | also | Adv (--------) |
+| 13 | ὑμεῖς | σύ | you | PersPron Nom Pl (----NP--) |
+| 14 | ποιεῖτε | ποιέω | do / practice | Verb Pres Act Imp 2nd Pl (2PAD-P--) |
+| 15 | αὐτοῖς· | αὐτός | to them | PersPron Dat Pl Masc (----DPM-) |
+| 16 | οὗτος | οὗτος | this | DemPron Nom Sg Masc (----NSM-) |
+| 17 | γάρ | γάρ | for | Conj (--------) |
+| 18 | ἐστιν | εἰμί | is | Verb Pres Act Ind 3rd Sg (3PAI-S--) |
+| 19 | ὁ | ὁ | the | Art Nom Sg Masc (----NSM-) |
+| 20 | νόμος | νόμος | law | Noun Nom Sg Masc (----NSM-) |
+| 21 | καὶ | καί | and | Conj (--------) |
+| 22 | οἱ | ὁ | the | Art Nom Pl Masc (----NPM-) |
+| 23 | προφῆται. | προφήτης | prophets | Noun Nom Pl Masc (----NPM-) |
+
+Matthew 7:12 functioned as the shared operational axiom cited explicitly in the 1688 Germantown Petition, Equiano's 1789 indictment, and John Brown's 1859 courtroom address to dismantle racial double standards.
+
+### Romans 11:17–18 — Grafted Branches Dependent on the Root
+
+> **KJV (Romans 11:17–18):** *"And if some of the branches be broken off, and thou, being a wild olive tree, wert graffed in among them, and with them partakest of the root and fatness of the olive tree; Boast not against the branches. But if thou boast, thou bearest not the root, but the root thee."*
+
+> **Greek (SBLGNT — Romans 11:17–18):**
+> Εἰ δέ τινες τῶν κλάδων ἐξεκλάσθησαν, σὺ δὲ ἀγριέλαιος ὢν ἐνεκεντρίσθης ἐν αὐτοῖς καὶ συγκοινωνὸς τῆς ῥίζης τῆς πιότητος τῆς ἐλαίας ἐγένου, μὴ κατακαυχῶ τῶν κλάδων· εἰ δὲ κατακαυχᾶσαι, οὐ σὺ τὴν ῥίζαν βαστάζεις ἀλλὰ ἡ ῥίζα σέ.
+
+| # | Surface | Lemma / Root | English Meaning | Grammar |
+|---:|---|---|---|---|
+| 17:1 | Εἰ | εἰ | if | Conj (--------) |
+| 17:2 | δέ | δέ | and / but | Conj (--------) |
+| 17:3 | τινες | τις | some | IndefPron Nom Pl Masc (----NPM-) |
+| 17:4 | τῶν | ὁ | of the | Art Gen Pl Masc (----GPM-) |
+| 17:5 | κλάδων | κλάδος | branches | Noun Gen Pl Masc (----GPM-) |
+| 17:6 | ἐξεκλάσθησαν, | ἐκκλάω | were broken off | Verb Aor Pass Ind 3rd Pl (3API-P--) |
+| 17:7 | σὺ | σύ | you | PersPron Nom Sg (----NS--) |
+| 17:8 | δὲ | δέ | and / yet | Conj (--------) |
+| 17:9 | ἀγριέλαιος | ἀγριέλαιος | wild olive | Noun Nom Sg Fem (----NSF-) |
+| 17:10 | ὢν | εἰμί | being | Verb Pres Act Ptcp Nom Sg Masc (-PAPNSM-) |
+| 17:11 | ἐνεκεντρίσθης | ἐγκεντρίζω | were grafted in | Verb Aor Pass Ind 2nd Sg (2API-S--) |
+| 17:12 | ἐν | ἐν | among | Prep (--------) |
+| 17:13 | αὐτοῖς | αὐτός | them | PersPron Dat Pl Masc (----DPM-) |
+| 17:14 | καὶ | καί | and | Conj (--------) |
+| 17:15 | συγκοινωνὸς | συγκοινωνός | co-partaker | Noun Nom Sg Masc (----NSM-) |
+| 17:16 | τῆς | ὁ | of the | Art Gen Sg Fem (----GSF-) |
+| 17:17 | ῥίζης | ῥίζα | root | Noun Gen Sg Fem (----GSF-) |
+| 17:18 | τῆς | ὁ | of the | Art Gen Sg Fem (----GSF-) |
+| 17:19 | πιότητος | πιότης | richness / fatness | Noun Gen Sg Fem (----GSF-) |
+| 17:20 | τῆς | ὁ | of the | Art Gen Sg Fem (----GSF-) |
+| 17:21 | ἐλαίας | ἐλαία | olive tree | Noun Gen Sg Fem (----GSF-) |
+| 17:22 | ἐγένου, | γίνομαι | became | Verb Aor Mid Ind 2nd Sg (2AMI-S--) |
+| 18:1 | μὴ | μή | not | Adv (--------) |
+| 18:2 | κατακαυχῶ | κατακαυχάομαι | boast against | Verb Pres Mid Imp 2nd Sg (2PMD-S--) |
+| 18:3 | τῶν | ὁ | the | Art Gen Pl Masc (----GPM-) |
+| 18:4 | κλάδων· | κλάδος | branches | Noun Gen Pl Masc (----GPM-) |
+| 18:5 | εἰ | εἰ | if | Conj (--------) |
+| 18:6 | δὲ | δέ | but | Conj (--------) |
+| 18:7 | κατακαυχᾶσαι, | κατακαυχάομαι | you boast | Verb Pres Mid Ind 2nd Sg (2PMI-S--) |
+| 18:8 | οὐ | οὐ | not | Adv (--------) |
+| 18:9 | σὺ | σύ | you | PersPron Nom Sg (----NS--) |
+| 18:10 | τὴν | ὁ | the | Art Acc Sg Fem (----ASF-) |
+| 18:11 | ῥίζαν | ῥίζα | root | Noun Acc Sg Fem (----ASF-) |
+| 18:12 | βαστάζεις | βαστάζω | support / bear | Verb Pres Act Ind 2nd Sg (2PAI-S--) |
+| 18:13 | ἀλλὰ | ἀλλά | but | Conj (--------) |
+| 18:14 | ἡ | ὁ | the | Art Nom Sg Fem (----NSF-) |
+| 18:15 | ῥίζα | ῥίζα | root | Noun Nom Sg Fem (----NSF-) |
+| 18:16 | σέ. | σύ | you | PersPron Acc Sg (----AS--) |
+
+Romans 11:17–18 defines Volume II Chapter 14's historical dependency thesis: secular human-rights branches stand on a covenanted moral root they neither originated nor can replace.
+
+### Galatians 3:28 — Abolition of Master-Chattel Caste Ranking
+
+> **KJV (Galatians 3:28):** *"There is neither Jew nor Greek, there is neither bond nor free, there is neither male nor female: for ye are all one in Christ Jesus."*
+
+> **Greek (SBLGNT — Galatians 3:28):**
+> οὐκ ἔνι Ἰουδαῖος οὐδὲ Ἕλλην, οὐκ ἔνι δοῦλος οὐδὲ ἐλεύθερος, οὐκ ἔνι ἄρσεν καὶ θῆλυ· πάντες γὰρ ὑμεῖς εἷς ἐστε ἐν Χριστῷ Ἰησοῦ.
+
+| # | Surface | Lemma / Root | English Meaning | Grammar |
+|---:|---|---|---|---|
+| 1 | οὐκ | οὐ | not | Adv (--------) |
+| 2 | ἔνι | ἔνι | there is | Verb Pres Act Ind 3rd Sg (3PAI-S--) |
+| 3 | Ἰουδαῖος | Ἰουδαῖος | Jew | Adj Nom Sg Masc (----NSM-) |
+| 4 | οὐδὲ | οὐδέ | nor | Conj (--------) |
+| 5 | Ἕλλην, | Ἕλλην | Greek | Noun Nom Sg Masc (----NSM-) |
+| 6 | οὐκ | οὐ | not | Adv (--------) |
+| 7 | ἔνι | ἔνι | there is | Verb Pres Act Ind 3rd Sg (3PAI-S--) |
+| 8 | δοῦλος | δοῦλος | slave / bond | Noun Nom Sg Masc (----NSM-) |
+| 9 | οὐδὲ | οὐδέ | nor | Conj (--------) |
+| 10 | ἐλεύθερος, | ἐλεύθερος | free | Adj Nom Sg Masc (----NSM-) |
+| 11 | οὐκ | οὐ | not | Adv (--------) |
+| 12 | ἔνι | ἔνι | there is | Verb Pres Act Ind 3rd Sg (3PAI-S--) |
+| 13 | ἄρσεν | ἄρσην | male | Adj Nom Sg Neut (----NSN-) |
+| 14 | καὶ | καί | and | Conj (--------) |
+| 15 | θῆλυ· | θῆλυς | female | Adj Nom Sg Neut (----NSN-) |
+| 16 | πάντες | πᾶς | all | Adj Nom Pl Masc (----NPM-) |
+| 17 | γὰρ | γάρ | for | Conj (--------) |
+| 18 | ὑμεῖς | σύ | you | PersPron Nom Pl (----NP--) |
+| 19 | εἷς | εἷς | one | Adj Nom Sg Masc (----NSM-) |
+| 20 | ἐστε | εἰμί | are | Verb Pres Act Ind 2nd Pl (2PAI-P--) |
+| 21 | ἐν | ἐν | in | Prep (--------) |
+| 22 | Χριστῷ | Χριστός | Christ | Noun Dat Sg Masc (----DSM-) |
+| 23 | Ἰησοῦ. | Ἰησοῦς | Jesus | Noun Dat Sg Masc (----DSM-) |
+
+### Philemon 1:16 — Brotherhood "Both in the Flesh, and in the Lord"
+
+> **KJV (Philemon 1:16):** *"Not now as a servant, but above a servant, a brother beloved, specially to me, but how much more unto thee, both in the flesh, and in the Lord."*
+
+> **Greek (SBLGNT — Philemon 1:16):**
+> οὐκέτι ὡς δοῦλον ἀλλὰ ὑπὲρ δοῦλον, ἀδελφὸν ἀγαπητόν, μάλιστα ἐμοί, πόσῳ δὲ μᾶλλον σοὶ καὶ ἐν σαρκὶ καὶ ἐν κυρίῳ.
+
+| # | Surface | Lemma / Root | English Meaning | Grammar |
+|---:|---|---|---|---|
+| 1 | οὐκέτι | οὐκέτι | no longer | Adv (--------) |
+| 2 | ὡς | ὡς | as | Conj (--------) |
+| 3 | δοῦλον | δοῦλος | slave / servant | Noun Acc Sg Masc (----ASM-) |
+| 4 | ἀλλὰ | ἀλλά | but | Conj (--------) |
+| 5 | ὑπὲρ | ὑπέρ | above / more than | Prep (--------) |
+| 6 | δοῦλον, | δοῦλος | slave / servant | Noun Acc Sg Masc (----ASM-) |
+| 7 | ἀδελφὸν | ἀδελφός | brother | Noun Acc Sg Masc (----ASM-) |
+| 8 | ἀγαπητόν, | ἀγαπητός | beloved | Adj Acc Sg Masc (----ASM-) |
+| 9 | μάλιστα | μάλιστα | especially | Adv (--------) |
+| 10 | ἐμοί, | ἐγώ | to me | PersPron Dat Sg (----DS--) |
+| 11 | πόσῳ | πόσος | by how much | InterrogPron Dat Sg Neut (----DSN-) |
+| 12 | δὲ | δέ | and / but | Conj (--------) |
+| 13 | μᾶλλον | μᾶλλον | more | Adv (--------) |
+| 14 | σοὶ | σύ | to you | PersPron Dat Sg (----DS--) |
+| 15 | καὶ | καί | both | Conj (--------) |
+| 16 | ἐν | ἐν | in | Prep (--------) |
+| 17 | σαρκὶ | σάρξ | flesh | Noun Dat Sg Fem (----DSF-) |
+| 18 | καὶ | καί | and | Conj (--------) |
+| 19 | ἐν | ἐν | in | Prep (--------) |
+| 20 | κυρίῳ. | κύριος | the Lord | Noun Dat Sg Masc (----DSM-) |
+
+Philemon 1:16 overturns Carolina Article 107 directly by uniting bodily liberation and covenant standing—"both in the flesh, and in the Lord."
+
+### Hebrews 13:3 — Embodied Solidarity with the Imprisoned
+
+> **KJV (Hebrews 13:3):** *"Remember them that are in bonds, as bound with them; and them which suffer adversity, as being yourselves also in the body."*
+
+> **Greek (SBLGNT — Hebrews 13:3):**
+> μιμνῄσκεσθε τῶν δεσμίων ὡς συνδεδεμένοι, τῶν κακουχουμένων ὡς καὶ αὐτοὶ ὄντες ἐν σώματι.
+
+| # | Surface | Lemma / Root | English Meaning | Grammar |
+|---:|---|---|---|---|
+| 1 | μιμνῄσκεσθε | μιμνῄσκομαι | remember | Verb Pres Mid Imp 2nd Pl (2PMD-P--) |
+| 2 | τῶν | ὁ | those | Art Gen Pl Masc (----GPM-) |
+| 3 | δεσμίων | δέσμιος | prisoners / bound ones | Noun Gen Pl Masc (----GPM-) |
+| 4 | ὡς | ὡς | as | Conj (--------) |
+| 5 | συνδεδεμένοι, | συνδέομαι | having been bound together with | Verb Perf Pass Ptcp Nom Pl Masc (-XPPNPM-) |
+| 6 | τῶν | ὁ | those | Art Gen Pl Masc (----GPM-) |
+| 7 | κακουχουμένων | κακουχέομαι | being mistreated | Verb Pres Pass Ptcp Gen Pl Masc (-PPPGPM-) |
+| 8 | ὡς | ὡς | as | Conj (--------) |
+| 9 | καὶ | καί | also | Adv (--------) |
+| 10 | αὐτοὶ | αὐτός | yourselves | PersPron Nom Pl Masc (----NPM-) |
+| 11 | ὄντες | εἰμί | being | Verb Pres Act Ptcp Nom Pl Masc (-PAPNPM-) |
+| 12 | ἐν | ἐν | in | Prep (--------) |
+| 13 | σώματι. | σῶμα | a body | Noun Dat Sg Neut (----DSN-) |
+
+### Matthew 26:52 — The Scriptural Check Against Vigilante Violence
+
 > **KJV (Matthew 26:52):** *"Then said Jesus unto him, Put up again thy sword into his place: for all they that take the sword shall perish with the sword."*
 
-| Passage | Original Form (OSHB / SBLGNT) | Strong's / Lemma | Verified Morphology | KJV Rendering | Structural Correspondence |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **Exod 21:16** | `וְגֹנֵב ... וּמְכָרוֹ ... מוֹת יוּמָת` | `H1589` + `H4376` + `H4191` | `HC/Vqrmsa` + `HC/Vqq3ms/Sp3ms` + `HVqa` + `HVHi3ms` | **"stealeth ... selleth him ... surely be put to death"** | Imposes the heaviest covenant capital sentence directly on the Atlantic man-stealing and slave-trading mechanism condemned in 1688 and 1789. |
-| **Matt 7:12** | `θέλητε ... ποιῶσιν ... ποιεῖτε ... νόμος` | `θέλω` + `ποιέω` + `νόμος` | `2PAS-P--` + `3PAS-P--` + `2PAD-P--` + `----NSM-` | **"ye would ... should do ... do ye ... law"** | Exact operational axiom cited in the 1688 Germantown Petition, Equiano's 1789 Narrative, and Brown's 1859 address to dissolve racial double standards. |
-| **Rom 11:17–18** | `κλάδων ... ῥίζης ... κατακαυχῶ ... βαστάζεις` | `κλάδος` + `ῥίζα` + `κατακαυχάομαι` + `βαστάζω` | `----GPM-` + `----GSF-` + `2PMD-S--` + `2PAI-S--` | **"branches ... root ... Boast not ... bearest"** | Defines the structural dependency of Volume II Chapter 14: modern human-rights branches stand on a covenanted root they neither planted nor can replace. |
-| **Gal 3:28** | `δοῦλος ... ἐλεύθερος ... εἷς` | `δοῦλος` + `ἐλεύθερος` + `εἷς` | `----NSM-` + `----NSM-` + `----NSM-` | **"bond ... free ... one"** | Shatters master-chattel caste ranking inside the body of Christ, leaving pro-slavery theology structurally indefensible. |
-| **Phlm 1:16** | `δοῦλον ... ἀδελφὸν ἀγαπητόν` | `δοῦλος` + `ἀδελφός` + `ἀγαπητός` | `----ASM-` + `----ASM-` + `----ASM-` | **"servant ... brother beloved"** | Directly overturns Carolina Article 107's separation of baptism from civil estate by redefining Onesimus *"both in the flesh, and in the Lord."* |
-| **Heb 13:3** | `μιμνῄσκεσθε δεσμίων ... συνδεδεμένοι ... κακουχουμένων` | `μιμνῄσκομαι` + `δέσμιος` + `συνδέομαι` + `κακουχέομαι` | `2PMD-P--` + `----GPM-` + `-XPPNPM-` + `-PPPGPM-` | **"Remember them that are in bonds ... bound with them ... suffer adversity"** | Grounds embodied solidarity with the captive (*"yourselves also in the body"*) rather than distant philosophical sympathy. |
-| **Matt 26:52** | `μάχαιράν ... μαχαίρῃ ἀπολοῦνται` | `μάχαιρα` + `ἀπόλλυμι` | `----ASF-` + `----DSF-` + `3FMI-P--` | **"sword ... perish with the sword"** | Sets the firm biblical check on private vigilante violence—distinguishing John Brown's genuine covenant indictment of slavery from extra-legal killing. |
+> **Greek (SBLGNT — Matthew 26:52):**
+> τότε λέγει αὐτῷ ὁ Ἰησοῦς· Ἀπόστρεψον τὴν μάχαιράν σου εἰς τὸν τόπον αὐτῆς, πάντες γὰρ οἱ λαβόντες μάχαιραν ἐν μαχαίρῃ ἀπολοῦνται·
 
-When modern secular culture forgets which primary texts accommodated chattel property and which texts broke it apart from within, it loses the load-bearing grammar needed to confront contemporary debt bondage, prison labor, and global supply-chain extraction dressed up as consenting contract law—themes carried outward across [[FND-04|patriotic internationalism and national repentance]] and [[AP-17|our audit of liberal individualism]].
+| # | Surface | Lemma / Root | English Meaning | Grammar |
+|---:|---|---|---|---|
+| 1 | τότε | τότε | then | Adv (--------) |
+| 2 | λέγει | λέγω | says | Verb Pres Act Ind 3rd Sg (3PAI-S--) |
+| 3 | αὐτῷ | αὐτός | to him | PersPron Dat Sg Masc (----DSM-) |
+| 4 | ὁ | ὁ | the | Art Nom Sg Masc (----NSM-) |
+| 5 | Ἰησοῦς· | Ἰησοῦς | Jesus | Noun Nom Sg Masc (----NSM-) |
+| 6 | Ἀπόστρεψον | ἀποστρέφω | return / put back | Verb Aor Act Imp 2nd Sg (2AAD-S--) |
+| 7 | τὴν | ὁ | the | Art Acc Sg Fem (----ASF-) |
+| 8 | μάχαιράν | μάχαιρα | sword | Noun Acc Sg Fem (----ASF-) |
+| 9 | σου | σύ | your | PersPron Gen Sg (----GS--) |
+| 10 | εἰς | εἰς | into | Prep (--------) |
+| 11 | τὸν | ὁ | the | Art Acc Sg Masc (----ASM-) |
+| 12 | τόπον | τόπος | place | Noun Acc Sg Masc (----ASM-) |
+| 13 | αὐτῆς, | αὐτός | of it / its | PersPron Gen Sg Fem (----GSF-) |
+| 14 | πάντες | πᾶς | all | Adj Nom Pl Masc (----NPM-) |
+| 15 | γὰρ | γάρ | for | Conj (--------) |
+| 16 | οἱ | ὁ | those who | Art Nom Pl Masc (----NPM-) |
+| 17 | λαβόντες | λαμβάνω | having taken | Verb Aor Act Ptcp Nom Pl Masc (-AAPNPM-) |
+| 18 | μάχαιραν | μάχαιρα | a sword | Noun Acc Sg Fem (----ASF-) |
+| 19 | ἐν | ἐν | by / with | Prep (--------) |
+| 20 | μαχαίρῃ | μάχαιρα | a sword | Noun Dat Sg Fem (----DSF-) |
+| 21 | ἀπολοῦνται· | ἀπόλλυμι | shall perish | Verb Fut Mid Ind 3rd Pl (3FMI-P--) |
+
+When modern secular discourse erases which primary texts accommodated chattel property and which texts shattered it from within, it surrenders the historical grammar required to confront contemporary debt bondage, prison labor, and global supply-chain extraction masked behind formal contract law—structural dynamics traced further in [[FND-04|Why Americanism? — Patriotic Internationalism, Anti-Historical Nihilism & National Repentance]] and [[AP-17|Liberalism: Atomized Individualism vs. Sub-Object Reality]].
 
 ---
 
-### Related Readings
-- [[AX-09|The Christian Substrate Thesis]]
+### Related Sources & Encyclopedia Entries
 - [[FND-04|Why Americanism? — Patriotic Internationalism, Anti-Historical Nihilism & National Repentance]]
+- [[AX-09|The Christian Substrate Thesis]]
 - [[SRC-19|Thomas Paine, the Declaration, U.S. Constitution & Bill of Rights: Primary-Text Study]]
 - [[SRC-20|Abraham Lincoln (1861, 1865) and Frederick Douglass (1845, 1857): Primary-Text Study]]
-- [[SRC-22|Alexis de Tocqueville & James Baldwin on America's Christian Substrate]]
-- [[AP-12|Secular Atheism & New Atheism: Substrate Amnesia]]
+- [[SRC-22|Alexis de Tocqueville (1835, 1840) and James Baldwin (1963): Primary-Text Study]]
+- [[AP-12|Hard Atheist: Historicity of Jesus & Materialist Survival]]
 - [[AP-17|Liberalism: Atomized Individualism vs. Sub-Object Reality]]
 - [[AP-18|Liberalism: Abstract Desk Rights vs. Producer Duty]]

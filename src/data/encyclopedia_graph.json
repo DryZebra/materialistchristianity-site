@@ -331,12 +331,15 @@
       "category": "core-axioms",
       "status": "published",
       "priority": 1,
-      "summary": "Map the objective survival mechanics inside Scripture without telling believers what their faith 'really' is or inventing a new Jesus.",
+      "summary": "Maps the objective survival engineering embedded inside Scripture transparently—honoring the 2,026-year historic Church, refusing to invent a counterfeit gospel, and translating lived operational knack into an inspectable public blueprint.",
       "book_refs": [
-        "Vol II, Ch. 04-06"
+        "Vol I, Ch. 07",
+        "Vol I, Ch. 11",
+        "Vol II, Ch. 01-06"
       ],
       "scripture_anchors": [
         "Isa 55:11",
+        "1Cor 3:10",
         "1Cor 15:3",
         "Acts 17:23"
       ],
@@ -345,7 +348,8 @@
       ],
       "related": [
         "AX-14",
-        "AP-06"
+        "AP-06",
+        "SRC-01"
       ],
       "grammatical_kind": "clause_maxim"
     },
@@ -965,13 +969,16 @@
       "category": "theology",
       "status": "published",
       "priority": 1,
-      "summary": "True trust always moves physical hands; divorced from labor and mercy, verbal assent is dead.",
+      "summary": "Faith operates as verifiable trust—the expectation of consequence that moves physical hands; divorced from labor, honesty, and mercy, verbal assent carries zero load.",
       "book_refs": [
-        "Vol I, Ch. 1",
-        "Vol II, Ch. 02"
+        "Vol I, Ch. 01",
+        "Vol I, Ch. 05",
+        "Vol I, Ch. 07",
+        "Vol II, Ch. 02",
+        "Vol II, Ch. 16"
       ],
       "scripture_anchors": [
-        "Jas 2:17",
+        "Jas 2:17-19",
         "Matt 7:21"
       ],
       "prerequisites": [
@@ -980,7 +987,9 @@
       ],
       "related": [
         "AP-04",
-        "AP-08"
+        "AP-08",
+        "SC-07",
+        "SRC-04"
       ],
       "grammatical_kind": "doctrine_noun"
     },
@@ -992,13 +1001,16 @@
       "category": "theology",
       "status": "published",
       "priority": 2,
-      "summary": "Aligning human intent with the Creator's timeline rather than treating God like a cosmic vending machine.",
+      "summary": "Aligning human intent, appetite, and daily labor with objective covenant reality—calibrating the operator against an external standard rather than treating prayer as transactional manipulation.",
       "book_refs": [
-        "Vol I, Ch. 7",
+        "Vol I, Ch. 07",
+        "Vol II, Ch. 08",
+        "Vol II, Ch. 09",
         "Vol II, Ch. 16"
       ],
       "scripture_anchors": [
-        "Matt 6:9",
+        "Matt 6:9-10",
+        "Luke 22:42",
         "Jas 4:3"
       ],
       "prerequisites": [
@@ -1006,7 +1018,8 @@
         "TH-01"
       ],
       "related": [
-        "SC-07"
+        "SC-07",
+        "SRC-04"
       ],
       "grammatical_kind": "doctrine_noun"
     },
@@ -1171,14 +1184,16 @@
       "category": "theology",
       "status": "published",
       "priority": 2,
-      "summary": "The ekklesia as a concrete mutual-aid body practicing Scripture rather than an extractive credential guild.",
+      "summary": "The called-out assembly operating as an embodied mutual-aid body practicing Scripture, guarding shared aquifers of trust, and outlasting imperial extraction rather than functioning as a closed credential guild.",
       "book_refs": [
-        "Vol I, Ch. 8",
-        "Vol II, Ch. 13-15"
+        "Vol I, Ch. 08",
+        "Vol II, Ch. 13-15",
+        "Vol II, Ch. 16",
+        "Vol II, Ch. 19"
       ],
       "scripture_anchors": [
-        "Acts 2:42",
-        "1Cor 12:25"
+        "Acts 2:42-45",
+        "1Cor 12:25-26"
       ],
       "prerequisites": [
         "AX-08",
@@ -1188,7 +1203,8 @@
       "related": [
         "AP-05",
         "AP-10",
-        "RD-10"
+        "RD-10",
+        "TH-07"
       ],
       "grammatical_kind": "doctrine_noun"
     },
@@ -1355,20 +1371,27 @@
       "category": "old-testament",
       "status": "published",
       "priority": 2,
-      "summary": "Stability amid collapsing empires and direct indictment of corrupt judges who shield the wicked.",
+      "summary": "Steadfast structural footing amid political collapse paired with God's direct judicial indictment of corrupt magistrates who shield predatory power.",
       "book_refs": [
-        "Vol II, Ch. 11, 15"
+        "Vol I, Ch. 07",
+        "Vol I, Ch. 08",
+        "Vol II, Ch. 11",
+        "Vol II, Ch. 15",
+        "Vol II, Ch. 16"
       ],
       "scripture_anchors": [
-        "Ps 46:1",
-        "Ps 82:3"
+        "Ps 46:1-3",
+        "Ps 46:10",
+        "Ps 82:1-5"
       ],
       "prerequisites": [
         "AX-12",
         "TH-01"
       ],
       "related": [
-        "RD-02"
+        "RD-02",
+        "SC-04",
+        "TH-07"
       ],
       "grammatical_kind": "scripture_passage"
     },
@@ -1405,14 +1428,16 @@
       "category": "new-testament",
       "status": "published",
       "priority": 1,
-      "summary": "Hearing and doing Christ's words is structural foundation engineering that survives flood load.",
+      "summary": "Hearing and enacting Christ's sayings functions as concrete foundation engineering tested under identical environmental storm loads, paired with plain high-signal speech.",
       "book_refs": [
-        "Vol I, Ch. 1",
-        "Vol II, Ch. 02"
+        "Vol I, Ch. 01",
+        "Vol I, Ch. 07",
+        "Vol II, Ch. 02",
+        "Vol II, Ch. 16"
       ],
       "scripture_anchors": [
         "Matt 5:37",
-        "Matt 7:24"
+        "Matt 7:24-27"
       ],
       "prerequisites": [
         "AX-01",
@@ -1421,7 +1446,8 @@
       "related": [
         "AP-05",
         "AP-15",
-        "SC-08"
+        "SC-08",
+        "SRC-03"
       ],
       "grammatical_kind": "scripture_passage"
     },
@@ -1433,9 +1459,11 @@
       "category": "new-testament",
       "status": "published",
       "priority": 1,
-      "summary": "Incompatible master-systems: covenant loyalty cannot coexist with hoarded wealth worship.",
+      "summary": "Incompatible sovereign systems: covenant loyalty to God and embodied neighbor cannot coexist with bond-service to hoarded wealth and extractive capital.",
       "book_refs": [
-        "Vol I, Ch. 3",
+        "Vol I, Ch. 03",
+        "Vol I, Ch. 07",
+        "Vol I, Ch. 09",
         "Vol II, Ch. 15"
       ],
       "scripture_anchors": [
@@ -1447,7 +1475,9 @@
       ],
       "related": [
         "AP-17",
-        "RD-12"
+        "RD-12",
+        "SRC-01",
+        "SRC-03"
       ],
       "grammatical_kind": "scripture_passage"
     },
@@ -1459,19 +1489,26 @@
       "category": "new-testament",
       "status": "published",
       "priority": 2,
-      "summary": "Jesus taught kingdom mechanics through grain, leaven, wages, debts, and harvest—not abstract metaphysics.",
+      "summary": "Christ articulated Kingdom mechanics through grain seeds, hidden sourdough leaven, daily subsistence wages, and vineyard obedience—never detached philosophical abstraction.",
       "book_refs": [
-        "Vol II, Ch. 13-14"
+        "Vol I, Ch. 07",
+        "Vol II, Ch. 13-14",
+        "Vol II, Ch. 16",
+        "Vol II, Ch. 19"
       ],
       "scripture_anchors": [
-        "Matt 13:31",
-        "Matt 20:1"
+        "Matt 13:31-33",
+        "Matt 20:1-2",
+        "Matt 21:28-31"
       ],
       "prerequisites": [
         "TH-11"
       ],
       "related": [
-        "AP-07"
+        "AP-07",
+        "FND-02",
+        "SC-07",
+        "SRC-03"
       ],
       "grammatical_kind": "scripture_passage"
     },
@@ -1507,13 +1544,18 @@
       "category": "new-testament",
       "status": "published",
       "priority": 1,
-      "summary": "Liberation from sin's master-system into embodied righteousness and physical renewal of creation.",
+      "summary": "Paul analyzes bondage, earned systemic collapse, and bodily liberation in concrete material terms: whichever sovereign authority receives daily allegiance governs trajectory, written law diagnoses fracture without curing it, and creation groans together for physical redemption.",
       "book_refs": [
-        "Vol II, Ch. 10-12"
+        "Vol I, Ch. 07",
+        "Vol I, Ch. 08",
+        "Vol II, Ch. 14",
+        "Vol II, Ch. 16"
       ],
       "scripture_anchors": [
+        "Rom 6:16",
         "Rom 6:23",
-        "Rom 8:22"
+        "Rom 8:1-2",
+        "Rom 8:22-23"
       ],
       "prerequisites": [
         "TH-03",
@@ -1522,7 +1564,9 @@
       ],
       "related": [
         "AP-03",
-        "AP-04"
+        "AP-04",
+        "TH-15",
+        "SRC-04"
       ],
       "grammatical_kind": "scripture_passage"
     },
@@ -1901,8 +1945,10 @@
       "category": "secular-academic",
       "status": "published",
       "priority": 2,
-      "summary": "Why documented manuscript variants in OSHB/SBLGNT confirm rather than dissolve the core theological record.",
+      "summary": "Why thousands of documented manuscript variants across OSHB and SBLGNT prove decentralized, tamper-resistant transmission under empire rather than textual collapse—and how an open KJV plus morphology methodology faces every variant transparently.",
       "book_refs": [
+        "Vol I, Ch. 07",
+        "Vol I, Ch. 08",
         "Vol II, Ch. 16"
       ],
       "scripture_anchors": [
@@ -1929,13 +1975,19 @@
       "category": "secular-academic",
       "status": "published",
       "priority": 2,
-      "summary": "Exposing how academic reduction misses agricultural, debt, and labor-preservation mechanics embedded in Hebrew/Greek roots.",
+      "summary": "Demonstrates how dismissing Scripture as pre-scientific Bronze-Age myth confuses ancient narrative vocabulary with operational failure—exposing ecological fallowing, Sabbath labor recovery, anti-extraction statutes, and royal accountability embedded directly inside OSHB Hebrew roots.",
       "book_refs": [
-        "Vol II, Ch. 04, 13"
+        "Vol I, Ch. 07",
+        "Vol II, Ch. 04",
+        "Vol II, Ch. 06",
+        "Vol II, Ch. 13",
+        "Vol II, Ch. 16"
       ],
       "scripture_anchors": [
         "Gen 1:1",
-        "Exod 5:7"
+        "Gen 1:11",
+        "Gen 2:2-3",
+        "Exod 5:7-8"
       ],
       "prerequisites": [
         "AX-14",
@@ -1943,7 +1995,9 @@
         "SC-03"
       ],
       "related": [
-        "AP-13"
+        "AP-13",
+        "FND-02",
+        "SRC-02"
       ],
       "grammatical_kind": "apologetics_position"
     },
@@ -2007,10 +2061,12 @@
       "category": "political-economic",
       "status": "published",
       "priority": 3,
-      "summary": "Why classical and modern liberalism's ontology of isolated sovereign individuals destroys the family, parish, and shop-floor sub-objects that actually protect human dignity—handing atomized households straight to Mammon and monopoly capital.",
+      "summary": "Structural critique of classical and modern liberalism's two-category ontology—demonstrating how dissolving families, parishes, and producer cooperatives leaves isolated households exposed to monopoly capital and Mammon.",
       "book_refs": [
-        "Vol II, Ch. 08, 15",
-        "Vol III, Ch. 04"
+        "Vol I, Ch. 03",
+        "Vol I, Ch. 05",
+        "Vol II, Ch. 08",
+        "Vol II, Ch. 15"
       ],
       "scripture_anchors": [
         "Matt 6:24",
@@ -2018,16 +2074,18 @@
       ],
       "prerequisites": [
         "AX-11",
+        "AX-15",
         "SC-04",
-        "SC-08",
-        "RD-04"
+        "SC-08"
       ],
       "related": [
         "AP-18",
         "AP-21",
+        "FND-04",
         "SRC-19",
         "SRC-21",
-        "SRC-22"
+        "SRC-22",
+        "SRC-23"
       ],
       "grammatical_kind": "apologetics_position",
       "file_path": "content/apologetics/political-economic/liberalism-individualism-vs-sub-object.md"
@@ -2040,18 +2098,24 @@
       "category": "political-economic",
       "status": "published",
       "priority": 3,
-      "summary": "Why paper rights drafted by desk-bound institutions collapse into hollow theater whenever severed from real physical production and mutual duty—grounded in Exodus 5:8, James 5:4, and American working-class history.",
+      "summary": "Structural critique of managerial liberalism's paper rights—demonstrating why legal declarations collapse into hollow theater whenever severed from physical production and reciprocal producer duty.",
       "book_refs": [
-        "Vol III, Ch. 03-06"
+        "Vol I, Ch. 04",
+        "Vol I, Ch. 05",
+        "Vol I, Ch. 11",
+        "Vol II, Ch. 15",
+        "Vol II, Ch. 17"
       ],
       "scripture_anchors": [
         "Exod 5:8",
+        "2Thess 3:10",
         "Jas 5:4"
       ],
       "prerequisites": [
         "AX-02",
-        "RD-03",
-        "RD-04"
+        "AX-15",
+        "SC-03",
+        "RD-02"
       ],
       "related": [
         "AP-17",
@@ -2107,25 +2171,36 @@
       "category": "political-economic",
       "status": "published",
       "priority": 3,
-      "summary": "Why working-class sovereignty speaks plain breakroom English rather than imported academic terminology.",
+      "summary": "Structural critique of academic vanguard jargon—demonstrating why durable working-class coordination requires plain intelligible speech grounded in physical reality, Scripture, and domestic producer history rather than imported seminar terminology.",
       "book_refs": [
-        "Vol III, Ch. 08-09, 16"
+        "Vol I, Ch. 04",
+        "Vol I, Ch. 11",
+        "Vol II, Ch. 08",
+        "Vol II, Ch. 09"
       ],
       "scripture_anchors": [
-        "1Cor 14:9"
+        "1Cor 14:9",
+        "Exod 19:6",
+        "1Pet 2:9",
+        "Matt 5:14"
       ],
       "prerequisites": [
         "AX-15",
+        "AX-17",
         "RD-08",
         "RD-09",
-        "RD-16",
-        "AX-17"
+        "RD-16"
       ],
       "related": [
         "AP-19",
+        "FND-01",
         "FND-03",
+        "RD-01",
         "SRC-13",
-        "SRC-15"
+        "SRC-14",
+        "SRC-15",
+        "SRC-17",
+        "SRC-23"
       ],
       "grammatical_kind": "apologetics_position"
     },
@@ -2137,23 +2212,26 @@
       "category": "political-economic",
       "status": "published",
       "priority": 3,
-      "summary": "Separating honest, humble, repentant American working-class patriotism from imperial flag-worship, racial pride, and corporate empire—anchored in Exodus 5:7, Galatians 3:28, Matthew 22:21, and Psalm 22:28.",
+      "summary": "Distinguishing humble, repentant American working-class patriotism from imperial flag-worship, racial caste, and corporate empire—grounded in Exodus 5:7–8, Matthew 22:21, Galatians 3:28, Psalm 22:28, and Acts 17:26.",
       "book_refs": [
-        "Vol II, Ch. 15",
-        "Vol III, Ch. 14"
+        "Vol I, Ch. 10",
+        "Vol I, Ch. 11",
+        "Vol II, Ch. 15"
       ],
       "scripture_anchors": [
-        "Exod 5:7",
-        "Gal 3:28"
+        "Exod 5:7-8",
+        "Matt 22:21",
+        "Gal 3:28",
+        "Ps 22:28",
+        "Acts 17:26"
       ],
       "prerequisites": [
-        "SC-03",
-        "RD-07",
-        "RD-14"
+        "FND-04",
+        "AX-09",
+        "AX-15"
       ],
       "related": [
         "FND-03",
-        "FND-04",
         "SRC-19",
         "SRC-20",
         "SRC-22",
@@ -2231,12 +2309,18 @@
       "category": "foundations",
       "status": "published",
       "priority": 1,
-      "summary": "Starting political economy from the physical job site and ditch rather than university seminar rooms.",
+      "summary": "Starting political economy from physical construction sites, electrical grids, and material production rather than insulated administrative seminar rooms.",
       "book_refs": [
-        "Vol III, Ch. 00"
+        "Vol I, Ch. 04",
+        "Vol I, Ch. 05",
+        "Vol II, Ch. 13",
+        "Vol II, Ch. 15",
+        "Vol II, Ch. 19"
       ],
       "scripture_anchors": [
-        "Gen 3:19"
+        "Gen 3:19",
+        "Lev 25:23",
+        "Isa 5:8"
       ],
       "prerequisites": [
         "AX-02",
@@ -2246,7 +2330,9 @@
       ],
       "related": [
         "RD-01",
-        "RD-02"
+        "RD-02",
+        "AP-18",
+        "SRC-23"
       ],
       "grammatical_kind": "applied_essay"
     },
@@ -2258,13 +2344,18 @@
       "category": "foundations",
       "status": "published",
       "priority": 1,
-      "summary": "Justice measured by honest wages, unrigged scales, and food on the table rather than procedural slogans.",
+      "summary": "Structural analysis of working-class moral empiricism—tracing how trade metrology, Lincoln's 1861 labor thesis, TVA hydrology, Appalachian barn-raising reciprocity, and Galatians 6:7–8 establish material proportion over administrative narrative.",
       "book_refs": [
-        "Vol III, Ch. 01"
+        "Vol I, Ch. 04",
+        "Vol I, Ch. 05",
+        "Vol II, Ch. 13",
+        "Vol II, Ch. 15",
+        "Vol II, Ch. 19"
       ],
       "scripture_anchors": [
+        "Exod 5:7",
         "Amos 5:24",
-        "Exod 5:7"
+        "Gal 6:7-8"
       ],
       "prerequisites": [
         "RD-00",
@@ -2273,7 +2364,9 @@
       ],
       "related": [
         "AX-02",
-        "RD-02"
+        "RD-02",
+        "SRC-20",
+        "SRC-23"
       ],
       "grammatical_kind": "applied_essay"
     },
@@ -2285,21 +2378,30 @@
       "category": "foundations",
       "status": "published",
       "priority": 1,
-      "summary": "How rural faith and blue-collar craft discipline form real resistance to extraction.",
+      "summary": "Structural analysis of rural faith, craft discipline, the chemistry-versus-alchemy distinction, Revelation 13's dual enclosure of hand and mind, James 5:4 wage theft, and Acts 2–4 mutual logistics.",
       "book_refs": [
-        "Vol III, Ch. 02"
+        "Vol I, Ch. 04",
+        "Vol I, Ch. 05",
+        "Vol II, Ch. 13",
+        "Vol II, Ch. 15",
+        "Vol II, Ch. 19"
       ],
       "scripture_anchors": [
-        "Ps 46:1",
-        "Acts 2:44"
+        "Gen 3:19",
+        "Rev 13:16-17",
+        "Jas 5:4",
+        "Acts 2:44-45"
       ],
       "prerequisites": [
         "RD-01",
         "AX-09"
       ],
       "related": [
+        "AP-18",
         "AP-19",
-        "SC-05"
+        "SC-03",
+        "SC-05",
+        "SRC-23"
       ],
       "grammatical_kind": "applied_essay"
     },
@@ -2311,12 +2413,21 @@
       "category": "foundations",
       "status": "published",
       "priority": 1,
-      "summary": "Local working-class mutual responsibility as the real constitutional bedrock.",
+      "summary": "Historical analysis of rural American producer coordination—examining watershed drainage boards, the Grange, the Farmers' Alliance Sub-Treasury Plan, Reconstruction labor competition, the TVA, the REA, and corporate co-op capture.",
       "book_refs": [
-        "Vol III, Ch. 03"
+        "Vol I, Ch. 04",
+        "Vol I, Ch. 05",
+        "Vol I, Ch. 09",
+        "Vol I, Ch. 11",
+        "Vol II, Ch. 13",
+        "Vol II, Ch. 15",
+        "Vol II, Ch. 19"
       ],
       "scripture_anchors": [
-        "Ps 82:3"
+        "Lev 25:23",
+        "Lev 25:25",
+        "Isa 5:8",
+        "John 15:4"
       ],
       "prerequisites": [
         "RD-02"
@@ -2324,7 +2435,8 @@
       "related": [
         "RD-04",
         "AP-18",
-        "AP-22"
+        "AP-22",
+        "SRC-23"
       ],
       "grammatical_kind": "applied_essay"
     },
@@ -2674,11 +2786,12 @@
       "category": "kjv-methodology",
       "status": "published",
       "priority": 1,
-      "summary": "Why Materialist Christianity locks to the 1611 King James Version as an invariant public-domain English benchmark paired with open Hebrew (OSHB) and Greek (SBLGNT/MorphGNT) audits—not out of stylistic nostalgia or Ruckmanite mysticism.",
+      "summary": "Structural case for locking Materialist Christianity to the 1611 King James Version as an invariant public-domain English benchmark paired with open Hebrew (OSHB) and Greek (SBLGNT/MorphGNT) verification—grounded in copyright economics, grammatical retention, and American working-class continuity rather than Ruckmanite mysticism.",
       "book_refs": [
         "Vol I, Ch. 07",
         "Vol I, Ch. 08",
-        "Vol II, Intro"
+        "Vol II, Intro",
+        "Vol II, Ch. 16"
       ],
       "scripture_anchors": [
         "John 3:7",
@@ -2709,12 +2822,13 @@
       "category": "kjv-methodology",
       "status": "published",
       "priority": 1,
-      "summary": "Live-verified Hebrew (OSHB) and Greek (SBLGNT/MorphGNT) morphological breakdowns across 19 Volume II passages documenting concrete economic, agricultural, legal, and mechanical fidelity in the 1611 KJV baseline.",
+      "summary": "Live-verified Hebrew (OSHB) and Greek (SBLGNT/MorphGNT) morphological analyses across nineteen Volume II passages demonstrating how the 1611 KJV preserves concrete economic, agricultural, legal, and structural semantics under empirical testing.",
       "book_refs": [
         "Vol II, Ch. 03",
         "Vol II, Ch. 12",
         "Vol II, Ch. 14",
         "Vol II, Ch. 15",
+        "Vol II, Ch. 16",
         "Vol II, Ch. 17"
       ],
       "scripture_anchors": [
@@ -2722,7 +2836,9 @@
         "Isa 5:8",
         "Isa 46:10",
         "2 Sam 12:7",
-        "1 Cor 3:10-15",
+        "1 Cor 3:10",
+        "1 Cor 3:13",
+        "1 Cor 3:15",
         "Rom 11:17-18"
       ],
       "prerequisites": [
@@ -2774,22 +2890,24 @@
     {
       "id": "SRC-04",
       "slug": "kjv-honest-seams-and-departure-audits",
-      "title": "Honest Seams: Where We Audit KJV Departures Against Hebrew & Greek (Anti-Ruckmanism)",
+      "title": "Honest Seams: Documented KJV Departures Against Hebrew & Greek (Anti-Ruckmanism)",
       "wing": "sources",
       "category": "kjv-methodology",
       "status": "published",
       "priority": 1,
-      "summary": "Nine documented passages where KJV flattens Greek or Hebrew distinctions, reflects 1611 English drift, or follows a later Byzantine variant—audited openly against OSHB and SBLGNT to separate benchmark discipline from KJV-Only cultism.",
+      "summary": "Nine documented passages where the 1611 KJV flattens Hebrew or Greek lexical distinctions, reflects seventeenth-century English semantic drift, or follows a later Byzantine variant—examined openly against OSHB and SBLGNT to separate benchmark discipline from KJV-Only infallibilism.",
       "book_refs": [
+        "Vol I, Ch. 07",
         "Vol II, Ch. 05",
         "Vol II, Ch. 08",
         "Vol II, Ch. 10",
-        "Vol II, Ch. 13"
+        "Vol II, Ch. 13",
+        "Vol II, Ch. 16"
       ],
       "scripture_anchors": [
         "John 4:11-14",
         "Gen 1:28",
-        "Gen 1:1",
+        "Gen 1:1-2",
         "Matt 18:19",
         "Jas 3:4",
         "Rev 19:8",
@@ -2817,8 +2935,9 @@
       "category": "kjv-methodology",
       "status": "published",
       "priority": 1,
-      "summary": "Documenting our cross-testament Greek-to-Hebrew structural translation tests on Matthew 13:33 and Revelation 1:1-3—and why empirical safety led us to keep KJV untouched with open morphology audits beneath it rather than inventing a partisan Bible.",
+      "summary": "Cross-testament Greek-to-Hebrew and Biblical Aramaic structural analyses of Matthew 13:33 and Revelation 1:1–3, demonstrating why retaining the unmodified 1611 KJV alongside open morphology tables prevents ideological translation drift.",
       "book_refs": [
+        "Vol I, Ch. 07",
         "Vol II, Ch. 16",
         "Vol II, Ch. 19"
       ],
@@ -3032,19 +3151,23 @@
       "category": "foundations",
       "status": "published",
       "priority": 1,
-      "summary": "Why Materialist Christianity distinguishes methodological atheism as an engineering construction constraint from Soviet state atheism—tracing Proverbs 25:2, Genesis 1:14-18, Matthew 21:28-31, Mark 9:38-41, and why pagan Rome charged early Christians as 'atheists.'",
+      "summary": "Why Materialist Christianity distinguishes methodological atheism as an engineering construction constraint from Soviet state atheism—tracing Proverbs 25:2, Genesis 1:14–18, Matthew 21:28–31, Mark 9:38–40, evolutionary storytelling, and why Jesus had to become literal flesh.",
       "book_refs": [
+        "Vol I, Ch. 08",
         "Vol II, Intro",
         "Vol II, Ch. 01",
         "Vol II, Ch. 06",
         "Vol II, Ch. 15",
+        "Vol II, Ch. 16",
         "Vol II, Ch. 19"
       ],
       "scripture_anchors": [
         "Prov 25:2",
+        "Gen 1:14-18",
         "Matt 21:28-31",
-        "Mark 9:38-41",
-        "Gen 1:14-18"
+        "Mark 9:38-40",
+        "Rom 8:9",
+        "Rom 8:11"
       ],
       "prerequisites": [
         "FND-01",
@@ -3055,7 +3178,8 @@
         "SRC-07",
         "FND-03",
         "AP-12",
-        "AP-14"
+        "AP-14",
+        "SRC-01"
       ],
       "grammatical_kind": "source_justification",
       "file_path": "content/wiki/foundations/why-atheism.md"
@@ -3344,17 +3468,21 @@
       "status": "published",
       "priority": 1,
       "file_path": "content/sources/american-founding-documents-as-sub-objects.md",
-      "summary": "Thomas Paine's Common Sense (1776), The American Crisis No. 1 (1776), and Rights of Man (1791) alongside the Declaration of Independence (including Jefferson's struck slave-trade clause), the 1787 Constitution's slavery clauses, and the 1791 Bill of Rights, examined against Scripture and American constitutional history.",
+      "summary": "Forensic examination of Thomas Paine's Common Sense (1776), The American Crisis No. 1 (1776), and Rights of Man (1791), the 1776 Declaration of Independence and Jefferson's struck slave-trade clause, the 1787 U.S. Constitution's slavery compromises, and the 1791 Bill of Rights preamble against 1 Samuel 8, Galatians 5:1, Matthew 20:25–26, and Luke 9:60.",
       "book_refs": [
         "Vol I, Ch. 03",
         "Vol I, Ch. 04",
         "Vol I, Ch. 06",
+        "Vol I, Ch. 10",
         "Vol I, Ch. 11"
       ],
       "scripture_anchors": [
-        "1Sam 8:11-18",
+        "1Sam 8:11",
+        "1Sam 8:14",
+        "1Sam 8:17",
         "Gal 5:1",
-        "Matt 20:25"
+        "Matt 20:25-26",
+        "Luke 9:60"
       ],
       "prerequisites": [
         "FND-04",
@@ -3363,9 +3491,12 @@
       "related": [
         "SRC-20",
         "SRC-21",
+        "SRC-23",
+        "SRC-24",
         "AP-17",
         "AP-18",
-        "AP-21"
+        "AP-21",
+        "AX-13"
       ]
     },
     {
@@ -3377,17 +3508,20 @@
       "status": "published",
       "priority": 1,
       "file_path": "content/sources/lincoln-douglass-and-emancipation-lineage.md",
-      "summary": "Abraham Lincoln's December 3, 1861 First Annual Message and March 4, 1865 Second Inaugural alongside Frederick Douglass's August 3, 1857 Canandaigua address and 1845 Narrative Appendix, examined in light of Scripture and American industrial history.",
+      "summary": "Forensic examination of Abraham Lincoln's 1861 First Annual Message and 1865 Second Inaugural, Frederick Douglass's 1857 Canandaigua address and 1845 Narrative Appendix, and the November 1864 IWMA Address to Lincoln with Ambassador Charles Francis Adams's January 1865 reply against Scripture and American industrial history.",
       "book_refs": [
         "Vol I, Ch. 01",
         "Vol I, Ch. 04",
         "Vol I, Ch. 09",
+        "Vol I, Ch. 10",
         "Vol I, Ch. 11"
       ],
       "scripture_anchors": [
-        "Jas 2:17",
+        "Matt 18:7",
+        "Ps 19:9",
+        "Isa 58:6",
         "Jas 5:4",
-        "Isa 58:6"
+        "Prov 6:17"
       ],
       "prerequisites": [
         "FND-04",
@@ -3397,9 +3531,10 @@
         "SRC-13",
         "SRC-21",
         "SRC-23",
+        "SRC-24",
         "AP-18",
-        "AX-21",
-        "SRC-24"
+        "AX-03",
+        "AX-21"
       ]
     },
     {
@@ -3411,14 +3546,20 @@
       "status": "published",
       "priority": 1,
       "file_path": "content/sources/christian-abolitionism-vs-enlightenment-rationalism.md",
-      "summary": "The 1669 Fundamental Constitutions of Carolina (Articles 107–110), John Locke's Two Treatises (1689), Immanuel Kant's racial essays (1775–1788) and Perpetual Peace (1795), and Thomas Jefferson's Notes on the State of Virginia (1785) alongside the 1688 Germantown Quaker Petition, John Woolman (1754), Olaudah Equiano and William Wilberforce (1789), William Lloyd Garrison (1831), and John Brown (1859), measured against Scripture and Atlantic history.",
+      "summary": "Forensic comparison of the 1669 Fundamental Constitutions of Carolina (Articles 107–110), John Locke's Two Treatises (1689), Immanuel Kant's racial essays (1775–1788) and Perpetual Peace (1795), and Thomas Jefferson's Notes on the State of Virginia (1785) alongside the 1688 Germantown Quaker Petition, John Woolman (1754), Olaudah Equiano and William Wilberforce (1789), William Lloyd Garrison (1831), and John Brown (1859), measured against Scripture and Atlantic history.",
       "book_refs": [
+        "Vol I, Ch. 09",
+        "Vol I, Ch. 11",
         "Vol II, Ch. 14"
       ],
       "scripture_anchors": [
+        "Exod 21:16",
+        "Matt 7:12",
+        "Rom 11:17-18",
         "Gal 3:28",
         "Phlm 1:16",
-        "Matt 7:12"
+        "Heb 13:3",
+        "Matt 26:52"
       ],
       "prerequisites": [
         "FND-04",
@@ -3429,7 +3570,8 @@
         "SRC-20",
         "SRC-22",
         "AP-12",
-        "AP-17"
+        "AP-17",
+        "AP-18"
       ]
     },
     {
@@ -3471,19 +3613,22 @@
       "status": "published",
       "priority": 1,
       "file_path": "content/sources/american-producer-infrastructure-lineage.md",
-      "summary": "The 1874 National Grange Declaration of Purposes, the 1886 Cleburne and 1890 Ocala Farmers' Alliance Demands, the 1892 Omaha Platform, the 1933 TVA Act, the 1936 Rural Electrification Act (7 U.S.C. 904), the 1955 Montgomery Improvement Association resolutions, and the 1957–1961 Southern Citizenship Schools, examined against Scripture and American labor history.",
+      "summary": "Primary-text forensic study of eighty-seven years of American producer infrastructure—examining the 1874 National Grange Declaration of Purposes, the 1886 Cleburne and 1890 Ocala Demands, the 1892 Omaha Platform, the 1933 TVA Act, the 1936 Rural Electrification Act, the 1955 Montgomery transit network, and the 1957–1961 Southern Citizenship Schools against Scripture and empirical labor history.",
       "book_refs": [
         "Vol I, Ch. 04",
-        "Vol I, Ch. 07",
         "Vol I, Ch. 09",
         "Vol I, Ch. 11",
-        "Vol II, Ch. 14",
+        "Vol II, Ch. 15",
         "Vol II, Ch. 17"
       ],
       "scripture_anchors": [
-        "Exod 5:8",
-        "Jas 5:4",
-        "2Thess 3:10"
+        "Exod 5:7-8",
+        "Lev 25:35-36",
+        "Prov 22:7",
+        "Acts 4:34-35",
+        "2Thess 3:10",
+        "2Thess 3:12",
+        "Jas 5:4"
       ],
       "prerequisites": [
         "FND-03",
@@ -3493,6 +3638,10 @@
         "SRC-17",
         "SRC-19",
         "SRC-20",
+        "SRC-21",
+        "SRC-22",
+        "SRC-24",
+        "AX-11",
         "AP-18",
         "RD-02",
         "RD-03"
