@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import NodeArticleView from "@/components/NodeArticleView";
 import {
@@ -5,6 +6,7 @@ import {
   readMarkdownInDir,
   readSingleMarkdown,
 } from "@/lib/encyclopedia";
+import { buildArticleMetadata } from "@/lib/seo";
 
 export function generateStaticParams() {
   const seen = new Set<string>();
@@ -29,6 +31,27 @@ export function generateStaticParams() {
   return params;
 }
 
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ category: string; slug: string }>;
+}): Promise<Metadata> {
+  const { category, slug } = await params;
+  const node = ALL_NODES.find(
+    (n) => n.wing === "encyclopedia" && n.category === category && n.slug === slug
+  );
+  const article =
+    readSingleMarkdown(["wiki", category, `${slug}.md`]) ||
+    readSingleMarkdown(["wiki", `${slug}.md`]);
+
+  return buildArticleMetadata({
+    node,
+    article,
+    path: `/wiki/${category}/${slug}/`,
+    sectionLabel: category === "reference-archive" ? "Reference Archive" : "Encyclopedia",
+  });
+}
+
 export default async function WikiArticlePage({
   params,
 }: {
@@ -48,6 +71,7 @@ export default async function WikiArticlePage({
     <NodeArticleView
       node={node}
       article={article}
+      canonicalPath={`/wiki/${category}/${slug}/`}
       breadcrumbParent={{ href: "/wiki/", label: "Encyclopedia" }}
     />
   );

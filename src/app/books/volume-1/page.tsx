@@ -1,12 +1,15 @@
 import Link from "next/link";
 import ContinueReadingBanner from "@/components/ContinueReadingBanner";
 import { getBookChapters } from "@/lib/encyclopedia";
+import { buildHubMetadata } from "@/lib/seo";
 import { SITE_CONFIG } from "@/lib/siteConfig";
 
-export const metadata = {
+export const metadata = buildHubMetadata({
   title: "Volume I — Materialist Christianity",
-  description: "Chapter directory for the protected online reading edition of Materialist Christianity, Volume I.",
-};
+  description:
+    "Chapter directory for the protected online reading edition of Materialist Christianity, Volume I.",
+  path: "/books/volume-1/",
+});
 
 export default function Volume1IndexPage() {
   const chapters = getBookChapters("volume-1");
@@ -42,6 +45,7 @@ export default function Volume1IndexPage() {
               <div className="flex flex-wrap items-baseline justify-between gap-2">
                 <Link
                   href={`/books/volume-1/${ch.slug}/`}
+                  rel="nofollow"
                   className="font-semibold hover:underline"
                   style={{ color: "var(--accent)" }}
                 >

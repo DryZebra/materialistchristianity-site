@@ -1,13 +1,15 @@
 import Link from "next/link";
 import ContinueReadingBanner from "@/components/ContinueReadingBanner";
 import { getBookChapters } from "@/lib/encyclopedia";
+import { buildHubMetadata } from "@/lib/seo";
 import { SITE_CONFIG } from "@/lib/siteConfig";
 
-export const metadata = {
+export const metadata = buildHubMetadata({
   title: "The Library — Volume I & Volume II",
   description:
     "Read both complete volumes of Materialist Christianity free inside the protected online Cathedral reader.",
-};
+  path: "/books/",
+});
 
 export default function BooksIndexPage() {
   const v1 = getBookChapters("volume-1");
@@ -54,6 +56,7 @@ export default function BooksIndexPage() {
             </Link>
             <Link
               href="/books/volume-1/01-what-is-real/"
+              rel="nofollow"
               className="text-xs underline"
               style={{ color: "var(--text-muted)" }}
             >
@@ -84,6 +87,7 @@ export default function BooksIndexPage() {
             </Link>
             <Link
               href="/books/volume-2/00-introduction/"
+              rel="nofollow"
               className="text-xs underline"
               style={{ color: "var(--text-muted)" }}
             >

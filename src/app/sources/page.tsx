@@ -1,11 +1,13 @@
 import Link from "next/link";
 import { ALL_NODES, getNodeUrl, type GraphNode } from "@/lib/encyclopedia";
+import { buildHubMetadata } from "@/lib/seo";
 
-export const metadata = {
+export const metadata = buildHubMetadata({
   title: "Sources & Forensic Text Dissections",
   description:
     "Verbatim primary-source analysis, surrounding historical context, Hebrew/Greek morphology audits, and dialectical load-testing against Scripture and experienced history.",
-};
+  path: "/sources/",
+});
 
 const SOURCE_SECTIONS: Array<{
   category: string;

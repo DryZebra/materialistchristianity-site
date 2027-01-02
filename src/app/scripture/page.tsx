@@ -1,11 +1,13 @@
 import Link from "next/link";
 import { ALL_NODES, getNodeUrl } from "@/lib/encyclopedia";
+import { buildHubMetadata } from "@/lib/seo";
 
-export const metadata = {
+export const metadata = buildHubMetadata({
   title: "Scripture & 4-Wall Morphology Workbench",
   description:
     "Original-language Hebrew (OSHB) and Greek (SBLGNT/MorphGNT) translation notes grounded alongside the KJV baseline.",
-};
+  path: "/scripture/",
+});
 
 export default function ScriptureIndexPage() {
   const scNodes = ALL_NODES.filter((n) => n.wing === "scripture");

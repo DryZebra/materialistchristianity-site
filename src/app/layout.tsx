@@ -26,6 +26,28 @@ export const metadata: Metadata = {
   description:
     "Plain-spoken Cathedral guide, protected Volume I & II online reader, original-language scripture workbench, and primary-source apologetics library for Materialist Christianity.",
   metadataBase: new URL("https://materialistchristianity.org"),
+  authors: [{ name: "Ezra Byrd" }],
+  creator: "Ezra Byrd",
+  publisher: "Materialist Christianity",
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-snippet": -1,
+      "max-image-preview": "large",
+      "max-video-preview": -1,
+    },
+  },
+  openGraph: {
+    type: "website",
+    siteName: "Materialist Christianity",
+    locale: "en_US",
+  },
+  twitter: {
+    card: "summary",
+  },
 };
 
 const SCHEMA_GRAPH = {
@@ -33,21 +55,51 @@ const SCHEMA_GRAPH = {
   "@graph": [
     {
       "@type": "WebSite",
+      "@id": "https://materialistchristianity.org/#website",
       name: "Materialist Christianity",
-      url: "https://materialistchristianity.org",
+      url: "https://materialistchristianity.org/",
+      inLanguage: "en-US",
       description:
-        "Reference encyclopedia, full-text library, scripture morphology notes, and apologetics immune system.",
+        "Reference encyclopedia, full-text library, original-language scripture morphology workbench, and primary-source apologetics library.",
+      publisher: {
+        "@id": "https://materialistchristianity.org/#organization",
+      },
+      potentialAction: {
+        "@type": "SearchAction",
+        target: {
+          "@type": "EntryPoint",
+          urlTemplate: "https://materialistchristianity.org/search/?q={search_term_string}",
+        },
+        "query-input": "required name=search_term_string",
+      },
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://materialistchristianity.org/#organization",
+      name: "Materialist Christianity",
+      url: "https://materialistchristianity.org/",
+      founder: {
+        "@id": "https://materialistchristianity.org/#author",
+      },
+    },
+    {
+      "@type": "Person",
+      "@id": "https://materialistchristianity.org/#author",
+      name: "Ezra Byrd",
+      url: "https://materialistchristianity.org/start-here/",
+      description:
+        "Author of Materialist Christianity (Volumes I & II), Journeyman Electrician, and JATC Instructor.",
     },
     {
       "@type": "Book",
       name: "Materialist Christianity: Volume I",
-      author: { "@type": "Person", name: "Ezra Byrd" },
+      author: { "@id": "https://materialistchristianity.org/#author" },
       url: "https://materialistchristianity.org/books/volume-1/",
     },
     {
       "@type": "Book",
       name: "Materialist Christianity: Volume II — The Collapsing Timeline",
-      author: { "@type": "Person", name: "Ezra Byrd" },
+      author: { "@id": "https://materialistchristianity.org/#author" },
       url: "https://materialistchristianity.org/books/volume-2/",
     },
   ],
